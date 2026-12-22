@@ -1,6 +1,6 @@
 # 500 Gladiators vs. A Guy Apartment Hunting
 
-- `500-gladiators.mp4`: bitmiş video (render tamamlanınca eklenir) (1080x1920, 30 fps, 60 sn, İngilizce, kesintisiz döngü).
+- `500-gladiators.mp4`: bitmiş video (1080x1920, 30 fps, 60 sn, İngilizce, kesintisiz döngü).
 - `senaryo.md`: videonun yapıldığı senaryo.
 - `proje/`: filmin kaynağı. `tembel-kahraman-3d-komedi/assets/proje` kopyasının ÜSTÜNE yazılır (değişen motor dosyaları + `filmler/gladiators`).
 
