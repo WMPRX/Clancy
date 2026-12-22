@@ -35,7 +35,7 @@ S(TY + .80, woo(.45, 72, 3, 0), -23, 0, .5)
 y0 = a('zero'); S(TB + .02, pop(420), -16, -.4, .1); S(y0 + .05, breath(.28, 700, 1500), -19, .05, .08); S(b('zero') - .02, fade(nrm(lp(pitch(stretch(vx('yawn'), 1.05), .85), 3600)), .05, .25), -11, .05, .12)
 S(TK + .04, raw('metal_hit5', .22, 1.3, rel=.15), -17, .2, .2); S(TK + .20, squeak(760, 560, .10), -25, .2, .2); S(TBL + .12, cel(nt('E7'), 1.0), -20, 0, .35)
 # the fly
-fly(TN + .75, TFY, -17, -.9, -.2); fly(TFY, LAND, -12, -.4, .35); S(LAND, tick(3000), -15, .2, .2)
+fly(TN + .75, TFY, -17, -.9, -.2); fly(TFY, LAND, -17, -.4, .35); S(LAND, tick(3000), -15, .2, .2)
 for d in (.22, .30, .46): S(LAND + d, tick(3800, .02), -23, .2, .1)
 ding(TAC); fly(TAC + .02, TL, -20, .3, .8, 240)
 # needle, doors, eyes
@@ -90,4 +90,4 @@ m_bekleyis(TCO + .15, ROAR - .24, ton=-2)                                  # roa
 m_tembel(TTU, TSN - .02, bpm=96); m_tembel(TKE, TQ, bpm=100, ton=2); m_kovalama(TQ, CIN + .22, bpm=140, ton=2)
 m_tembel(TSA, WID - .02, g=-1); m_vah(WID + .36)
 m_patlama(TF + .12, b=.20); m_kanca(TF + .95, DUR - .40); m_son(DUR - .32)
-bitir(soz_guc=[(b('hook') - .30, b('hook'), 2), (a('out'), b('out'), 2.5), (a('fact'), b('fact'), 1.5), (a('boss2'), b('boss2'), 1.5)])
+bitir(soz_guc=[(b('hook') - .30, b('hook'), 2), (a('fly'), b('fly'), 2), (a('out'), b('out'), 3), (wd('out','out') - .04, b('out'), 2.5), (a('fact'), b('fact'), 1.5), (a('boss2'), b('boss2'), 1.5)])
