@@ -1,0 +1,14 @@
+{
+  "ad": "500 Gladiators vs. A Guy Apartment Hunting",
+  "dil": "en", "sure": 60, "en": 1080, "boy": 1920, "fps": 30, "lufs": -14, "dikeyKapsam": 0.5625,
+  "sesMotoru": "kokoro",
+  "roller": { "anlatici": { "ses": "bm_daniel:.5,bm_lewis:.5", "hiz": 1.12, "dil": "en-gb" } },
+  "tozRengi": "#ecd2a0", "kirintiRengi": "#d8a860",
+  "vurgu": {
+    "FIVE HUNDRED": "#FFD400", "HUNDRED": "#FFD400", "GLADIATORS": "#FFD400", "BLOOD": "#FF3B30", "TAPE MEASURE": "#FFD400", "STUDIO": "#FFD400", "APARTMENT": "#FFD400",
+    "OPEN FLOOR": "#FFD400", "NATURAL": "#FFD400", "LIGHT": "#FFD400", "NOISE ISSUE": "#FF3B30", "UNDEFEATED": "#FF3B30", "CHAMPION": "#FF3B30", "BATTLE AXE": "#FF3B30", "MOLD": "#FFD400",
+    "CEILING": "#FFD400", "TRIP": "#FF3B30", "DOMINOES": "#FFD400", "LIONS": "#FF3B30", "HUNGRY": "#FF3B30", "PET-FRIENDLY": "#FFD400", "EMPEROR": "#FF3B30", "LATIN": "#FF3B30",
+    "DOWN": "#FF3B30", "THE RENT": "#FFD400", "SWORD": "#FF3B30", "QUITS": "#FFD400", "GOOD BOYS": "#FFD400", "DEAL": "#FFD400", "CLOSED": "#FFD400", "ONE CHAIR": "#FFD400",
+    "FIFTY": "#FF3B30", "THOUSAND": "#FF3B30", "NOISY": "#FFD400", "NEXT DOOR": "#FFD400", "SAME": "#FFD400"
+  }
+}

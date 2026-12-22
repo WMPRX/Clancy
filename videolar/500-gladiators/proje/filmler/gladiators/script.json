@@ -1,0 +1,138 @@
+[
+ {
+  "id": "wait",
+  "metin": "Five hundred gladiators wait for blood.",
+  "bosluk": 0.083,
+  "giris": 0.05,
+  "hiz": 1.2
+ },
+ {
+  "id": "tape",
+  "metin": "He's holding a tape measure.",
+  "bosluk": 0.069,
+  "hiz": 1.2
+ },
+ {
+  "id": "studio",
+  "metin": "He thinks this is a studio apartment.",
+  "bosluk": 0.138,
+  "hiz": 1.2
+ },
+ {
+  "id": "list",
+  "metin": "The listing said: \"Open floor plan. Great natural light.\"",
+  "bosluk": 0.119,
+  "hiz": 1.15
+ },
+ {
+  "id": "notes",
+  "metin": "He notes: \"Good airflow. Slight noise issue.\"",
+  "bosluk": 0.216,
+  "hiz": 1.15
+ },
+ {
+  "id": "champ",
+  "metin": "The undefeated champion swings a battle axe.",
+  "bosluk": 0.149
+ },
+ {
+  "id": "mold",
+  "metin": "He crouches to check the baseboards for mold.",
+  "bosluk": 0.298
+ },
+ {
+  "id": "miss",
+  "metin": "Clean miss.",
+  "bosluk": 0.372
+ },
+ {
+  "id": "pull",
+  "metin": "He pulls the tape measure to check the ceiling.",
+  "bosluk": 0.426
+ },
+ {
+  "id": "trip",
+  "metin": "Five gladiators trip.",
+  "bosluk": 0.71
+ },
+ {
+  "id": "domino",
+  "metin": "Instant dominoes.",
+  "bosluk": 0.852
+ },
+ {
+  "id": "gates",
+  "metin": "The gates open.",
+  "bosluk": 0.263
+ },
+ {
+  "id": "lions",
+  "metin": "Three hungry lions charge out.",
+  "bosluk": 1.247
+ },
+ {
+  "id": "pet",
+  "metin": "He smiles. \"Oh nice, pet-friendly.\"",
+  "bosluk": 0.788
+ },
+ {
+  "id": "emp",
+  "metin": "The Emperor stands up. Screams in Latin.",
+  "bosluk": 0.675
+ },
+ {
+  "id": "thumb",
+  "metin": "Drops his thumb straight down.",
+  "bosluk": 1.013
+ },
+ {
+  "id": "rent",
+  "metin": "\"Awesome. He lowered the rent.\"",
+  "bosluk": 1.081
+ },
+ {
+  "id": "sword",
+  "metin": "The champion throws his sword. Quits on the spot.",
+  "bosluk": 0.843
+ },
+ {
+  "id": "sit",
+  "metin": "Even the lions sit like good boys.",
+  "bosluk": 0.843
+ },
+ {
+  "id": "deal",
+  "metin": "Deal closed.",
+  "bosluk": 1.686
+ },
+ {
+  "id": "chair",
+  "metin": "He unpacks one chair.",
+  "bosluk": 0.292
+ },
+ {
+  "id": "noise",
+  "metin": "Listens to fifty thousand people screaming upstairs.",
+  "bosluk": 0.409
+ },
+ {
+  "id": "noisy",
+  "metin": "\"Little noisy.\"",
+  "bosluk": 0.701
+ },
+ {
+  "id": "next",
+  "metin": "So he opens the next door.",
+  "bosluk": 0.22
+ },
+ {
+  "id": "same",
+  "metin": "Same listing.",
+  "bosluk": 0.24
+ },
+ {
+  "id": "five",
+  "metin": "Five hundred gladiators.",
+  "bosluk": 0
+ }
+]
