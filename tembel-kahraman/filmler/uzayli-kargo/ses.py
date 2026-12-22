@@ -195,4 +195,9 @@ stops.append((TPL - .04, TPL + .16))
 # hüzünlü trombon ("Classic."ten sonra) ve uzun boşluk
 for i, (n, l) in enumerate((('D4', .26), ('Db4', .26), ('C4', .26), ('B3', .75))): M(B('clas') + .10 + i * .29, mute(nt(n), l), -10.5, .1, .2); M(B('clas') + .10 + i * .29, brass(nt(n) - 12, l), -19, -.1, .2)
 stops.append((TST2 + .55, TRE - .03)); lofi(TRE, 60.0 - .30, 84, 0)
-bitir(soz_guc=[(A('las'), B('las'), 1.0), (A('pw') + .3, B('pw'), 1.0)])
+# efektin altında kalan kelimeler: (başlangıç, dB)
+BOG = [(1.94, 2.5), (4.71, 2), (6.14, 1), (7.82, 2), (8.80, 2), (13.46, 1.5), (28.56, 3.5), (32.12, 2.5), (41.82, 2), (56.08, 2), (57.34, 2)]
+soz = [(A('las'), B('las'), 1.0), (A('pw') + .3, B('pw'), 1.0)]
+for k, g in BOG:
+    w = min(D['words'], key=lambda w: abs(w['a'] - k)); soz.append((w['a'], max(w['b'], w['a'] + .10), g + .5))
+bitir(soz_guc=soz)
