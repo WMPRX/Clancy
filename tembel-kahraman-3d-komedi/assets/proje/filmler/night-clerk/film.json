@@ -1,0 +1,10 @@
+{
+  "ad": "The Night Clerk", "dil": "en", "sure": 60, "en": 1080, "boy": 1920, "fps": 30, "obturator": 0.6, "lufs": -14, "sesMotoru": "edge",
+  "roller": {
+    "anlatici": { "ses": "en-GB-OliverNeural", "hiz": "+8%", "perde": "-18Hz" },
+    "panik": { "ses": "en-US-RogerNeural", "hiz": "+30%", "perde": "+30Hz", "telsiz": true },
+    "norm": { "ses": "en-US-ChristopherNeural", "hiz": "-14%", "perde": "-14Hz" }
+  },
+  "tozRengi": "#cfe6e4", "kirintiRengi": "#f3ead2",
+  "vurgu": { "LAZIEST": "yesil", "ONE HUNDRED": "sari", "HUNDRED": "sari", "GHOSTS": "turuncu", "ZERO": "yesil", "URGENCY": "yesil", "THE BELL": "sari", "BELL": "sari", "FLY": "turuncu", "A FLY": "turuncu", "RUN!": "turuncu", "CHAIR": "pembe", "A CHAIR": "pembe", "HOT": "turuncu", "TOO HOT": "turuncu", "THE FAN": "sari", "FAN": "sari", "NOTHING": "pembe", "SIXTY": "yesil", "SIXTY DOWN": "yesil", "COLONEL!": "turuncu", "THE COLONEL!": "turuncu", "GUEST BOOK": "sari", "PLEASE": "pembe", "NAME PLEASE": "pembe", "CHECK IN": "pembe", "NINETY-THREE": "sari", "EMPTY": "yesil", "CHECK OUT": "pembe" }
+}
