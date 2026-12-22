@@ -1,0 +1,135 @@
+[
+ {
+  "id": "kanca",
+  "metin": "Can the laziest guard alive survive one night shift?",
+  "bosluk": 0.5,
+  "giris": 0.1
+ },
+ {
+  "id": "milyon",
+  "metin": "One million robots.",
+  "bosluk": 0.45
+ },
+ {
+  "id": "bekci",
+  "metin": "One guard.",
+  "bosluk": 0.4
+ },
+ {
+  "id": "sarj",
+  "metin": "One percent battery.",
+  "bosluk": 0.6
+ },
+ {
+  "id": "kural",
+  "metin": "One rule. Don't pull the red plug.",
+  "bosluk": 0.35
+ },
+ {
+  "id": "uyku",
+  "metin": "It keeps the robots asleep.",
+  "bosluk": 0.45
+ },
+ {
+  "id": "ama",
+  "metin": "But his phone is about to die.",
+  "bosluk": 2.75
+ },
+ {
+  "id": "panik",
+  "metin": "Norm, they're awake! Run!",
+  "bosluk": 0.45,
+  "rol": "panik"
+ },
+ {
+  "id": "kosmaz",
+  "metin": "He doesn't run.",
+  "bosluk": 0.42
+ },
+ {
+  "id": "sandalye",
+  "metin": "He just got the chair warm.",
+  "bosluk": 0.6
+ },
+ {
+  "id": "hareket",
+  "metin": "These robots only see movement.",
+  "bosluk": 0.55
+ },
+ {
+  "id": "uc",
+  "metin": "Norm hasn't moved in three years.",
+  "bosluk": 0.95
+ },
+ {
+  "id": "mobilya",
+  "metin": "Verdict: furniture.",
+  "bosluk": 2.0
+ },
+ {
+  "id": "plan",
+  "metin": "A flawless plan.",
+  "bosluk": 0.4
+ },
+ {
+  "id": "cay",
+  "metin": "But his tea is over there.",
+  "bosluk": 2.55
+ },
+ {
+  "id": "panik2",
+  "metin": "Norm! Leave the tea!",
+  "bosluk": 0.5,
+  "rol": "panik"
+ },
+ {
+  "id": "birakmaz",
+  "metin": "He does not leave the tea.",
+  "bosluk": 0.42
+ },
+ {
+  "id": "seker",
+  "metin": "It has two sugars.",
+  "bosluk": 0.6
+ },
+ {
+  "id": "santim",
+  "metin": "One million robots. One inch away.",
+  "bosluk": 1.25
+ },
+ {
+  "id": "pil",
+  "metin": "And zero percent battery.",
+  "bosluk": 3.75
+ },
+ {
+  "id": "meger",
+  "metin": "Turns out, they weren't attacking. They just needed an outlet.",
+  "bosluk": 0.65
+ },
+ {
+  "id": "sabah",
+  "metin": "Six A.M. Zero robots.",
+  "bosluk": 0.65
+ },
+ {
+  "id": "hala",
+  "metin": "But his phone is still at one percent.",
+  "bosluk": 0.65
+ },
+ {
+  "id": "kablo",
+  "metin": "He never plugged it in.",
+  "bosluk": 0.55
+ },
+ {
+  "id": "sucu",
+  "metin": "He blames the outlet.",
+  "bosluk": 0.45
+ },
+ {
+  "id": "yine",
+  "metin": "And pulls the other plug.",
+  "bosluk": 0
+ }
+]

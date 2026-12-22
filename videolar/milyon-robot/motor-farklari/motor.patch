@@ -1,0 +1,71 @@
+--- a/src/gfx.js
++++ b/src/gfx.js
+@@ -57,7 +57,7 @@
+ float shadow(vec3 wp, vec3 n){
+   vec4 s=uShadowM*vec4(wp+n*.03,1.); vec3 c=s.xyz/s.w*.5+.5; if(uShadowOn<.5||c.x<0.||c.y<0.||c.x>1.||c.y>1.||c.z>1.) return 1.;
+   float r=0.; vec2 px=1./vec2(textureSize(uShadow,0));
+-  for(int i=-1;i<=1;i++)for(int j=-1;j<=1;j++) r+=step(c.z-.0012, textureLod(uShadow,c.xy+vec2(i,j)*px,0.).r);
++  for(int i=-1;i<=1;i++)for(int j=-1;j<=1;j++) r+=step(c.z-.0018, textureLod(uShadow,c.xy+vec2(i,j)*px,0.).r);
+   return smoothstep(.25,.75,r/9.);
+ }
+ void main(){
+@@ -85,7 +85,7 @@
+   base*=1.+uPaint*(pn-.58)*(1.-alphaDecal*.8);
+   float ndl=dot(n,uKeyDir); float sh=shadow(vWp,n); float lit=smoothstep(-.03,.05,ndl+ (pn-.55)*.10)*sh;
+   vec3 L=uAmb*(.86+.2*n.y)*uShade + uKey*lit*(.86+.14*smoothstep(0.,1.,ndl));
+-  for(int i=0;i<${NL};i++){ vec3 d=uPL[i].xyz-vWp; float l=length(d); float at=clamp(1.-l/uPL[i].w,0.,1.); at*=at; float nl=dot(n,d/l); L+=uPC[i]*at*(smoothstep(-.12,.10,nl)*.75+.25*max(nl,0.)+.08); }
++  for(int i=0;i<${NL};i++){ if(uPL[i].y<-900.) break; vec3 d=uPL[i].xyz-vWp; if(dot(d,d)>uPL[i].w*uPL[i].w) continue; float l=length(d); float at=clamp(1.-l/uPL[i].w,0.,1.); at*=at; float nl=dot(n,d/l); L+=uPC[i]*at*(smoothstep(-.12,.10,nl)*.75+.25*max(nl,0.)+.08); }
+   L=mix(L,vec3(1.),uFlat);
+   vec3 c=base*L; 
+   float fr=1.-max(dot(n,V),0.); c+=uRim*uRimK*uRimM*smoothstep(.62,.78,fr)*(.35+.65*smoothstep(-.2,.5,ndl))*(base*.6+.25);
+@@ -119,7 +119,7 @@
+ void main(){ float a=1.; vec3 c=uColor*vC; vec2 q=vU*2.-1.; float r=length(q);
+  if(uKind<.5){ a=pow(max(1.-r,0.),2.2);} else if(uKind<1.5){ vec4 m=texture(uMap,vU); a=m.a; c*=m.rgb; }
+  else if(uKind<2.5){ a=(1.-smoothstep(.2,1.,vU.y))*smoothstep(0.,.06,vU.y+.06)*(1.-pow(abs(q.x),3.)); } else if(uKind<3.5){ a=1.-smoothstep(.82,.98,r);} else if(uKind<4.5){ float s=max(0.,1.-abs(q.x)*14.*(1.+abs(q.y)*0.))*pow(1.-abs(q.y),1.5)+max(0.,1.-abs(q.y)*14.)*pow(1.-abs(q.x),1.5); a=min(1.,s+pow(max(1.-r*2.6,0.),2.)); }
+- else if(uKind<5.5){ a=1.-smoothstep(.3,1.,r); } else { a=smoothstep(.80,.86,r)*(1.-smoothstep(.93,.99,r))*step(.35,abs(q.x)); }
++ else if(uKind<5.5){ a=1.-smoothstep(.3,1.,r); } else { a=smoothstep(.80,.86,r)*(1.-smoothstep(.93,.99,r))*smoothstep(.22,.62,abs(q.x)); }
+  float ds=lz(texture(tDepth,gl_FragCoord.xy/uRes).r), dz=lz(gl_FragCoord.z); a*=clamp((ds-dz)/uSoft,0.,1.);
+  a*=uOp*vA; if(a<.002) discard; o=vec4(c*a, uAdd>.5?0.:a); }`;
+ export const FXG={tDepth:{value:null},uRes:{value:new THREE.Vector2(W,H)},uNear:{value:.05},uFar:{value:200}};
+@@ -140,7 +140,7 @@
+     this.g=new THREE.WebGLRenderTarget(W,H,{count:2,type:THREE.HalfFloatType,minFilter:THREE.NearestFilter,magFilter:THREE.NearestFilter,depthTexture:new THREE.DepthTexture(W,H,THREE.FloatType)});
+     this.ink=new THREE.WebGLRenderTarget(W,H,hf); this.acc=new THREE.WebGLRenderTarget(W,H,{...hf,type:THREE.FloatType});
+     this.b1=new THREE.WebGLRenderTarget(W/4,H/4,hf); this.b2=new THREE.WebGLRenderTarget(W/4,H/4,hf); this.out=new THREE.WebGLRenderTarget(W,H,{depthBuffer:false});
+-    const SM=4096; this.sm=new THREE.WebGLRenderTarget(SM,SM,{depthTexture:new THREE.DepthTexture(SM,SM,THREE.FloatType),minFilter:THREE.NearestFilter,magFilter:THREE.NearestFilter}); this.sc=new THREE.OrthographicCamera(-10,10,10,-10,.1,80);
++    const SM=2048; this.sm=new THREE.WebGLRenderTarget(SM,SM,{depthTexture:new THREE.DepthTexture(SM,SM,THREE.FloatType),minFilter:THREE.NearestFilter,magFilter:THREE.NearestFilter}); this.sc=new THREE.OrthographicCamera(-10,10,10,-10,.1,80);
+     FXG.tDepth.value=this.g.depthTexture;
+     this.mInk=qm(`uniform sampler2D tC,tN,tD; uniform float uN,uF,uR,uFar0,uFar1; uniform vec3 uInk;
+      float lz(float d){ return uN*uF/(uF-d*(uF-uN)); }
+--- a/src/kit.js
++++ b/src/kit.js
+@@ -44,6 +44,6 @@
+   set(f, w, up = V3(0, 1, 0)) { const a = V3(), b = V3(), t = V3(), sd = V3(), n = V3(); for (let i = 0; i <= this.s; i++) { const u = i / this.s; f(u, a); f(Math.min(1, u + .004), b); f(Math.max(0, u - .004), t); t.subVectors(b, t).normalize(); const U2 = typeof up === 'function' ? up(u) : up; sd.copy(U2).addScaledVector(t, -U2.dot(t)).normalize(); n.crossVectors(t, sd); const hw = (typeof w === 'function' ? w(u) : w) * .5; for (let k = 0; k < 2; k++) { const j = (i * 2 + k) * 3, q = k ? hw : -hw; this.P[j] = a.x + sd.x * q; this.P[j + 1] = a.y + sd.y * q; this.P[j + 2] = a.z + sd.z * q; this.N[j] = n.x; this.N[j + 1] = n.y; this.N[j + 2] = n.z; } } this.g.attributes.position.needsUpdate = true; this.g.attributes.normal.needsUpdate = true; }
+ }
+ // ---- ışık/duman kartları ve toon toz bulutları
+-export class Sprites { constructor(scene, n, o) { this.n = n; const g = new THREE.PlaneGeometry(1, 1); this.a = new THREE.InstancedBufferAttribute(new Float32Array(n * 4), 4); g.setAttribute('aFx', this.a); this.o = new THREE.InstancedMesh(g, fx(o), n); this.o.frustumCulled = false; scene.add(this.o); this.q = new THREE.Quaternion(); this.c = 0; } begin(cam) { this.q.copy(cam.quaternion); this.c = 0; } add(p, s, c = [1, 1, 1], al = 1, rot = 0) { if (this.c >= this.n) return; const i = this.c++; _q2.copy(this.q); if (rot) _q2.multiply(_q3.setFromAxisAngle(_z, rot)); _m2.compose(_v2.set(p[0], p[1], p[2]), _q2, _v3.set(Array.isArray(s) ? s[0] : s, Array.isArray(s) ? s[1] : s, 1)); this.o.setMatrixAt(i, _m2); this.a.array.set([c[0], c[1], c[2], al], i * 4); } end() { for (let i = this.c; i < this.n; i++) this.o.setMatrixAt(i, ZERO); this.o.instanceMatrix.needsUpdate = true; this.a.needsUpdate = true; } }
++export class Sprites { constructor(scene, n, o) { this.n = n; const g = new THREE.PlaneGeometry(1, 1); this.a = new THREE.InstancedBufferAttribute(new Float32Array(n * 4), 4); g.setAttribute('aFx', this.a); this.o = new THREE.InstancedMesh(g, fx(o), n); this.o.frustumCulled = false; scene.add(this.o); this.q = new THREE.Quaternion(); this.c = 0; } begin(cam) { this.q.copy(cam.quaternion); this.c = 0; } add(p, s, c = [1, 1, 1], al = 1, rot = 0) { if (this.c >= this.n) return; const i = this.c++; _q2.copy(this.q); if (rot) _q2.multiply(_q3.setFromAxisAngle(_z, rot)); _m2.compose(_v2.set(p[0], p[1], p[2]), _q2, _v3.set(Array.isArray(s) ? s[0] : s, Array.isArray(s) ? s[1] : s, 1)); this.o.setMatrixAt(i, _m2); this.a.array.set([c[0], c[1], c[2], al], i * 4); } end() { this.o.count = this.c; for (let i = this.c; i < this.n; i++) this.o.setMatrixAt(i, ZERO); this.o.instanceMatrix.needsUpdate = true; this.a.needsUpdate = true; } }
+ const _q2 = new THREE.Quaternion(), _q3 = new THREE.Quaternion(), _z = V3(0, 0, 1), _m2 = new THREE.Matrix4(), _v2 = V3(), _v3 = V3();
+-export class Inst { constructor(scene, geo, mat, n) { this.n = n; this.o = new THREE.InstancedMesh(geo, mat, n); this.o.frustumCulled = false; scene.add(this.o); this.c = 0; this.m = new THREE.Matrix4(); } begin() { this.c = 0; } add(p, e, s) { if (this.c < this.n) this.o.setMatrixAt(this.c++, TRS(this.m, p, e, s)); } end() { for (let i = this.c; i < this.n; i++) this.o.setMatrixAt(i, ZERO); this.o.instanceMatrix.needsUpdate = true; } }
++export class Inst { constructor(scene, geo, mat, n) { this.n = n; this.o = new THREE.InstancedMesh(geo, mat, n); this.o.frustumCulled = false; scene.add(this.o); this.c = 0; this.m = new THREE.Matrix4(); } begin() { this.c = 0; } add(p, e, s) { if (this.c < this.n) this.o.setMatrixAt(this.c++, TRS(this.m, p, e, s)); } end() { this.o.count = this.c; for (let i = this.c; i < this.n; i++) this.o.setMatrixAt(i, ZERO); this.o.instanceMatrix.needsUpdate = true; } }
+--- a/src/overlay.js
++++ b/src/overlay.js
+@@ -26,7 +26,7 @@
+       c.save(); const k = back(h.in), p = h.pop ?? 0; c.translate(...YER.hud); c.scale(k * (1 + p * .10) * YER.hk, k * (1 + p * .10) * YER.hk); c.translate((Math.sin(t * 90) * 5) * (h.shake ?? 0), (Math.cos(t * 77) * 4) * (h.shake ?? 0));
+       c.font = '88px Anton'; const nw = c.measureText(String(h.n)).width; c.font = '42px Anton'; c.letterSpacing = '1.5px'; const lw = c.measureText(h.label).width, cw = c.measureText(h.clock).width; c.letterSpacing = '0px'; const w = Math.max(40 + nw + 16 + lw + 42, 40 + cw + 42);
+       c.fillStyle = INK; rr(c, 0, 10, w, 174, 24); c.fill(); c.fillStyle = CREAM; rr(c, 0, 0, w, 174, 24); c.fill(); c.fillStyle = INK; rr(c, 6, 6, w - 12, 162, 18); c.fill();
+-      this.text(h.clock, 39, 59, 42, h.clockC ?? CREAM, 0, 'left', 1.5); const cy = 149; c.save(); c.translate(39 + nw / 2, cy - 38); c.scale(1 + p * .28, 1 + p * .28); this.text(String(h.n), -nw / 2, 38, 88, p > .55 ? '#ffffff' : h.col === 'g' ? GREEN : ORANGE, 0); c.restore(); this.text(h.label, 39 + nw + 16, cy, 42, CREAM, 0, 'left', 1.5); c.restore();
++      this.text(h.clock, 39, 59, 42, h.clockC ?? CREAM, 0, 'left', 1.5); const cy = 149; c.save(); c.translate(39 + nw / 2, cy - 38); { const z = 1 + p * (String(h.n).length > 4 ? .05 : .28); c.scale(z, z); }; this.text(String(h.n), -nw / 2, 38, 88, p > .55 ? '#ffffff' : h.col === 'g' ? GREEN : ORANGE, 0); c.restore(); this.text(h.label, 39 + nw + 16, cy, 42, CREAM, 0, 'left', 1.5); c.restore();
+     }
+     if (tag && tag.in > 0) { c.save(); const k = back(tag.in); c.translate(...YER.tag); c.scale(k * YER.hk, k * YER.hk); c.font = '46px Anton'; const w = c.measureText(tag.s).width + 70; c.fillStyle = INK; rr(c, 0, 2, w, 92, 16); c.fill(); c.fillStyle = CREAM; rr(c, 6, 4, w - 12, 72, 11); c.fill(); this.text(tag.s, 35, 58, 46, INK, 0); c.restore(); }
+     const g = this.g.find(g => t >= g.a - .02 && t < g.e - .02); if (g) { const u = (t - g.a + .02) / .14, k = .74 + .28 * back(u); c.save(); c.translate(...YER.cap); c.font = '90px Anton'; const sig = Math.min(1, W * .88 / (c.measureText(g.s).width * YER.ck + 1)); c.scale(k * YER.ck * sig, k * YER.ck * sig); const col = g.c ?? '#ffffff'; c.globalAlpha = Math.min(1, u * 3 + .35); c.fillStyle = INK; c.strokeStyle = INK; c.lineWidth = 17; c.lineJoin = 'miter'; c.miterLimit = 2.5; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.letterSpacing = '1px'; c.strokeText(g.s, 0, 43); c.strokeText(g.s, 0, 36); c.fillStyle = col; c.fillText(g.s, 0, 36); c.letterSpacing = '0px'; c.restore(); }
+--- a/araclar/render.mjs
++++ b/araclar/render.mjs
+@@ -9,7 +9,7 @@
+ const root = path.resolve(import.meta.dirname, '..'), arg = process.argv.slice(2), opt = {}, poz = []; for (let i = 0; i < arg.length; i++) arg[i].startsWith('--') ? opt[arg[i].slice(2)] = arg[++i] : poz.push(arg[i]);
+ const [film, mod, ...a] = poz, dur = m => { console.error('HATA: ' + m); process.exit(1); }; const MODLAR = ['kare', 'planlar', 'serit', 'taslak', 'final'];
+ if (!film || !MODLAR.includes(mod)) dur('kullanım: node araclar/render.mjs <film> ' + MODLAR.join('|') + ' ...'); const fd = path.join(root, 'filmler', film); if (!fs.existsSync(path.join(fd, 'film.json'))) dur(`filmler/${film}/film.json yok`); if (!fs.existsSync(path.join(fd, 'words.json'))) dur(`önce seslendir: python araclar/tts.py ${film}`);
+-const A = JSON.parse(fs.readFileSync(path.join(fd, 'film.json'), 'utf8')), W = A.en ?? 1920, H = A.boy ?? 1080, FPS = +(opt.fps ?? (mod === 'taslak' ? 30 : A.fps ?? 60)), DUR = A.sure; if (W % 4 || H % 4) dur('en ve boy 4 ile bölünmeli');
++const A = JSON.parse(fs.readFileSync(path.join(fd, 'film.json'), 'utf8')), OL = +(opt.olcek ?? 1), W = (A.en ?? 1920) * OL, H = (A.boy ?? 1080) * OL, FPS = +(opt.fps ?? (mod === 'taslak' ? 30 : A.fps ?? 60)), DUR = A.sure; if (W % 4 || H % 4) dur('en ve boy 4 ile bölünmeli');
+ const od = path.join(root, 'out', film); fs.mkdirSync(od, { recursive: true }); const out = f => path.resolve(opt.out ?? path.join(od, f)), ses = path.join(fd, 'ses', 'mix.wav');
+ if (spawnSync('ffmpeg', ['-version']).status !== 0) dur('ffmpeg PATH üzerinde bulunamadı');
+ 

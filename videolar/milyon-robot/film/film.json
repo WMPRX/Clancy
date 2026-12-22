@@ -1,0 +1,10 @@
+{
+  "ad": "1,000,000 Robots vs The Laziest Guard Alive", "dil": "en", "sure": 60, "en": 1080, "boy": 1920, "fps": 30, "lufs": -14,
+  "sesMotoru": "edge",
+  "roller": {
+    "anlatici": { "ses": "en-GB-OliverNeural", "hiz": "+8%", "perde": "-20Hz" },
+    "panik": { "ses": "en-US-RogerNeural", "hiz": "+30%", "perde": "+30Hz", "telsiz": true }
+  },
+  "tozRengi": "#cfd3e6", "kirintiRengi": "#ffd27a",
+  "vurgu": { "LAZIEST": "yesil", "MILLION": "sari", "ONE MILLION": "sari", "RED PLUG": "turuncu", "RED": "turuncu", "ROBOTS": "turuncu", "DIE": "turkuaz", "AWAKE!": "turuncu", "RUN!": "turuncu", "CHAIR WARM": "pembe", "WARM": "pembe", "MOVEMENT": "sari", "THREE YEARS": "yesil", "FURNITURE": "pembe", "TEA": "sari", "TEA!": "turuncu", "SUGARS": "pembe", "TWO SUGARS": "pembe", "ONE INCH": "turuncu", "ZERO": "yesil", "OUTLET": "pembe", "AN OUTLET": "pembe", "ONE PERCENT": "sari", "OTHER PLUG": "turuncu" }
+}
