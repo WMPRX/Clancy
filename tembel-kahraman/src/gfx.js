@@ -181,7 +181,7 @@ export class Pipeline{
       const s=step(i,n,(i+.5)/n); const cam=s.cam; scene.updateMatrixWorld(); if(i===0) this.shadow(scene,shadowC,shadowE);
       const hazir=(cam,asp)=>{ cam.near=.05; cam.far=200; cam.aspect=asp; cam.updateProjectionMatrix(); cam.updateMatrixWorld(true); }; hazir(cam,s.cam2?W/2/H:W/H);
       const jx=halt(i,2)-.5, jy=halt(i,3)-.5; const e=cam.projectionMatrix.elements; e[8]-=jx*2/W; e[9]-=jy*2/H;
-      if(s.ap>0){ const k=(i*7)%n; const rr=Math.sqrt((k+.5)/n)*s.ap, th=k*2.399963; const dx=Math.cos(th)*rr, dy=Math.sin(th)*rr; const X=V3().setFromMatrixColumn(cam.matrixWorld,0), Y=V3().setFromMatrixColumn(cam.matrixWorld,1); cam.position.addScaledVector(X,dx).addScaledVector(Y,dy); cam.updateMatrixWorld(true); e[8]-=e[0]*dx/s.focus; e[9]-=e[5]*dy/s.focus; }
+      if(s.ap>0){ const k=(i*7)%n; const rr=Math.sqrt((k+.5)/n)*s.ap*.5, th=k*2.399963; const dx=Math.cos(th)*rr, dy=Math.sin(th)*rr; const X=V3().setFromMatrixColumn(cam.matrixWorld,0), Y=V3().setFromMatrixColumn(cam.matrixWorld,1); cam.position.addScaledVector(X,dx).addScaledVector(Y,dy); cam.updateMatrixWorld(true); e[8]-=e[0]*dx/s.focus; e[9]-=e[5]*dy/s.focus; }
       cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert(); cam.matrixWorldInverse.copy(cam.matrixWorld).invert();
       this.mInk.uniforms.uDon.value=i*1.37; this.mInk.uniforms.uTan.value=1/cam.projectionMatrix.elements[5]; r.setRenderTarget(this.g); r.setClearColor(G.uFog.value,1); r.clear(true,true,false);
       if(s.cam2){ // gerçek bölünmüş ekran: sol yarı cam, sağ yarı cam2
