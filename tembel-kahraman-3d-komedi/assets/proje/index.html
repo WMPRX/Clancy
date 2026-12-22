@@ -1,0 +1,3 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Anton;src:url(fonts/Anton-Regular.ttf)}body{margin:0;background:#000}</style><canvas id="c"></canvas>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">const q=new URLSearchParams(location.search),e=q.get('modul')||`filmler/${q.get('film')}/film.js`;import('./'+e).then(m=>m.default()).then(()=>{window.READY=true}).catch(e=>{window.FAIL=e.stack||String(e);console.error(window.FAIL)});</script>

@@ -1,0 +1,41 @@
+{
+  "ad": "Mumya Müzesi",
+  "dil": "en",
+  "sure": 30,
+  "en": 1920,
+  "boy": 1080,
+  "fps": 60,
+  "sesMotoru": "edge",
+  "roller": {
+    "anlatici": {
+      "ses": "en-GB-OliverNeural",
+      "hiz": "+14%",
+      "perde": "-20Hz"
+    },
+    "panik": {
+      "ses": "en-US-RogerNeural",
+      "hiz": "+30%",
+      "perde": "+30Hz",
+      "telsiz": true
+    }
+  },
+  "vurgu": {
+    "HUNDRED": "sari",
+    "A HUNDRED": "sari",
+    "MUMMY": "turuncu",
+    "MUMMIES": "turuncu",
+    "GOLDEN": "sari",
+    "SCARAB": "sari",
+    "NOODLES": "sari",
+    "CARDIO": "pembe",
+    "THREAD": "sari",
+    "SHY": "pembe",
+    "COLD": "turkuaz",
+    "LAZIEST": "yesil",
+    "ZERO": "yesil",
+    "LOOSE": "yesil",
+    "GUS": "turuncu",
+    "AWAKE!": "turuncu",
+    "RUN!": "turuncu"
+  }
+}
