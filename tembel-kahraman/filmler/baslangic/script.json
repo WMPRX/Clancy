@@ -1,0 +1,15 @@
+[
+  { "id": "kanca",  "metin": "Dünyanın en üşengeç kasiyeri, bu geceyi atlatabilir mi?", "bosluk": 0.30, "giris": 0.04 },
+  { "id": "yuz",    "metin": "Yüz penguen.", "bosluk": 0.24 },
+  { "id": "bir",    "metin": "Bir kasiyer.", "bosluk": 0.22 },
+  { "id": "sifir",  "metin": "Sıfır telaş.", "bosluk": 0.42 },
+  { "id": "kural",  "metin": "Tek kural var. Buzluğu açma.", "bosluk": 0.34 },
+  { "id": "ama",    "metin": "Ama kolası ılık.", "bosluk": 1.05 },
+  { "id": "panik",  "metin": "Nuri, kaçtılar! Koş!", "bosluk": 0.18, "rol": "panik" },
+  { "id": "kosmaz", "metin": "Koşmuyor.", "bosluk": 0.20 },
+  { "id": "spor",   "metin": "O, spor.", "bosluk": 0.40 },
+  { "id": "tabela", "metin": "Bir tabela asıyor.", "bosluk": 0.34 },
+  { "id": "sira",   "metin": "Meğer penguenler sırayı severmiş.", "bosluk": 1.10 },
+  { "id": "hala",   "metin": "Ama kolası hâlâ ılık.", "bosluk": 0.55 },
+  { "id": "yine",   "metin": "O da buzluğu yine açıyor.", "bosluk": 0 }
+]

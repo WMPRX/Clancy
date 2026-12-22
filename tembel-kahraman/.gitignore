@@ -1,0 +1,9 @@
+node_modules/
+out/*
+!out/uzayli-kargo/
+out/uzayli-kargo/*
+!out/uzayli-kargo/uzayli-kargo.mp4
+filmler/*/ses/*.wav
+filmler/*/ses/*.npy
+filmler/*/ses/parca*/
+__pycache__/
