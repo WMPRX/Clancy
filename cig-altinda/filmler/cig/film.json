@@ -1,16 +1,18 @@
 {
  "ad": "Çığ Altında",
  "dil": "tr",
- "sure": 85.2,
+ "sure": 80.5,
  "en": 1080,
  "boy": 1920,
  "fps": 60,
  "lufs": -14,
- "sesMotoru": "kokoro",
+ "sesMotoru": "elevenlabs",
  "roller": {
   "anlatici": {
-   "ses": "bm_george",
-   "hiz": 1.0
+   "elevenlabs": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_v4"
+   }
   }
  },
  "tozRengi": "#eef4ff",
@@ -39,18 +41,18 @@
  },
  "ornek": [
   [
-   1.2,
-   2.0,
+   1.5,
+   2.2,
    5
   ],
   [
-   4.3,
-   6.1,
+   4.51,
+   6.49,
    6
   ],
   [
-   55.85,
-   57.45,
+   51.83,
+   53.45,
    9
   ]
  ]

@@ -34,10 +34,12 @@ def eleven(l, mp3):  # film.json > roller.<rol>.elevenlabs = {"voice_id": "...",
     r = ayar(l).get('elevenlabs') or {}; k = os.environ.get('ELEVENLABS_API_KEY')
     if not k: raise SystemExit('ELEVENLABS_API_KEY ortam değişkeni yok')
     if not r.get('voice_id') or not r.get('model_id'): raise SystemExit('elevenlabs için voice_id ve model_id gerekli. Modeller: GET https://api.elevenlabs.io/v1/models')
-    g = {'text': l['metin'], 'model_id': r['model_id'], **({'voice_settings': r['voice_settings']} if 'voice_settings' in r else {})}
+    g = {'text': l['metin'], 'model_id': r['model_id'], **({'voice_settings': r['voice_settings']} if 'voice_settings' in r else {}), 'language_code': AYAR.get('dil', 'en')}; i = next(n for n, q in enumerate(LN) if q['id'] == l['id'])
+    if i: g['previous_text'] = ' '.join(q['metin'] for q in LN[max(0, i - 2):i])  # komşu satırlar tonlamayı bütünler
+    if i + 1 < len(LN): g['next_text'] = LN[i + 1]['metin']
     try: y = json.load(urllib.request.urlopen(urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{r["voice_id"]}/with-timestamps', json.dumps(g).encode(), {'xi-api-key': k, 'content-type': 'application/json'}), timeout=120))
     except urllib.error.HTTPError as e: raise SystemExit(f'ElevenLabs {e.code}: {e.read()[:300].decode(errors="replace")}')
-    open(mp3, 'wb').write(base64.b64decode(y['audio_base64'])); q = y['alignment']; return harften(q['characters'], q['character_start_times_seconds'], q['character_end_times_seconds'])
+    open(mp3, 'wb').write(base64.b64decode(y['audio_base64'])); q = y['alignment']; print('  ', l['id'], y.get('quality_check')); return harften(q['characters'], q['character_start_times_seconds'], q['character_end_times_seconds'])
 def kokoro(l, wav):  # yerel Kokoro-82M (modeller/): film.json > "sesMotoru": "kokoro", roller.<rol>.ses = "bm_george", hiz = 0.95 gibi sayı
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import kokoro_tr as K; r = ayar(l); K.yukle(r['ses']); w, z, ph = K.seslendir(l.get('okunus', l['metin']), float(r.get('hiz', 1))); wavfile.write(wav, 24000, w.astype(np.float32)); print('  ', l['id'], ph); ks = l['metin'].split(); return [[re.sub(r'[,:;.?!"]', '', k), a, b] for k, (_, a, b) in zip(ks, z)]
 def coz(p): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout, np.float32).copy()
