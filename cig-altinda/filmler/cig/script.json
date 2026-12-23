@@ -1,0 +1,93 @@
+[
+ {
+  "id": "kanca",
+  "metin": "Kar fırtınasında bir çığ iki dağcıyı saniyeler içinde metrelerce karın altına gömdü.",
+  "bosluk": 0.45,
+  "giris": 0.25,
+  "hiz": 1.16
+ },
+ {
+  "id": "karanlik",
+  "metin": "Zifiri karanlıkta ne gökyüzü belliydi ne de yer.",
+  "bosluk": 0.4,
+  "hiz": 1.08
+ },
+ {
+  "id": "sikisti",
+  "metin": "İkisi de kar kütlesinin içinde hareketsiz sıkışıp kaldı.",
+  "bosluk": 0.4,
+  "hiz": 1.12
+ },
+ {
+  "id": "rehber",
+  "metin": "Genç dağcı panikle etrafı kazmaya hazırlanırken, yaşlı rehber fısıldayarak ona durmasını söyledi ve ağzından küçük bir damla tükürük bıraktı.",
+  "bosluk": 0.75,
+  "hiz": 1.16
+ },
+ {
+  "id": "ofke",
+  "metin": "Genç adam öfkeyle inledi:",
+  "bosluk": 0.22,
+  "hiz": 1.14
+ },
+ {
+  "id": "oksijen",
+  "metin": "\"Burada oksijenimiz bitiyor, sen ne saçmalıyorsun!\"",
+  "bosluk": 0.35,
+  "hiz": 1.2
+ },
+ {
+  "id": "esme",
+  "metin": "Hemen yukarı sandığı yöne doğru deli gibi kar eşmeye başladı.",
+  "bosluk": 0.5,
+  "hiz": 1.2
+ },
+ {
+  "id": "sert",
+  "metin": "Birkaç saniye sonra parmakları daha sert bir tabakaya çarptı; nefes almak her geçen an biraz daha zorlaşıyordu.",
+  "bosluk": 0.55,
+  "hiz": 1.16
+ },
+ {
+  "id": "sakin",
+  "metin": "Yaşlı rehber ise sakin kaldı.",
+  "bosluk": 0.6,
+  "hiz": 1.02
+ },
+ {
+  "id": "cene",
+  "metin": "Tükürüğün çenesinden sağ yanağına doğru süzüldüğünü hissedince başını hemen tam tersi yöne çevirdi.",
+  "bosluk": 0.6,
+  "hiz": 1.12
+ },
+ {
+  "id": "yon",
+  "metin": "Görüyorsunuz ya, kalın karın içinde baş aşağı gömüldüğünüzde yön duygunuz tamamen kaybolur.",
+  "bosluk": 0.45,
+  "hiz": 1.12
+ },
+ {
+  "id": "ters",
+  "metin": "Genç adam yukarı sandığı için aslında toprağa, yani aşağıya doğru kazıyordu.",
+  "bosluk": 0.55,
+  "hiz": 1.14
+ },
+ {
+  "id": "yercekimi",
+  "metin": "Yerçekimi ise karanlıkta bile yanılmaz; tükürük daima aşağı akar.",
+  "bosluk": 0.65,
+  "hiz": 1.08
+ },
+ {
+  "id": "delik",
+  "metin": "Rehber karın inceldiği yöne kazarak hava deliği açtı ve kurtulmalarını sağladı.",
+  "bosluk": 0.7,
+  "hiz": 1.14
+ },
+ {
+  "id": "ders",
+  "metin": "Bazen karanlıktan çıkmanın yolu daha hızlı kazmak değil, yerçekimini dinlemektir.",
+  "bosluk": 0.2,
+  "hiz": 1.04
+ }
+]

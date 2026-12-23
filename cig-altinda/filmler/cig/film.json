@@ -1,0 +1,57 @@
+{
+ "ad": "Çığ Altında",
+ "dil": "tr",
+ "sure": 85.2,
+ "en": 1080,
+ "boy": 1920,
+ "fps": 60,
+ "lufs": -14,
+ "sesMotoru": "kokoro",
+ "roller": {
+  "anlatici": {
+   "ses": "bm_george",
+   "hiz": 1.0
+  }
+ },
+ "tozRengi": "#eef4ff",
+ "kirintiRengi": "#eaf3ff",
+ "vurgu": {
+  "ÇIĞ": "turuncu",
+  "ZİFİRİ": "turkuaz",
+  "SIKIŞIP": "turuncu",
+  "TÜKÜRÜK": "yesil",
+  "TÜKÜRÜĞÜN": "yesil",
+  "OKSİJENİMİZ": "turuncu",
+  "SAÇMALIYORSUN!": "turuncu",
+  "YUKARI": "sari",
+  "SERT": "turuncu",
+  "SAKİN": "yesil",
+  "SAĞ": "sari",
+  "TERSİ": "sari",
+  "BAŞ AŞAĞI": "pembe",
+  "TOPRAĞA": "turuncu",
+  "AŞAĞIYA": "pembe",
+  "YERÇEKİMİ": "sari",
+  "AŞAĞI": "pembe",
+  "HAVA": "turkuaz",
+  "KURTULMALARINI": "yesil",
+  "YERÇEKİMİNİ": "sari"
+ },
+ "ornek": [
+  [
+   1.2,
+   2.0,
+   5
+  ],
+  [
+   4.3,
+   6.1,
+   6
+  ],
+  [
+   55.85,
+   57.45,
+   9
+  ]
+ ]
+}
