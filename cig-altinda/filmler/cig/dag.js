@@ -79,7 +79,7 @@ export class Kesit {
     const sg = this.sol = group(g, [1.02, .02, .30]), pb = toon({ color: '#f08fa4', paint: .15, gloss: .25, ps: 14, tex: [.3, 0, 0, 0] }); this.solT = new Tube(pb, sg, 20, 14); this.solB = M(mesh(sph(0, 0, 0, .062), [-.08, -.08, -.08, .08, .08, .08], 24), pb, null, sg); this.solG = [-1, 1].map(s => { const e = group(sg); M(mesh(sph(0, 0, 0, .040), [-.05, -.05, -.05, .05, .05, .05], 22), toon({ color: '#fdfbf4', flat: .5 }), null, e); e.userData.b = M(mesh(sph(0, 0, 0, .017), [-.025, -.025, -.025, .025, .025, .025], 14), toon({ color: '#1b1428', flat: 1 }), [0, 0, .031], e); return e; });
     // dağılan kar yumruları (kazı cephesini örter)
     this.yum = new Inst(sc, mesh((a, b, c) => ell(0, 0, 0, .20, .15, .17)(a, b, c) + .02 * S(a * 24) * S(b * 21 + c * 9) + .012 * S(c * 40), [-.26, -.2, -.23, .26, .2, .23], 26), this.yumM = toon({ ...KAR, color: '#a9c3ea', tex: [.4, .2, .9, .3] }), 90);
-    this.arka = M(new THREE.PlaneGeometry(40, 26), toon({ color: '#4f74b8', flat: .7, paint: .1, rim: 0, crease: false }), [0, 8, -9], g); this.arka.layers.set(1);
+    this.arka = M(new THREE.PlaneGeometry(40, 26), toon({ color: '#4f74b8', flat: .7, paint: .16, ps: .3, rim: 0, crease: false }), [0, 8, -9], g); this.arka.layers.set(1);
   }
   goster(v, k = 0, lev = false) { this.g.visible = v; this.kar.forEach((q, i) => q.visible = i === k); this.ort.visible = k === 0 && !lev; this.top.visible = !this.ort.visible; this.sol.visible = this.yon.visible = this.yon2.visible = false; this.lev.forEach(l => l.visible = lev); }
   // solucan: u 0..1 dışarı çıkış, bak [x,y] göz yönü
