@@ -12,9 +12,10 @@ if not KAT:
     pr = [(k, None) for k in ('amb', 'sfx', 'mus0', 'mus1')] if yalniz else [(k, subprocess.Popen([sys.executable, os.path.abspath(__file__)], env={**os.environ, 'KATMAN': k, 'OMP_NUM_THREADS': '1'})) for k in ('amb', 'sfx', 'mus0', 'mus1')]
     if any([p.wait() for _, p in pr if p]): raise SystemExit('ses katmanı üretilemedi')
     for k, _ in pr:
-        z = np.load(os.path.join(td, k + '.npz')); B = {'a': amb, 's': sfx, 'm': mus}[k[0]]; B.x += z['x']; B.send += z['send']; k[0] == 'm' and stops.extend(map(tuple, z['stops']))
+        z = np.load(os.path.join(td, k + '.npz')); B = {'a': amb, 's': sfx, 'm': mus}[k[0]]; B.x += z['x']; B.send += z['send']; k[0] == 'm' and stops.extend(map(tuple, z['stops'])); z.close()
     stops = sorted(set(stops)); sys.modules['sesmotoru'].stops[:] = stops
-    bitir(muzik_db=float(os.environ.get('MUZ', 3.4)), efekt_db=float(os.environ.get('EFK', 1.0))); sys.exit(0)
+    bj = os.path.join(FILM, 'ses', 'bogulan.json'); BG = list(json.load(open(bj)).values()) if os.path.exists(bj) else []  # bkz. bogulan.py
+    bitir(soz_guc=[(a, b, g) for a, b, g, _ in BG], kis=[(a, b, k) for a, b, _, k in BG], muzik_db=float(os.environ.get('MUZ', 3.4)), efekt_db=float(os.environ.get('EFK', 1.0))); sys.exit(0)
 S = sfx.add if KAT == 'sfx' else (lambda *x, **k: None); bed = bed if KAT == 'amb' else (lambda *x, **k: None)
 rng = np.random.default_rng({'amb': 11, 'sfx': 12, 'mus0': 13, 'mus1': 14}[KAT])
 def kaydet(): B = {'a': amb, 's': sfx, 'm': mus}[KAT[0]]; np.savez(os.path.join(FILM, 'ses', '.katman', KAT + '.npz'), x=B.x.astype(np.float32), send=B.send.astype(np.float32), stops=np.array(stops or [(0, 0)])[: len(stops)].reshape(-1, 2)); sys.exit(0)

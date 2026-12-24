@@ -220,7 +220,7 @@ def limit(x, ceil, p=None):  # p: önceden ölçülmüş gerçek tepe zarfı (uz
 def lufs(x):
     y = x.copy(); f0, G_, Q_ = 1681.974, 3.99984, .7071752; K = np.tan(PI * f0 / SR); Vh = 10 ** (G_ / 20); Vb = Vh ** .4996667; a0 = 1 + K / Q_ + K * K; y = sg.lfilter([(Vh + Vb * K / Q_ + K * K) / a0, 2 * (K * K - Vh) / a0, (Vh - Vb * K / Q_ + K * K) / a0], [1, 2 * (K * K - 1) / a0, (1 - K / Q_ + K * K) / a0], y, axis=0); f0, Q_ = 38.13547, .5003270; K = np.tan(PI * f0 / SR); a0 = 1 + K / Q_ + K * K; y = sg.lfilter([1, -2, 1], [1, 2 * (K * K - 1) / a0, (1 - K / Q_ + K * K) / a0], y, axis=0)
     H = int(.1 * SR); e = (y ** 2).sum(1)[:len(y) // H * H].reshape(-1, H).mean(1); b = np.convolve(e, np.ones(4) / 4, 'valid'); l = -.691 + 10 * np.log10(b + 1e-12); g = b[l > -70]; r = -.691 + 10 * np.log10(g.mean()) - 10; return -.691 + 10 * np.log10(b[(l > -70) & (l > r)].mean())
-def bitir(soz_guc=(), muzik_db=1.5, efekt_db=0.5, ortam_db=0.0, lufs_hedef=None, tavan=-1.6):
+def bitir(soz_guc=(), kis=(), muzik_db=1.5, efekt_db=0.5, ortam_db=0.0, lufs_hedef=None, tavan=-1.6):
     """Miksi yapar, ses/mix.wav ve ses/muzik_efekt.wav yazar. soz_guc: [(t0, t1, dB)] boğulan son kelimeyi yükseltmek için."""
     def rd(p): x = wavfile.read(p)[1].astype(float); return np.pad(x, (0, max(0, N - len(x))))[:N]
     global mus, sfx, amb; t = np.arange(N) / SR; v = np.zeros(N); vst = np.zeros((N, 2))
@@ -238,17 +238,21 @@ def bitir(soz_guc=(), muzik_db=1.5, efekt_db=0.5, ortam_db=0.0, lufs_hedef=None,
             x = hp(x, 75) + 1e-9 * np.random.default_rng(3).standard_normal(N)  # -180 dB taban: uzun sessizlikte denormal sayılar süzgeci kat kat yavaşlatıyordu
             for f, g, q in ((180, 1.5, .8), (380, -1.5, 1.0), (3300, 2.5, .8), (7200, -1.5, 2.5)): x = peakq(x, f, g, q)
             x = comp(x, -20, 2.6); x *= db(-17.0 - rmsdb(x, act(x))); pan = 0
-        for a, b, g in soz_guc: x = x * db(np.interp(t, [a - .04, a, b, b + .06], [0, g, g, 0]))
+        for a, b, g in soz_guc: d_ = slice(max(0, int((a - .05) * SR)), min(N, int((b + .07) * SR))); x[d_] *= db(np.interp(t[d_], [a - .04, a, b, b + .06], [0, g, g, 0]))
         return x, pan
     with ThreadPoolExecutor(3) as ex:
         for c_ in ex.map(rol, AYAR['roller'].items()):
             if c_: x, pan = c_; v += x; vst[:, 0] += x * (1 + pan); vst[:, 1] += x * (1 - pan)
     ir = mkir()
-    with ThreadPoolExecutor(3) as ex: mm, ss_, aa = ex.map(lambda b: b.out(ir)[:N], (mus, sfx, amb))
+    def bosalt(b): o = b.out(ir)[:N].astype(np.float32); b.x = b.send = None; return o  # uzun filmde bellek: katman biter bitmez bırakılır
+    mm, ss_, aa = map(bosalt, (mus, sfx, amb))
     gate = np.ones(N)
+    kg = np.ones(N)  # kis: [(t0, t1, dB)] o aralıkta müzik+efekt kısılır (boğulan kelime)
+    for a, b_, g_ in kis: d_ = slice(max(0, int((a - .15) * SR)), min(N, int((b_ + .25) * SR))); kg[d_] = np.minimum(kg[d_], db(np.interp(t[d_], [a - .12, a, b_, b_ + .2], [0, g_, g_, 0])))
     for a, b_ in stops: e_ = max(b_, a + .021); d_ = slice(max(0, int((a - .03) * SR)), min(N, int((e_ + .02) * SR))); gate[d_] *= np.interp(t[d_], [a - .02, a + .02, e_, e_ + .004], [1, .03, .03, 1])
     du = np.clip(env(v, .02, .16) / db(-20), 0, 1); mm *= (gate * (1 - .46 * du))[:, None] * db(-5.0 + muzik_db); ss_ = ss_ * db(-3.0 + efekt_db) * (1 - .42 * du)[:, None]; aa = aa * db(ortam_db)
-    mix = vst + mm + ss_ + aa; k = int(.012 * SR); mix[-k:] *= np.linspace(1, 0, k)[:, None]; hedef = lufs_hedef if lufs_hedef is not None else AYAR.get('lufs', -14.0); g = 0.0
+    mm *= kg[:, None]; ss_ = ss_ * kg[:, None]
+    mix = vst + mm + ss_ + aa; del vst, gate, kg; k = int(.012 * SR); mix[-k:] *= np.linspace(1, 0, k)[:, None]; hedef = lufs_hedef if lufs_hedef is not None else AYAR.get('lufs', -14.0); g = 0.0
     tp = os4(mix)
     for _ in range(5):
         out = limit(mix * db(g), db(tavan), tp * db(g)); fk = hedef - lufs(out)
