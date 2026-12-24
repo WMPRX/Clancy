@@ -75,7 +75,7 @@ export default async function () {
   add(T3, [0, 0, 1, 7], (t, lt) => {
     sifirla('alarm', 'koridor'); onden(.42); setLights(koridorL(t, 1)); lambaP(); tavanDuman(t, 7, -3.5, 1.2, 15);
     const D = [[4, 0, .02], [3, 1, .26], [2, 2, .50], [1, 3, .74]]; for (const [d, m, a] of D) { const o = ot.odalar[d], u = cl((lt - a) / .55); o.k.rotation.y = -1.9 * (u > 0 ? spring(lt, a, 13, 6) : 0); boom(t, T3 + a + .08, [o.s * 1.5, .1, o.z], 5, .5, .22, d);
-      if (lt > a + .06) { const w = ss(a + .06, a + .55, lt), x = lerp(o.s * 1.75, o.s * .62, w); kos(MS[m], [x, .22 * S(cl((lt - a) / .5) * PI), o.z - .15 - .55 * Math.max(0, lt - a - .4)], lerp(-o.s * PI / 2, PI, ss(a + .3, a + .8, lt)), t, m); } }
+      if (lt > a + .06) { const w = ss(a + .06, a + .55, lt), x = lerp(o.s * 1.75, o.s * .42, w); kos(MS[m], [x, .22 * S(cl((lt - a) / .5) * PI), o.z + .10 - .62 * Math.max(0, lt - a - .55)], lerp(-o.s * PI / 2, PI, ss(a + .3, a + .8, lt)), t, m); } }
     return view([.12 * S(lt), 1.42, -5.6 - lt * .35], [0, 1.25, 2], 45, { t, sh: shake(t, T3 + .1, .015, 3) });
   }, { ad: 'odalar' });
 
