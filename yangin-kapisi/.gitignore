@@ -1,0 +1,8 @@
+node_modules/
+out/
+__pycache__/
+*.wav
+# skill klasöründe zaten bulunan örnek filmler
+filmler/baslangic/
+filmler/mumya-muzesi/
+*.npy

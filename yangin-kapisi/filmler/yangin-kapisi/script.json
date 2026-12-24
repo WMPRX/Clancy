@@ -1,0 +1,18 @@
+[
+ {"id":"alarm","metin":"Eski bir otelde gece yarısı yangın alarmı çaldı.","bosluk":0.22,"giris":0.05},
+ {"id":"kosu","metin":"Dumanlı koridora çıkan konuklar panikle kapalı acil çıkış kapısına koştu.","bosluk":0.42},
+ {"id":"ama","metin":"Ama aralarındaki emekli itfaiyeci, kolu tutmadan önce elini ters çevirdi ve metal kapının üst kısmına elinin sırtıyla dokundu.","bosluk":0.45},
+ {"id":"isi","metin":"Isı yukarı yükseldiği için kapının üst yüzeyini kontrol ediyor, sıcaklığı ölçüyordu.","bosluk":0.32},
+ {"id":"guldu","metin":"Arkasındaki genç bir müşteri öfkeyle güldü:","bosluk":0.16},
+ {"id":"laf","metin":"\"Yangın var, kapıyı okşayacak zaman değil!\"","bosluk":0.30},
+ {"id":"itf","metin":"İtfaiyeci","bosluk":0.08},
+ {"id":"uyari","metin":"\"İçerisi fırın gibi, sakın açmayın!\"","bosluk":0.18},
+ {"id":"acti","metin":"diye bağırsa da genç müşteri dinlemeden kapıyı ardına kadar açtı.","bosluk":0.80},
+ {"id":"alev","metin":"İçeriden fışkıran yakıcı duman ve alev dalgası onu anında yere savurdu.","bosluk":0.55},
+ {"id":"kapat","metin":"İtfaiyeci hızla kapıyı geri kapattı ve herkesi diğer uçtaki balkona yönlendirdi.","bosluk":0.60},
+ {"id":"ders","metin":"Görüyorsunuz ya, yangında kapalı bir kapının ardındaki boşlukta sıcaklık yüzlerce dereceye çıkabilir.","bosluk":0.32},
+ {"id":"oksijen","metin":"Kapıyı aniden açtığınızda içeri hücum eden taze oksijen, alevi patlama gibi büyütür.","bosluk":0.50},
+ {"id":"tersi","metin":"Elinizin tersini kullandığınızda ise ısıyı hızla hissedersiniz;","bosluk":0.22},
+ {"id":"refleks","metin":"hem refleksle eliniz çekilir hem de tutacağınız avuç içiniz yanmaktan korunur.","bosluk":0.45},
+ {"id":"son","metin":"Bazen hayatınızı kapıyı hızlı açmak değil, açmadan önce elinizin sırtıyla sormak kurtarır.","bosluk":0}
+]

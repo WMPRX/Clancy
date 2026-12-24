@@ -1,0 +1,6 @@
+{
+ "ad":"Yangın Kapısı","dil":"tr","sure":74.2,"en":1080,"boy":1920,"fps":60,"lufs":-14,"sesMotoru":"elevenlabs",
+ "roller":{"anlatici":{"ses":"Liam","elevenlabs":{"voice_id":"TX3LPaxmHKxFdv7VOQHJ","model_id":"eleven_v4"}}},
+ "tozRengi":"#8d8794","kirintiRengi":"#ff9a3c",
+ "vurgu":{"YANGIN":"turuncu","ALARMI":"turuncu","GECE YARISI":"sari","ACİL ÇIKIŞ":"yesil","EMEKLİ":"sari","İTFAİYECİ":"sari","TERS ÇEVİRDİ":"sari","SIRTIYLA":"sari","SAKIN":"turuncu","AÇMAYIN!":"turuncu","FIRIN GİBİ":"turuncu","AÇTI":"turuncu","ALEV":"turuncu","SAVURDU":"turuncu","BALKONA":"yesil","YÜZLERCE":"turuncu","DERECEYE":"turuncu","OKSİJEN":"turkuaz","TAZE":"turkuaz","PATLAMA":"turuncu","TERSİNİ":"sari","REFLEKSLE":"sari","KORUNUR":"yesil","SORMAK":"sari","KURTARIR":"yesil","OKŞAYACAK":"pembe"}
+}
