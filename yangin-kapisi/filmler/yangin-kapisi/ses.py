@@ -30,7 +30,7 @@ def civ(p=1.0, d=.09): return nrm(chirp(1500 * p, d) + .4 * squeak(900 * p, 1300
 # ================= EFEKTLER =================
 S(.04, wind(1.5), -23, 0, .3); S(T2 - .28, whoosh(.28, 400, 2400, 1.0, .8), -17, 0, .1)
 # 2 zil: ilk an açıkta, sonra yatağa iner
-S(T2 + .02, zil(.55), -15, -.15, .2); S(T2 + .02, raw('metal_hit3', .22, 1.4, rel=.15), -17, -.1, .2)
+S(T2 + .02, zil(.55), -17, -.15, .2); S(T2 + .02, raw('metal_hit3', .22, 1.4, rel=.15), -17, -.1, .2)
 # 3 kapılar sırayla açılır
 for i, a in enumerate((.02, .26, .50, .74)): S(T3 + a, slam(1.1 + .08 * i, .2, .26), -11 - i, (.5, -.4, .3, -.2)[i], .3); S(T3 + a + .05, squeak(700 + 90 * i, 1100 + 80 * i, .10), -25, (.5, -.4, .3, -.2)[i], .2)
 adimlar(T3 + .3, T5 + .45, .072, -21, .6); S(T5 + .48, thud(90, .25, 18, .6), -11, 0, .2)
@@ -49,7 +49,7 @@ S(q('uyari') - .10, whoosh(.16, 500, 1700, 1.2, .8), -16, .15, .1); S(q('uyari')
 # 14 umursamaz adımlar
 adimlar(T14 + .05, T15 - .05, .21, -18, .15); S(T15 + .30, raw('metal_hit5', .16, 1.1, rel=.1), -17, .1, .2)
 # 15 TAK, sonra kapıya emilen hava
-e_tak(TAC); S(TAC + .02, squeak(300, 210, .22), -18, .1, .25); S(TAC + .20, sg.convolve(whoosh(max(.3, TF - TAC - .20), 500, 3600, 1.0, .96), [1.0]), -11, 0, .15)
+e_tak(TAC, -4); S(TAC + .02, squeak(300, 210, .22), -18, .1, .25); S(TAC + .20, sg.convolve(whoosh(max(.3, TF - TAC - .20), 500, 3600, 1.0, .96), [1.0]), -11, 0, .15)
 # 16-17 alev
 S(TF, burst(1.0), -5, 0, .35); S(TF, ates(1.6), -7, 0, .3); S(TF + .10, slam(.8, .4, .3), -13, -.5, .3); S(T17 - .05, ates(.7), -11, 0, .2); S(T17, whoosh(max(.3, YERE - T17), 2600, 500, .9, .3), -12, 0, .2)
 S(YERE, thud(62, .4, 11, .6), -5, 0, .25); S(YERE, crash(.5), -17, 0, .2); S(YERE + .12, squeak(900, 520, .50), -21, 0, .15); S(YERE + .74, pop(300), -14, 0, .1)
@@ -105,4 +105,4 @@ m_tembel(T29, T30 - .10)
 m_tembel(T30, DUR_ - .02, g=-1)             # sabah; el havada donunca susar
 m_bekleyis(DUR_ + .15, SIRT); m_zafer(q('son', 'b') + .02, b=.16); m_son(DUR - .28)
 
-bitir(soz_guc=[(TAC - .12, q('acti', 'b'), 2.5), (q('itf'), q('itf', 'b'), 1.5)])
+bitir(soz_guc=[(wd('alarm', 'çaldı'), q('alarm', 'b'), 2.5), (wd('alev', 'savurdu'), q('alev', 'b'), 3), (TAC - .12, q('acti', 'b'), 4.5), (q('itf'), q('itf', 'b'), 1.5)])
