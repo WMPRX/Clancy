@@ -1,0 +1,22 @@
+{
+ "ad": "Dört Kelepçe",
+ "dil": "tr",
+ "sure": 864.5,
+ "en": 1920,
+ "boy": 1080,
+ "fps": 60,
+ "lufs": -14,
+ "altyazi": false,
+ "roller": {
+  "A": {},
+  "S": {},
+  "D": {},
+  "U": {},
+  "P": {},
+  "O": {},
+  "N": {}
+ },
+ "vurgu": {},
+ "tozRengi": "#d8cdbf",
+ "kirintiRengi": "#9a9aa6"
+}

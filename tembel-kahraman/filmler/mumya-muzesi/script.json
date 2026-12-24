@@ -1,0 +1,19 @@
+[
+  {"id": "q", "metin": "Can the laziest man alive survive one night in a mummy museum?", "bosluk": 0.26, "giris": 0.04},
+  {"id": "hundred", "metin": "A hundred mummies.", "bosluk": 0.22},
+  {"id": "guard", "metin": "One guard.", "bosluk": 0.2},
+  {"id": "zero", "metin": "Zero ambition.", "bosluk": 0.4},
+  {"id": "rule", "metin": "One rule. Don't touch the golden scarab.", "bosluk": 0.34},
+  {"id": "lid", "metin": "But his noodles need a lid.", "bosluk": 0.8},
+  {"id": "three", "metin": "Three minutes later, they're ready.", "bosluk": 0.24},
+  {"id": "soare", "metin": "So are the mummies.", "bosluk": 0.62},
+  {"id": "boss", "metin": "Gus, they're awake! Run!", "bosluk": 0.16, "rol": "panik"},
+  {"id": "run", "metin": "He doesn't run.", "bosluk": 0.18},
+  {"id": "cardio", "metin": "That's cardio.", "bosluk": 0.34},
+  {"id": "thread", "metin": "Then he spots a loose thread.", "bosluk": 0.26},
+  {"id": "ties", "metin": "He ties it to the floor cleaner.", "bosluk": 2.2},
+  {"id": "shy", "metin": "Turns out, mummies are shy.", "bosluk": 0.7},
+  {"id": "six", "metin": "Six o'clock. Zero loose.", "bosluk": 0.26},
+  {"id": "cold", "metin": "But his noodles are cold.", "bosluk": 0.3},
+  {"id": "again", "metin": "So he makes another one.", "bosluk": 0}
+]

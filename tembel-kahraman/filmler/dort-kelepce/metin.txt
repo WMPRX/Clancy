@@ -1,0 +1,198 @@
+# id | rol | sonraki boşluk (sn) | metin   ([..] yalnız seslendirme yönergesidir)
+k1|A|.25|Dört yüz kiloluk çelik bar, dünyanın en iyi spor akademisindeki en güçlü adam… ve senin boynun.
+k2|A|.2|Bileğindeki her bir kelepçe dört yüz elli kilo.
+k3|A|.25|Bir insanın bugüne kadar yerden kaldırabildiği en ağır halter bile bunun yanında hafif kalır.
+k4|A|.5|Ve sen, bunlardan dördünü tam on yıldır taşıyorsun.
+k5|S|.9|[softly] [determined] Bu, ustam için.
+g1|A|.2|Üç hafta önce bütün stadyum sana gülüyordu.
+g2|A|.2|En yavaş öğrenci yüz metreyi on bir saniyede koşarken, senin kırk bir saniyeye ihtiyacın vardı.
+g3|A|.2|Çünkü üzerinde bir aile otomobili kadar, tam bir virgül sekiz ton yük taşıyordun.
+g4|A|.4|Buradaki kimse bunu bilmiyordu.
+g5|A|.2|Sıfır barfiks… Çünkü kollarından önce demir esniyordu.
+g6|A|.5|Dört yüz on iki öğrenci arasında, üst üste üçüncü yıldır, dört yüz on ikinci sıradasın.
+d1|A|.2|Akademideki her şeyi dört kişi kazanıyor.
+d2|A|.4|Ve şimdi dördü de sana doğru yürüyor.
+d3|A|.2|Sprinter. Silah patladıktan saniyenin yüzde on biri sonra fırlıyor.
+d4|A|.35|Yüzde onun altını kural kitabı “imkânsız” sayıp hatalı çıkış kabul ediyor.
+d5|A|.35|Ciritçi. Şimdiye kadar çizilmiş en uzak çizginin bile ötesine atıyor.
+d6|A|.35|Uzun olan. Kilitlediği birini bugüne kadar hiç kimse çözemedi.
+d7|A|.5|Ve Dev. Son üç yıldır altın panonun her satırında onun adı yazılı.
+y1|D|.15|[mocking] Seni buraya neden aldılar ki? Finallere üç hafta kaldı.
+y2|D|.4|[angry] Şu bileziklerini al ve bir daha sakın gelme.
+y3|A|.2|Sesini çıkarmıyorsun. Çantanı alıp kapıya yürüyorsun.
+y4|A|.2|Ama Dev, seni oradan kendi yöntemiyle çıkarmaya karar veriyor.
+y5|A|.25|Seni itiyor… fakat geriye kayan kendi ayakkabıları oluyor.
+y6|A|.2|Çünkü itiş gücü yere tutunmaya bağlıdır, tutuş ise kütleye.
+y7|A|.3|O sadece yüz elli kilo; önünde ise bir virgül sekiz tondan fazlası duruyor.
+y8|D|.7|[furious] Bu kadar zayıf biri asla benim dengim olamaz!
+y9|A|.15|Örse inen bir çekiç sesi yankılanıyor.
+y10|A|.6|Ve çığlık atan, örs değil.
+y11|A|.2|Kapıdan çıkıp gidiyorsun. Artık kimse gülmüyor.
+y12|A|.7|İçerideki her telefon bu anı kaydetti.
+u1|A|.2|Eve dönmüyorsun.
+u2|A|.25|On yıldır her akşam yaptığın gibi bin basamak tırmanıp, tanıdığın en ufak, en yaşlı adama gidiyorsun.
+u3|A|.25|Seni on yaşında yanına aldı; sobanın dibine bir şilte serdi ve kollarına dört demir kelepçe taktı.
+u4|A|.2|O günden beri her akşam kafana bir erik çekirdeği fırlatır.
+u5|A|.2|On yaşında başını bile kaldıramıyordun; çekirdek alnından seker, yavru köpek kapardı.
+u6|A|.2|On üçünde dizlerinin üzerindeydin.
+u7|A|.3|On yedisinde ayaktaydın, bileklerin çınlıyordu.
+u8|A|.3|Bu geceyse bakmadan, iki parmağının arasında yakalayıp kavanoza bırakıyorsun.
+u9|A|.5|Ustanın dudağının kenarı kıvrılıyor. On yıldır aldığın en büyük övgü bu.
+t1|S|.35|[frustrated] Usta, her testte yine kaldım. Bunlarla yürüyebiliyorum, koşabiliyorum. Neden hâlâ çıkaramıyorum?
+t2|U|.4|[calmly] O zaman hazır mısın, görelim. Taşa vur.
+t3|A|.2|Önündeki kaya evi kadar büyük.
+t4|A|.6|Ayaklarını yere sabitliyor, ucunda yarım ton demir asılı yumruğunu geriye çekiyor ve on yılı tek vuruşa sığdırıyorsun.
+t5|A|.4|Taşın umurunda bile değil. Boğumlarının da.
+t6|U|.5|[flatly] Hazır değilsin.
+t7|A|.2|Yine o iki kelime… On yıldır aynı iki kelime.
+t8|A|.2|Hazır olmanın ne demek olduğunu sana bir kez bile söylemedi.
+t9|A|.35|Her testte sonuncu, stadyumdan gülünerek kovulmuş… ve şimdi yine “hazır değilsin”.
+t10|A|.3|Kilit açılmadan önce, içinde bir şey kopuyor.
+t11|A|1.3|Kelepçenin birini çıkarıp, yarım tonu yeni üzerinden inmiş o kolla aynı kayaya vuruyorsun.
+t12|A|.25|Bilimsel bir gerçek: Sporcular üç hafta boyunca, gün boyu ağırlıklarının onda biri kadar yelek giyip çıkardığında, on santim daha yükseğe zıplar.
+t13|A|.4|Sen on yıldır kendi ağırlığının yirmi beş katını taşıyorsun.
+t14|A|.5|Elin titriyor. Köpek bile yanına sokulamıyor.
+t15|U|.3|[sternly] Geri tak.
+t16|A|.35|Çukura inip kelepçeyi iki kolunla sürüklüyor, bileğine kilitliyorsun.
+t17|S|.3|[desperate] Gördün mü? Ne yapabildiğimi gördün mü?
+t18|U|.4|[calmly] Onsuz ne yapabildiğini gördüm. Hazır değilsin.
+t19|S|.6|[coldly] Yarın beni bekleme.
+t20|A|.25|Başparmağının arkasında bir erik çekirdeği hazır bekliyor. Ama fırlatmıyor.
+t21|A|.3|İkiniz de tek kelime etmiyorsunuz.
+t22|A|.2|Sen basamaklardan inerken, bambuların arasına gizlenmiş o dört adamın üç adım yanından geçiyorsun; onları görmüyorsun.
+t23|A|.3|Telefonsuz bir yerde işini bitirmek için seni takip etmişler.
+t24|A|.2|Sis kayayı gizlemiş, sarsıntıyı da gök gürültüsü sanmışlar.
+t25|A|.35|Gördükleri tek şey, senin uzaklaştığın ve geride bıraktıkların: ufacık bir ihtiyar ve yarı kör bir köpek.
+t26|D|.35|[menacing] [quietly] Demek buraya sığınıyor.
+t27|A|.9|Senin için gelmişlerdi… ama daha kolay bir hedef buldular.
+n1|A|.2|Gece yarısından sonra geri dönüyorlar.
+n2|A|.3|Dev, ağır kaldırışlardan önce yaptığı gibi, tırmanırken bileklerini sarıyor.
+n3|D|.35|[whispers] Sakin ol, sadece gözdağı vereceğiz.
+n4|A|.2|Plan, yanan birkaç odun ve biraz gürültüydü.
+n5|A|.4|Ama rüzgârın planı başka; ateşi erik ağacına, oradan da çatıya sıçratıyor.
+n6|A|.2|Aşağıda, kasabada, gözüne uyku girmiyor.
+n7|A|.3|Pencereden dağa bakıyorsun; tek bir turuncu ışık var. Feneri.
+n8|S|.7|[softly] Demek o da uyuyamıyor. İyi.
+n9|A|.2|İhtiyar, yanan evinden dışarı, kapıyı kimin çaldığına bakmaya çıkar gibi sakin adımlarla yürüyor.
+n10|A|.25|Çatıya bakıyor, keyfi kaçmış.
+n11|A|.3|Dev, onu avluya sürüklemek için bileğinden yakalıyor… ama bilek milim kımıldamıyor.
+n12|A|.6|Bir erik çekirdeği fırlatır gibi, tek parmağıyla Dev’in alnına fiske vuruyor.
+n13|A|.2|Uzun olan arkadan kilitliyor; kimsenin kurtulamadığı o meşhur tutuş.
+n14|A|.35|İhtiyar onu sırtında çuval gibi kuyuya taşıyor, çatı için bir kova su doldurup adamı bambuların içine fırlatıveriyor.
+n15|U|.45|[dryly] Aşağıda artık bunu mu öğretiyorlar?
+n16|A|.2|İkisi yerde, diğer ikisi geri çekiliyor.
+n17|A|.2|Kazandı… ama köpek hâlâ içeride.
+n18|A|.3|Yaşlı ve yarı kör; dumanın içinde ters yöne doğru debeleniyor.
+n19|A|.35|İhtiyar yanan eve geri dalıyor. Gözleri kapalı, kollarında köpekle dışarı çıkıyor.
+n20|A|.35|Dağdaki en güçlü eller şimdi dolu.
+n21|A|.2|Sprinter tabancayı çoktan çekmiş.
+n22|A|.3|Az önce tanıdığı en güçlü iki adamı bir çırpıda yere seren o ihtiyarın, şimdi dosdoğru üzerine yürüdüğünü görüyor.
+n23|A|.3|Tam o an, bir çatı kirişi çatlıyor.
+n24|A|.3|Tıpkı bir çıkış tabancası gibi… Hayatında bu ses tek bir anlama geldi:
+n25|A|1.6|[whispers] Saniyenin yüzde on biri.
+s1|A|.2|Gün doğmadan, akademi açılmadan önce, elinde bir torba salamura erik ve bütün gece ezberlediğin bir özürle basamakları tırmanıyorsun.
+s2|A|.7|Duman kokusu son basamakta yüzüne çarpıyor.
+s3|A|.6|[sad] Uğruna geri döndüğü köpek, onu bırakmamış.
+s4|S|.7|[crying] Özür dilerim usta… Özür dilerim.
+s5|A|.3|Ona söylediğin son söz, “Beni bekleme” olmuştu.
+s6|A|.25|Yapacak başka bir şeyin kalmadığından, cübbesini düzeltiyorsun.
+s7|A|.3|Kuşağının arasında bir şey sıkışmış: Altın bir bant.
+s8|A|.4|Dün çenende kırılan o yumruğa sarılıydı.
+s9|A|.25|Dün gece dağda dört adam vardı.
+s10|A|.6|Ve senin pencereden gördüğün o turuncu ışık, onun feneri değildi.
+s11|A|.25|Akademi bir saat sonra açılıyor. Elin zaten kilidin üzerinde.
+s12|A|.3|Tek bir tık… ve aşağıdakilerin hiçbiri seni durduramaz.
+s13|A|.3|Kilit kıl payı açılıyor. O an, bileğinin hemen ötesinde, kayayı tek bir çizik bile almadan olduğu yerde görüyorsun.
+s14|U|.3|[softly] [distant] Onsuz ne yapabildiğini gördüm.
+s15|A|.4|Son sözleri bunlardı.
+s16|S|.6|[determined] [quietly] Hazır olduğumda…
+s17|A|.3|Onu erik ağacının altına gömüyorsun.
+s18|A|.2|Akademiye inmiyorsun. Dört kelepçe de takılı halde, kayanın karşısına geçiyorsun.
+s19|A|.25|Öğlene kadar bin vuruş. Akşamüstü yumrukların iki katına şişiyor.
+s20|A|.2|Başka eller ilk sabah kırılırdı, ama kemik canlıdır; yük bindikçe güçlenir.
+s21|A|.2|Profesyonel bir beyzbol atıcısının fırlatma kolundaki kemik, diğerinden neredeyse iki kat sağlamdır.
+s22|A|.35|Seninkiler ise on yıldır yük altında.
+s23|A|.7|[playful] Abone ol; bu ağırlık yapmaz.
+a1|A|.3|On bir gün sonra, akademide dolabını boşaltıp adını çiziyorlar.
+a2|O|.3|[mocking] [laughs] Ustası yok, omurgası yok, temelli kaçtı!
+a3|A|.5|Sprinter en yüksek sesle gülüyor; sonra dolabını havluya sarılı bir şeyin üstüne sertçe kapatıyor.
+a4|A|.25|Finallere beş gün kala kolların artık yanıt vermiyor. Tıpkı on yaşındaki gibi yüzüstü yere seriliyorsun.
+a5|A|.3|Köpek eskiden kaçırdığın çekirdekleri getirirdi; şimdi sana bir tane uzatıyor.
+a6|A|.5|İki parmağın hâlâ çalışıyor. Tıpkı ustan gibi, çekirdeği başparmağının arkasına alıp fırlatıyorsun.
+a7|A|.2|Günde bin yumruk taşta iz bile bırakmadı.
+a8|A|.25|Ama parmak şıklatmak saniyenin yedi binde birinde gerçekleşir; sadece başparmak diğer parmağı tutup aniden bıraktığı için.
+a9|A|.4|On yılın sırrı buydu. Kelepçelerle savaşmayı bırakıp, onları fırlatmaya başlıyorsun.
+a10|A|.45|Üç gün kala, taş çınlıyor.
+a11|A|.45|İki gün kala, çatlıyor.
+a12|A|.6|Bir gün kala, o çatlak yukarıdan aşağıya yürüyor.
+a13|A|.2|Son şafak. Aynı taş, tüm kelepçeler takılı.
+a14|A|.25|Yumruğunu çekiyorsun; bu kez demirle savaşmıyorsun.
+a15|A|1.5|Çıplak bir yumruk yarım kilo gelir; bunun arkasındaysa yarım ton var.
+a16|A|.2|Üç hafta önce bu taşı oynatmak için bir kelepçe açman gerekmişti.
+a17|A|.45|Bu sabah dördü de takılıyken parçaladın. On yıl, işte bunun içindi.
+a18|S|.8|[quietly] Hazır mıyım?
+a19|S|.9|[confident] Hazırım.
+f1|A|.2|Akademinin ellinci yılı. Otuz bin kişi, insan bedeninin sınırlarını görmeye gelmiş.
+f2|A|.2|Uzun olan tek elle on bir dakika asılı kalıyor.
+f3|A|.2|Ciritçi sahayı aşıyor.
+f4|A|.35|Sprinter, tabancanın dumanından bile hızlı fırlıyor.
+f5|A|.3|En eski disiplin sona kalıyor: Vagon çekiş.
+f6|A|.2|Rayın üzerinde, çekebildiğin kadar yük vagonu.
+f7|A|.3|Dev, kendi rekoru olan üç vagonu çekiyor; dördüncüde tren kıpırdamıyor.
+f8|A|.45|Altın plakasının hemen üzerindeki duvarda bronz bir plaka asılı: Beş vagon. Elli yıldır kimse yaklaşamadı.
+f9|A|.2|Dört kelepçen de takılı, son vagonun gölgesinden çıkıyorsun. Tribünden biri gülüyor.
+f10|A|.4|Koşumu alıp, tam on iki vagonu birden bağlatıyorsun.
+f11|A|.8|Çekiş ayaklarla kazanılır. Tutuş kütle demektir; ve sahadaki en ağır adam Dev değil.
+f12|A|.3|On iki vagon. Rekorun dört katı. Seni sonuncu yapan o kelepçelerle…
+f13|A|.25|Meğer beş vagonluk eski rekoru, elli yıl önce akademinin kurucusu kırmış.
+f14|A|.3|Ustan, aynı dört kelepçeyle beş vagon çekip burayı kurmuş.
+f15|A|.25|Kendine sadece tek bir hak ayırmış: Bir öğrenciyi bizzat seçmek.
+f16|A|.6|Elli yılda sadece bir kez seçti. Seni.
+f17|A|.4|Panoya bakmıyorsun. Dev’in ayaklarının dibine bir şerit altın bant bırakıyorsun.
+f18|N|.35|Güvenlik, podyuma lütfen.
+f19|A|.35|İki görevli yaklaşıyor; biri omzuna uzanıyor. Başını çevirip bakıyorsun ve tek elinin parmakları yumruk oluyor. Hepsi bu.
+f20|A|.25|İnsan beyni bir yüzdeki tehlikeyi, görme işlemi bile tamamlanmadan, saniyenin yetmiş dört binde birinde algılar.
+f21|A|.6|Görevliler karar bile veremedi; bedenleri korkudan donup kaldı.
+h1|A|.5|Rekor için gelmedin.
+h2|S|.35|[coldly] Bütün bunlar o ihtiyar içindi. Dumandan kör çıkıp köpeğe sarıldı… sonra bizim Sprinter, bir kirişin çatırdadığını duydu.
+h3|A|.35|Sprinter’ın nefesi kesiliyor. Tetiği kimin çektiğini artık biliyorsun.
+h4|A|.2|Dev, bu sabah kaldırdığı yüz seksen kiloluk barı bir sopa gibi kavrıyor.
+h5|A|.2|Otuz bin kişi, barı boynuna doğru savuruşunu izliyor.
+h6|A|1.0|İnmesine izin veriyorsun.
+h7|A|.35|Dört adam, dört kelepçe; tekini bile açmadın.
+h8|A|.2|Barı omzundan kaldırıp, başparmak ve işaret parmağınla sıkıştırıyorsun.
+h9|A|.25|Halter çeliğini koparmak için yaklaşık elli ton güç gerekir.
+h10|A|.7|Sivri ucu bırakıp, cirit gibi tek tur çeviriyorsun.
+h11|A|.2|Otuz bin kişi aynı anda ne olacağını anlıyor. Tribünler boşalmaya başlıyor.
+h12|A|.35|Geriye üç adam kaldı; senin üzerindeyse hâlâ dört kelepçe var.
+h13|A|.2|Uzun olan arkadan boynuna kilitleniyor; kimsenin kurtulamadığı o tutuş.
+h14|A|.25|Bir boğma tekniği kırmak zorunda değildir; eğitimli bir dövüşçüyü dokuz saniyede bayıltır.
+h15|A|.25|Kolların ona uzanıyor, ama her bilekteki dört yüz elli kilo onları ağırlaştırıyor. Görüşün kararıyor.
+h16|A|.7|Uzanmayı bırakıp öne eğiliyorsun; iki ton seninle birlikte eğiliyor.
+h17|A|.6|Sol bileğini yukarı kaldırıp, ilk kilidi açıyorsun.
+h18|A|.2|İlk kez biri onun tutuşundan kurtuluyor. Sol kolun on yaşından beri hiç bu kadar hafif olmamıştı.
+h19|A|.3|Gözlerin Sprinter’a dönüyor. Podyumdan inip akademi kapısına doğru, madalya için hiç koşmadığı kadar hızlı koşuyor.
+h20|A|.2|Ciritçi, hayatta herkesten iyi yaptığı şeyle önüne atlıyor.
+h21|A|.4|Gözlerini Sprinter’dan ayırmadan, ikinci kelepçeyi açıyorsun.
+h22|S|.5|[determined] Bu, ustam için.
+h23|A|.2|Üçüncü kelepçe ayak bileğinden düşüyor.
+h24|A|.6|Ciritçiyi fırlatma kolundan yakalıyorsun. Dünya rekoru doksan sekiz metre… Kendi rekorunu kırmak üzere.
+h25|A|.5|Tek kelepçe kaldı.
+h26|A|.2|En hızlı insanlar yere kendi ağırlıklarının beş katıyla basar. Sen on yıl boyunca her adımında iki tonu taşıdın.
+h27|A|.4|Omuz hizasından bırakılan bir kelepçe, yere yarım saniyede iner.
+h28|A|.3|O yarım saniyede stadyumu aşıyor, fırlattığın adamı geçiyor, dünyanın en hızlı sprinter’ını yakalıyorsun.
+h29|A|.8|Neredeyse saatte sekiz yüz kilometre hızla.
+h30|A|.7|İşte on yıldır taşıdığın şey buydu.
+c1|A|.25|En hızlı adam artık koşamıyor. Tek bacağı sürükleniyor.
+c2|A|.35|Kırık koridorda, üzerinde dört demir kelepçeli genç bir adamın fotoğrafının asılı olduğu kendi dolabına doğru sürünüyor.
+c3|A|.3|Havlu. Aynı elde, aynı tabanca.
+c4|A|.4|Koşmuyorsun. Sadece yürüyorsun.
+c5|A|.25|Tık sesi gelene kadar ateş ediyor.
+c6|A|.25|Tabanca mermisi namludan saniyede yaklaşık üç yüz yetmiş metre hızla, kendi sesinden bile önce çıkar.
+c7|A|.4|Dördünü de, on yıl boyunca her akşam erik çekirdeğini yakaladığın gibi, bakmadan yakalıyorsun.
+c8|A|.2|Dağda tek biri yetmişti.
+c9|A|.6|[sad] Ustanın kolları dolu olmasaydı, o da yakalayabilirdi.
+c10|P|.6|[terrified] [breathless] Merhamet et, lütfen! Kazaydı! Kiriş çatırdadı ve parmağım… İstemedim!
+c11|A|.3|Mermileri tek tek yere bırakıyorsun. Artık üzerinde çıkaracak bir şey kalmadı.
+c12|S|1.0|[quietly] [coldly] O seni affederdi…
+c13|S|2.0|[whispers] Ama o burada değil.

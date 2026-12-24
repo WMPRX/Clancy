@@ -1,0 +1,14 @@
+node_modules/
+out/
+__pycache__/
+.onbellek/
+.katman/
+*.npy
+*.npz
+filmler/*/ses/*.wav
+filmler/*/ses/ham/*.wav
+*.tar.gz
+yerel/ispc-*/
+yerel/ciz.o
+yerel/ciz.node
+yerel/ciz_ispc.h
