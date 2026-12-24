@@ -1,0 +1,61 @@
+{
+ "ad": "On Beş Dolarlık Otopark",
+ "dil": "tr",
+ "sure": 77.6,
+ "en": 1080,
+ "boy": 1920,
+ "fps": 60,
+ "lufs": -14,
+ "sesMotoru": "elevenlabs",
+ "roller": {
+  "anlatici": {
+   "elevenlabs": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_v4"
+   }
+  }
+ },
+ "tozRengi": "#d9cfe0",
+ "vurgu": {
+  "ŞIK GİYİMLİ": "sari",
+  "BEŞ BİN": "yesil",
+  "KREDİ": "turuncu",
+  "TATİLE": "turkuaz",
+  "AVRUPA'YA": "turkuaz",
+  "İKİ HAFTA": "sari",
+  "TEMİNAT": "turuncu",
+  "ANAHTARLARI": "sari",
+  "SPOR": "turuncu",
+  "LÜKS": "turuncu",
+  "YEPYENİ": "sari",
+  "KAHKAHAYLA": "pembe",
+  "HİÇBİR": "pembe",
+  "AKLINI": "pembe",
+  "BATTIĞINI": "turkuaz",
+  "KASASI": "sari",
+  "ON BEŞ": "yesil",
+  "ÇIKAGELDİ": "sari",
+  "MERAKINA": "turuncu",
+  "ZENGİNSİNİZ": "yesil",
+  "NEDEN": "turuncu",
+  "NÖBETÇİLİ": "turkuaz",
+  "GARAJDA": "turkuaz",
+  "PARK": "sari",
+  "AKILLICA": "sari",
+  "KURALLARI": "turkuaz",
+  "EĞMEKTİR": "yesil",
+  "GARAJINA": "turkuaz"
+ },
+ "ornek": [
+  [
+   0,
+   1.05,
+   8
+  ],
+  [
+   73.45,
+   74.35,
+   8
+  ]
+ ]
+}

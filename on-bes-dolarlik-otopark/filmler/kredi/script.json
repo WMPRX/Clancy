@@ -1,0 +1,73 @@
+[
+ {
+  "id": "kanca",
+  "metin": "Şık giyimli bir adam New York'taki büyük bir bankaya girdi ve yalnızca beş bin dolar kredi istedi.",
+  "bosluk": 0.32,
+  "giris": 0.25
+ },
+ {
+  "id": "tatil",
+  "metin": "Avrupa'ya tatile gidecekti ve iki hafta sonra geri ödeyecekti.",
+  "bosluk": 0.38
+ },
+ {
+  "id": "teminat",
+  "metin": "Banka müdürü teminat isteyince adam cebinden anahtarları çıkardı:",
+  "bosluk": 0.42
+ },
+ {
+  "id": "araba",
+  "metin": "Kapının önünde parlayan yepyeni, lüks spor arabasını gösterdi.",
+  "bosluk": 0.7
+ },
+ {
+  "id": "kahkaha",
+  "metin": "Müdür ve çalışanlar adam sırtını dönünce kahkahayla güldü.",
+  "bosluk": 0.75
+ },
+ {
+  "id": "hicbir",
+  "metin": "Böyle bir arabanın yanında beş bin dolar hiçbir şeydi; adamın aklını kaçırdığını ya da gizlice battığını düşündüler.",
+  "bosluk": 0.4
+ },
+ {
+  "id": "garaj",
+  "metin": "Bankanın yer altı kasası gibi korunan özel garajına arabayı park edip parayı hemen verdiler.",
+  "bosluk": 1.1
+ },
+ {
+  "id": "donus",
+  "metin": "Tam iki hafta sonra adam çıkageldi.",
+  "bosluk": 0.4
+ },
+ {
+  "id": "faiz",
+  "metin": "Beş bin doları ve sadece on beş dolarlık faizi masaya saydı, anahtarlarını aldı.",
+  "bosluk": 0.45
+ },
+ {
+  "id": "merak",
+  "metin": "Müdür merakına yenildi ve sordu:",
+  "bosluk": 0.28
+ },
+ {
+  "id": "soru",
+  "metin": "\"Araştırdık, aslında çok zenginsiniz. Neden bu kadar küçük bir krediye ihtiyaç duydunuz?\"",
+  "bosluk": 0.6
+ },
+ {
+  "id": "gulum",
+  "metin": "Adam gülümseyerek kapıya yürüdü:",
+  "bosluk": 0.35
+ },
+ {
+  "id": "cevap",
+  "metin": "\"Bana söyler misiniz, New York'un göbeğinde lüks arabamı iki hafta boyunca nöbetçili bir garajda on beş dolara başka nerede park edebilirdim?\"",
+  "bosluk": 1.0
+ },
+ {
+  "id": "ders",
+  "metin": "Bazen en akıllıca hamle, kuralları çiğnemek değil, onları kendi işinize göre eğmektir.",
+  "bosluk": 0.3
+ }
+]
