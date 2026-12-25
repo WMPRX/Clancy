@@ -1,0 +1,317 @@
+# u
+Ya dünyadaki bütün dilleri anlayabilseydin? ~.45
+Uçaktasın, yanağında hâlâ camın izi var. ~.25
+Tam o sırada Japon bir hostes iş arkadaşına dönüp şöyle diyor:
+@hostes "Mavi sweatshirtlü çocuk çok tatlı." ~.35
+Gözlerini üstüne indiriyorsun; tüm sırada mavi giyen bir tek sensin. ~.3
+Hostes servis arabasıyla yanından geçerken ona Japonca cevap veriyorsun:
+@ben "Teşekkürler, size de... ikinize de." ~.7
+Arkadaki arkadaşı bir anda pembeden domates kırmızısına dönüyor; ilk hostes ise kıpkırmızı kesiliyor.
+Eline elma suyu şişesini alıp doldurmaya başlıyor.
+Bardağın çoktan doldu ama o hâlâ döküyor. ~.5
+Sonunda şişeyi düzelten annen oluyor. ~.3
+Annen seni baştan aşağı süzüyor:
+@anne "Sen ne zamandan beri Japonca konuşuyorsun?" ~.4
+Bir hostese bakıyorsun, bir annene...
+@ben "Elma suyundan beri sanırım." ~.6
+Daha dün Tokyo'da bir yumurta sipariş edebilmek için garsona tavuk fotoğrafı göstermek zorunda kalmıştın. ~.3
+Hayatında hiç Japonca öğrenmedin ama şimdi şişenin üzerindeki o minicik Japonca karakterleri bile okuyabiliyorsun; kapağı hangi çöpe atman gerektiğini bile biliyorsun. ~.4
+Biraz kulak kabartıyorsun.
+İki sıra önünde Alman bir beyefendi gözlüğünü arıyor; eşi üçüncü kez gözlüğün kafasında olduğunu anlatıyor. ~.35
+Kulağına Almanca çalınıyor ama her kelimeyi ana dilin kadar hızlı anlıyorsun.
+Üstelik hangi dilde cevap vereceğini bile seçebiliyorsun. ~.25
+Annen eline bir peçete tutuşturuyor:
+@anne "Önce pantolonunu sil, sayın büyükelçi." ~.7
+# t
+İnişte taksiye biniyorsunuz.
+Şoför valizlerinizdeki Japonca etiketleri görüyor ve telefonda arkadaşına Portekizce şöyle diyor:
+@sofor "Şu turistlere bir tur daha attıracağım." ~.45
+Bahsettiği iki turist sizsiniz. ~.3
+Havalimanından eviniz sadece on iki dakika sürüyor.
+Bir fırının, bir eczanenin ve sarı tenteyi takmaya çalışan tabureli adamın önünden geçiyorsunuz. ~.3
+Yedi dakika sonra... yine fırın, yine eczane, ama tente artık takılmış. ~.45
+İki koltuğun arasından öne eğilip Portekizce soruyorsun:
+@ben "Dördüncü turda ne kazanıyoruz?" ~.7
+Şoför telefonu anında kapatıyor, taksimetreyi sıfırlıyor ve birden inanılmaz bir kestirme yol keşfediyor. ~.55
+Evin önünde en yakın arkadaşın Malo seni bekliyor. Ona her şeyi anlatıyorsun.
+Seni pürdikkat dinliyor, sonra tatilde yapması gereken İngilizce ödevini çıkarıyor:
+@malo "Sence bu numaran kalemle de işe yarar mı?" ~.7
+# d
+Ertesi gün İngilizce dersinde Madam Rivière tatilini anlatmanı istiyor. ~.25
+Normalde konuşmaktan kaçmak için defterde sayfa arardın; 12. sayfayı koca bir dönem aradığın bile olmuştu. ~.3
+Bu seferse garsona gösterdiğin tavuk fotoğrafını ve sonunda masana gelen haşlanmış yumurtaları anlatıyorsun.
+Teyzenin Londra aksanını bile taklit ediyorsun:
+@ben "Canım, bütün oteli mi doyuracaksın?" ~.4
+En arka sıradakiler bile anlıyor; bütün sınıf kahkahalara boğuluyor.
+Madam Rivière sana tam not, yani 20 üzerinden 20 veriyor. ~.35
+Tahtaya tarihi yazarken bir hata yapıyor. Refleks olarak elini kaldırıyorsun. ~.3
+Hoca sana dönüp sadece şunu söylüyor:
+@riviere "20 puanının tadını çıkar." ~.5
+Elini indiriyorsun. ~.6
+# o
+Teneffüste üç öğretmenle birlikte geri dönüyor. İlk hamleyi İspanyolca hocası yapıyor:
+@ozan "Kaç dil konuşuyorsun?" ~.2
+@ben "Sayalım mı?"
+diye karşılık veriyorsun. ~.25
+Almanca hocası devreye giriyor:
+@hasan "Beni anlıyor musun?" ~.2
+Almanca "Evet" diyorsun ve hemen ardından ekliyorsun:
+@ben "Peki elinizde üzerinde adım yazan bir muzu neden tutuyorsunuz?" ~.45
+İtalyanca hocası elini kaldırıyor:
+@sofor "O benim testimdi..." ~.4
+Kendi sınavı için hazırladığı muzu biraz hayal kırıklığıyla geri alıyor. ~.55
+Koridorda Malo kapıyı tutmuş bağırıyor:
+@malo "Saat on bir seansına son iki yer, parayı tam hazırlayın!" ~.35
+Bir kız önünden geçip içeri giriyor ve sana 2 euro uzatıyor. ~.2
+Siyah saçları kırmızı bir kurdeleyle bağlı, kucağında da devasa bir karton kutu var.
+Adı Anna; Japonya'dan yeni gelmiş ve sinema kulübünü arıyor. ~.2
+Malo 2 eurosunu geri veriyor, kutuyu taşıman için de seni görevlendiriyor. ~.45
+# k
+Kutunun içinde kâğıttan koskoca bir şehir var; minicik sokak lambaları, küçük bir tren ve cuma günü her şeyi yerle bir etmesi gereken oyun hamurundan yeşil bir kertenkele... ~.3
+Ona bakıp soruyorsun:
+@ben "Kertenkeleye bir isim verdin mi?" ~.4
+Anna irkiliyor:
+@anna "Sen Japonca mı konuşuyorsun?" ~.2
+@ben "Evet, pazar gününden beri." ~.6
+Şakanın devamını bekliyor ama senin ekleyecek başka bir şeyin yok. ~.5
+Derken telefonu çalıyor; arayan annesi. Anna cevap vermek için bir bölmenin arkasına geçiyor.
+Tabii bölme kartondan. ~.25
+Telefonda Japonca konuşuyor:
+@anna "Mavi sweatshirtlü çocuk tam benim tarzım." ~.55
+Sweatshirtüne bakıyorsun; dün akşam yıkamakla gerçekten iyi etmişsin. ~.3
+Kucağında 40.000 nüfuslu bir şehir tutuyorsun ama heyecandan 800 tanesini dolaba yaslayıp ezdikten sonra fark ediyorsun. ~.55
+Telefonu kapatıp hasara bakıyor:
+@anna "Cuma günü canavarın ses efektlerini yapmak için müsait misin?" ~.35
+Ona çok sevineceğini söylemek istiyorsun.
+Bunu İtalyanca, Almanca, Japonca söylemeyi biliyorsun ama iş kendi diline gelince ağzından çıkan şu oluyor:
+@ben "Cuma günü... ben ses efektigiyim... yani ses efektiyim!" ~.8
+# c
+Öğlen Malo seni Bay Chen'in lokantasına götürüyor.
+Dört yıldır hep aynı şeyi söylüyorsunuz: İki tane 9 euroluk menü ve ekstra Çin böreği. ~.25
+Bu sefer tezgâhın arkasında küçük bir kara tahta fark ediyorsun. Sadece Çince yazılmış altı yemek var; en sondakinin etrafına üç kırmızı çizgi çekilmiş. ~.25
+Mandarin Çincesiyle soruyorsun:
+@ben "Bu gerçekten o kadar acı mı?" ~.5
+Bay Chen gözlüklerinin üzerinden sana bakakalıyor. ~.3
+Şef hemen masanıza koşuyor; büyükannesinin tarifini Mandarin Çincesiyle anlatabildiği için sevinçten havalara uçuyor ve size altı yemeği de ikram ediyor. ~.35
+Malo kırmızı çizgili yemekten kocaman bir kaşık alıyor:
+@malo "Açıkçası idare eder ya." ~.7
+Sonra kaşığı bırakıyor:
+@malo "Peki bütün bu bildiğin dillerde çok hızlı süt isteyebileceğin bir tane var mı?" ~.7
+# g
+Akşam oyun oynamak için bağlandığınızda elinde hâlâ bir kâse yoğurt var. ~.25
+Takımınızdaki üç Rus oyuncu her atışını canlı yayın gibi yorumluyor.
+İlkini kaçırıyorsun, ikincisini kaçırıyorsun, sonra kapının arkasında asılı duran bir cekete koca bir şarjör boşaltıyorsun. ~.4
+Kulaklıktan Nikita adında biri kahkahayı patlatıyor:
+@nikita "Bu nereye ateş ediyor ya?" ~.3
+Sonra Rusça, hayatında gördüğü en kötü nişancı olduğunu ekliyor. ~.4
+Mikrofonu açıyorsun:
+@ben "Dinle Nikita, ceket artık kıpırdamıyor. İlerleyebilirsin." ~.8
+Kulaklıkta ölüm sessizliği; ona Rusça cevap verdin. ~.3
+Onlar şoku atlatana kadar hedefi ele geçiriyorsun, Malo da çıkışı tutuyor. Bitime iki saniye kala maçı kazanıyorsunuz. ~.4
+Nikita rövanş istiyor.
+Tam o sırada arkasından bir kadın sesleniyor, bilgisayarı artık kapatıp kapatmadığını soruyor. Nikita ise yeni açtığını söylüyor. ~.4
+Ağzını mikrofona yaklaştırıyorsun:
+@ben "İyi akşamlar hanımefendi, altı saattir birlikte oynuyoruz." ~.6
+Bir sandalye devrilme sesi, üç hızlı ayak sesi... Nikita oyundan çıktı bile. ~.45
+Duvarın diğer tarafından annenin gülüşünü duyuyorsun. Dizi izlediğini sanıp geçiyorsun. ~.6
+# m
+Çarşamba maç günün; güneşe karşı kalede oynuyorsun.
+Annen ve Malo'yla stadyumun önündeki pazara uğrayıp bir şapka alıyorsun. ~.2
+Mavi bir tanesini denerken satıcı yanındaki arkadaşına Fas Arapçasıyla fısıldıyor:
+@satici "30 de, pazarlık yaparsa 10'a in." ~.4
+Malo saatine bakıyor, annen çoktan cebinden 10 euroluk banknotu çıkarmış. ~.25
+Şapkanın siperliğini düzeltip Arapça cevap veriyorsun:
+@ben "Direkt 10'dan başlayalım, yirmi dakika sonra maçım var." ~.5
+Satıcı gülmekten iki büklüm oluyor:
+@satici "Şampiyon, sana 5 euro. Ama bir şartla; oğlum karşı takımda oynuyor, bir gol atmasına izin ver." ~.3
+@ben "Kaç numara?" ~.2
+@satici "9 numara." ~.6
+# s
+Sahaya çıkar çıkmaz 9 numarayı seçiyorsun. ~.2
+Senden bir kafa uzun, ragbi oyuncusu gibi bacakları var ve başında seninle aynı şapka. Takımı turnuva için Madrid'den gelmiş. ~.35
+İlk kornerde İspanyolca bir bağırış duyuyorsun:
+@dokuz "Arka direğe!" ~.2
+Top oraya ulaştığında sen zaten arka direği tutmuş oluyorsun. ~.35
+Bir frikikte 9 numara arkadaşına şut çeker gibi yapacağını söylüyor. 9 numaraya kanmıyorsun, arkadaşı vuruyor ve topu göğsünde söndürüyorsun. ~.3
+Antrenörleri kenardan bağırıyor:
+@hasan "Bundan sonra tek kelime etmeyin!" ~.6
+Son dakika, penaltı. ~.4
+9 numara topu noktaya koyuyor; sola bakıyor, sağa bakıyor, ağzını açmıyor. ~.4
+Derken tel örgülerin arkasından babası Arapça bağırıyor:
+@satici "Bahçedeki gibi oğlum, sağ üste!" ~.8
+Parmak uçlarınla uzanıp topu çıkarıyorsun. Stat ayağa kalkıyor. ~.5
+9 numara ağır ağır babasına dönüyor:
+@dokuz "Baba, Arapça bildiğini söyleyen sen değil miydin?" ~.7
+# y
+Dönüşte metroda üç Koreli turist sana bakıp dirsekleriyle birbirlerini dürtüyor:
+@kiz "Insta'sını sen iste." ~.3
+İlki utanıp reddediyor, ikincisi çantasının arkasına saklanıyor, üçüncüsü bütün cesaretini topluyor. ~.25
+Hayatında ilk kez ne yapacağını biliyorsun; profilini açıp telefonunu uzatıyorsun. ~.55
+Üçü de kahkahalara boğuluyor. ~.2
+Biri sana maçtan bir video gösteriyor; şimdiden 300 bin izlenmiş, yamuk şapkanla doksana uçuşun görünüyor. ~.25
+Meğer senin hesabını değil, tel örgülerin arkasında taktik veren o adamın hesabını arıyorlarmış! ~.35
+Malo gülmekten ineceği durağı kaçırıyor. ~.6
+# b
+Akşam küçük kuzenlerin Jules ve Oscar'a bakıcılık yapıyorsun; ikisinin toplamda dört dişi var. ~.2
+İkisini halıya bırakıp nihayet koltuğa çöküyorsun. ~.35
+Jules, Oscar'a bakıyor:
+@jules "Ba-ba da." ~.35
+Bir anda anlıyorsun:
+@jules "Oturdu, hadi!" ~.4
+Oscar dört ayak üzerinde mutfağa doğru fırlıyor. Jules başlıyor avazı çıktığı kadar ağlamaya. ~.4
+Kucağına alıp salonda üç tur atıyorsun ve fark ediyorsun ki omzunun üzerinden kardeşinin ilerleyişini gözetliyor. ~.3
+Oscar bisküvi dolabını açıyor, Jules içeriden talimat veriyor:
+@jules "Mavi paket... yok, o pirinç." ~.45
+Jules'un kulağına eğilip bebek diliyle cevap veriyorsun:
+@ben "Bana da bir meyve püresi kap." ~.7
+Jules ağlamayı şak diye kesiyor. Oscar dolabın kapağını kapatıyor. Birbirlerine bakıyorlar:
+@oscar "Şifreyi değiştirmek lazım." ~.7
+# f
+Cuma günü sinema kulübünün mikrofonuna Jules'un o çığlığını birebir taklit ediyorsun.
+Anna sesi yavaşlatıyor, biraz yankı ekliyor ve filmi oynatıyor. ~.4
+50 metrelik yeşil kertenkele Tokyo'nun üzerinde ağzını açıp kükrüyor:
+@canavar "Mavi paket!" ~.6
+Espriden anlayan tek kişi sensin; yine de bütün salon alkışlıyor. ~.35
+Anna akşamki bilimkurgu seansı için avucuna iki bilet sıkıştırıyor:
+@anna "Benimle gelir misin?" ~.35
+Bu sefer iyice odaklanıp cevap veriyorsun:
+@ben "Evet." ~.35
+Kusursuz. Tek hece. Sıfır hasar. ~.6
+# z
+Sinemada uzay gemisinin kapısı açılıyor.
+Dişlerle kaplı korkunç bir yaratık öne çıkıp altı kolunu kaldırıyor ve yeri göğü inleten bir kükreme salıyor. ~.7
+Altyazıda "Gezegeniniz artık bizim!" yazıyor. Senin kulağına gelen ise şu:
+@canavar "Affedersiniz, tuvaletler nerede?" ~.6
+Bunu Anna'ya fısıldıyorsun, gülmemek için kendini zor tutuyor. Perdedeki general haykırıyor:
+@ozan "Önce cesedimi çiğnemeniz gerekecek!" ~.25
+Hemen ardından yanınızda biten görevli araya giriyor:
+@hasan "Salondan çıkmanız gerekiyor." ~.7
+# i
+Alışveriş merkezinin koridorunda ağlayan küçük bir kız, aynı anda konuşan iki yetişkine elleriyle derdini anlatmaya çalışıyor. ~.3
+Göz göze geliyorsunuz ve hiç ses duymadan tek bir cümleyi eksiksiz anlıyorsun. ~.3
+İşaret diliyle babasını kaybettiğini söylüyor: uzun boylu, gri montlu ve başında pembe bir dinozor varmış. ~.35
+Ellerinle karşılık veriyorsun:
+@ben "Dinozordan emin misin?" ~.4
+Büyük bir ciddiyetle başını sallıyor. ~.35
+Anna danışmaya haber verirken sen kızın yanında kalıyorsun.
+İki dakika sonra gri montlu bir adam koşarak geliyor; şapkasına pembe bir dinozor balonu bağlamış, kız onu kalabalıkta kolayca bulabilsin diye. ~.6
+Dönüş yolunda Anna senden işaret diliyle "Teşekkür ederim" demeyi öğretmenini istiyor.
+İlk denemede başarıyor ama yine de beş kez daha göstermeni isteyerek elini tutuyor. ~.3
+Altıncısında nihayet jeton düşmeye başlıyor. ~.7
+# r
+Pazartesi sabahı müze gezisinde Anna bir vitrinin önünde yanına geliyor ve tatlı bir gülümsemeyle işaret diliyle "Teşekkür ederim" diyor.
+Karşılık olarak gülümsemeye o kadar dalıyorsun ki az kalsın bir lahde çarpıyorsun. ~.4
+Rehber size Mısırlı zanaatkârların köyü yakınlarında bulunan bir kireçtaşı parçası gösteriyor.
+Bir öğrenci üzerinde hiyeroglif kopyalama alıştırması yapmış. En altta ise birileri minicik bir satır karalamış. ~.25
+Kıkırdıyorsun ve grupla paylaşmak istiyorsun. ~.2
+O bakışını çok iyi tanıyan Malo hemen atlıyor:
+@malo "Hocam, emin misiniz?" ~.25
+Rehber gülüyor:
+@rehber "Üç bin yıl önce bir öğrencinin ne yazdığını duyacak kadar büyümüşsünüzdür, oku bakalım." ~.35
+Boğazını temizliyorsun:
+@ben "Bunu okuyan aptaldır." ~.5
+Birkaç saniye tuhaf bir sessizlik oluyor. ~.8
+Sonra rehber taşı kaidesinde çeviriyor; taşın arka yüzünde şu yazıyor:
+@rehber "Taşı çevirdiysen iki kat aptalsın." ~.6
+Malo'nun çektiği videoda ilk kahkahayı patlatan kişi rehberin kendisi oluyor. ~.25
+Aynı akşam video 8 milyon izlenmeye ulaşıyor. Rehberin turları aralık ayına kadar doluyor; sana ise herkes aynı soruyu yağdırıyor:
+@kiz "Peki şunu da anlıyor musun?" ~.6
+# v
+Hintli bir içerik üreticisi 3 milyon kişinin izlediği canlı yayında sana meydan okuyor:
+@hasan "Arkamda kim var?" ~.35
+Ona Hintçe, annesinin perdenin arkasında saklandığını ve terliklerinin göründüğünü söylüyorsun. ~.3
+İki pembe terlik usulca geri çekiliyor. ~.5
+Endonezyalı bir takipçi tersten oynatılmış bir kayıt gönderiyor. Malo kaydı düzeltip dinletiyor:
+@ozan "Hile yapıyorsun." ~.3
+Adam hile ihtimalini bile önceden düşünmüş. ~.45
+Artık insanlar arka planda neler konuşulduğunu çevirmen için sana tatil videolarını yolluyor: ~.3
+Müşterisine ensesini gösterdikten hemen sonra
+@satici "Eyvah, biraz fazla kısa kestim"
+diyen bir Türk kuaför — müşteri de bunu onaylıyor. ~.45
+Malo'nun Tayland'daki eski bir videosunda kütük gibi sertleşmiş dizini bükmeye çalışan masöz — Malo hâlâ uçak yorgunluğundan olduğunu iddia ediyor. ~.45
+Yepyeni bir rafı ters monte edip duran iki Polonyalı işçi — kancaların neden tavana baktığı sonunda ortaya çıkıyor. ~.45
+Ve senin pazardaki bir videonda yanındaki kadına
+@riviere "Sevgilisi var mı?"
+diye soran Vietnamlı bir satıcı — görünüşe göre seni kızıyla tanıştırmak istiyormuş. ~.45
+Bu videonun altına Anna da bir yorum bırakıyor. ~.25
+Tam üç cevap yazıp üçünü de siliyorsun; dördüncüsünü yüzüne söylemeye karar veriyorsun. ~.6
+# n
+Ertesi gün sinema kulübünün önünde buluşuyorsunuz. Annesinden yeni bir sesli mesaj gelmiş.
+Kendi adını duyuyorsun, ardından "Cuma", sonra da
+@annakadin "Sakın bilmesin."
+İster istemez biraz kulak kabartıyorsun. ~.4
+Anna fark edip sesi kapatıyor:
+@anna "Nereye kadar duydun?" ~.35
+@ben "Sürpriz olduğunu anladım." ~.7
+Yüzündeki hayal kırıklığını görünce hayatında ilk kez biraz daha az anlamayı diliyorsun. ~.7
+Otobüste iki çocuk anlamadığını sanarak videondan konuşuyor. Biri kendini beğendiğini söylüyor, diğeri gülüşünü taklit ediyor. ~.3
+Yol boyunca acaba gerçekten öyle mi gülüyorum diye düşünüyorsun. ~.6
+Eve varınca bir takipçinin şaka olsun diye yolladığı bir videoyu açıyorsun.
+Arka planda bir kadın kardeşine hamile olduğunu fısıldıyor:
+@kiz "Pazara kadar kimseye söyleme." ~.5
+Kulaklığını çıkarıp takipçiye yanıt veriyorsun:
+@ben "Anladım ama bunu kendime saklayacağım." ~.3
+Ve videoyu siliyorsun. ~.6
+Annen gelip yatağının kenarına oturuyor:
+@anne "Postacı yanılıp komşunun mektubunu bize bıraktığında ne yaparsın?" ~.4
+@ben "Geri götürürüm." ~.45
+@anne "Ama okumayı biliyorsun." ~.9
+# p
+Cuma günü Anna telefonunu uzatıyor:
+@anna "Mesajın sonunu dinlemek ister misin?" ~.4
+Telefonu geri veriyorsun:
+@ben "Sürprizi tercih ederim." ~.5
+Anna kulübün kapısını açıyor. ~.25
+Ekrandaki o kâğıt şehrin ortasında, mavi sweatshirtlü minik bir figür senin yanlışlıkla ezdiğin binaları yeniden dikiyor. ~.3
+Hemen yanında kırmızı kurdeleli bir kız bir pankart açıyor:
+@anna "Cumartesi sinema, ikimiz?" ~.5
+Ona işaret diliyle yanıt veriyorsun. ~.3
+Şaşkınlıkla yüzüne bakıyor... ah, doğru ya, sadece "Teşekkür ederim" demeyi biliyordu. ~.35
+@ben "Evet dedim Anna, evet dedim!" ~.45
+Bu sefer elini tutarak işareti tekrar ettiren o oluyor. ~.8
+# j
+Üç hafta sonra annenle yeniden Tokyo'dasın.
+Bir televizyon programı videolarını fark etmiş; seni köşeye sıkıştırabilecek ilk kişiye canlı yayında 1 milyon euro ödül veriyor. ~.3
+Malo yayını Anna'yla beraber izliyor; üstelik 9 numaranın babasının yüzünü bastırdığı tişörtler yaptırmış. ~.45
+İlk etapta Kenyalı bir genç, akıl almaz bir hızla Svahili dilinde bir cümle söylüyor:
+@dokuz "Sandalyenin altındaki mavi kutuyu aç." ~.4
+Sunucu daha çevirmeni istemeden elin sandalyenin altına gidiyor. ~.2
+Mavi bir kutu çıkarıp açıyorsun: içinde üzerinde adın yazılı bir muz var. ~.5
+Kamera seyircilere dönüyor. İtalyanca hocan en ön sırada; bu anı tam bir aydır bekliyormuş. ~.6
+Finalde üç dil bilimci sıfırdan yepyeni bir dil icat etmiş; küfürlere kadar her şeyi uydurmuşlar. ~.25
+O sabah tek bir cümlenin çevirisini bir zarfa kilitlemişler. Yanılırsan 1 milyon euroyu onlar paylaşacak. ~.35
+Uzmanlardan ilki mikrofona eğiliyor:
+@rehber "Neva sui toma velika." ~.6
+Sunucuya bakıyorsun:
+@ben "Bunu herkesin önünde söylememi gerçekten istiyor musunuz?" ~.35
+Sunucu kocaman gülümseyerek kameraya dönüyor:
+@sunucu "Kesinlikle!" ~.4
+@ben "Peki... pantolonunuz sandalyenizin sırtlığına takılmış. Sakın kontrol etmek için ayağa kalkmayın." ~.6
+Sunucu ayağa kalkıyor. ~.9
+Kumaşın yırtılma sesi stüdyoda yankılanıyor. ~.35
+Dev ekranda kelime kelime aynı çeviri beliriyor. ~.25
+Tüm salon kahkahalarla ayağa kalkarken sunucu yavaşça yerine oturuyor. ~.3
+Üç uzman az önce 1 milyon euroyu kaybetti; içlerinden biri o kadar çok gülüyor ki mikrofonunu kapatmak zorunda kalıyorlar. ~.8
+# e
+Dönüş uçağında yine o elma suyu hostesiyle karşılaşıyorsun.
+Seni hemen tanıyor; eline boş bir bardak verip şişeyi annene bırakıyor. ~.3
+Meğer iyi tanışıyorlarmış; annen teyzeni görmek için yıllardır hep bu uçuşla gidip geliyormuş. ~.4
+Gözlerin kapalı, kulaklıkların takılı, telefonunun ise şarjı bitmiş durumda. ~.25
+Hostes annene Japonca soruyor:
+@hostes "Oğlunuz biliyor mu?" ~.5
+Annen gözlerinin kapalı olduğundan emin oluyor ve kusursuz bir Japoncayla yanıtlıyor:
+@anne "Evet, tam benim yaşadığım yaşta başına geldi." ~.5
+Hostes gülümsüyor. ~.6
+Bir gözünü aralayıp düşünüyorsun: pazardaki o 10 euroluk banknot, odanın duvarından gelen kahkahalar, komşunun mektubu... ~.5
+Kulaklıklarını yavaşça çıkarıyorsun:
+@ben "Anne... sen kaç dil anlıyorsun?" ~.6
+Annen bardağını doldurmayı bitiriyor:
+@anne "Hepsini." ~.8
+@ben "Ruslarla oyun oynarken bile mi?" ~.3
+@anne "Evet, kapın kapalı olsa bile oğlum. Kulaklık takıp bütün apartmanı inletiyorsun." ~.5
+Koltuğuna gömülüyorsun. ~.25
+Bardağı eline uzatıp büyük bir yudum almanı bekliyor ve Rusça ekliyor:
+@anne "Bu arada, Nikita haklıydı..." ~.4
+Ardından öldürücü darbeyi indiriyor:
+@anne "Nişanın gerçekten felaket." ~1.1
+Bu sefer elma suyunu üstüne döken sensin.

@@ -1,0 +1,4 @@
+node_modules/
+out/
+filmler/*/ses/
+__pycache__/

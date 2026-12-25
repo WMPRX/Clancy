@@ -1,0 +1,161 @@
+{
+ "ad": "Ya Bütün Dilleri Anlayabilseydin?",
+ "dil": "tr",
+ "sure": 1028.99,
+ "son": 3.4,
+ "en": 1920,
+ "boy": 1080,
+ "fps": 60,
+ "lufs": -14,
+ "roller": {
+  "anlatici": {
+   "voice_id": "7VqWGAWwo2HMrylfKrcm",
+   "tempo": 1.22
+  },
+  "ben": {
+   "voice_id": "Q5n6GDIjpN0pLOlycRFT",
+   "yari": 3,
+   "tempo": 1.12
+  },
+  "anne": {
+   "voice_id": "DqkEc6nlvKNIUjWfMgVg",
+   "tempo": 1.12
+  },
+  "hostes": {
+   "voice_id": "aEJD8mYP0nuof1XHShVY",
+   "tempo": 1.12
+  },
+  "malo": {
+   "voice_id": "qUGjOGoUuQBTUqwY8n0e",
+   "yari": 1.5,
+   "tempo": 1.12
+  },
+  "anna": {
+   "voice_id": "dOQlT8TikdF47jfPQXpe",
+   "yari": 1.5,
+   "tempo": 1.12
+  },
+  "annakadin": {
+   "voice_id": "aEJD8mYP0nuof1XHShVY",
+   "yari": -1,
+   "tempo": 1.12
+  },
+  "sofor": {
+   "voice_id": "xROJDAAwVXltxzeQxuFL",
+   "tempo": 1.12
+  },
+  "nikita": {
+   "voice_id": "xROJDAAwVXltxzeQxuFL",
+   "yari": 2.5,
+   "tempo": 1.12
+  },
+  "ozan": {
+   "voice_id": "5nr6ATQepuidiLb6OT3B",
+   "tempo": 1.12
+  },
+  "hasan": {
+   "voice_id": "tILIOdKERNNbBHVEXk7I",
+   "tempo": 1.12
+  },
+  "satici": {
+   "voice_id": "xtPlXcRNvdlUVw2QsITM",
+   "tempo": 1.12
+  },
+  "dokuz": {
+   "voice_id": "x5J0w1JGs0MQNyzjoYDc",
+   "yari": 1,
+   "tempo": 1.12
+  },
+  "riviere": {
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "tempo": 1.12
+  },
+  "rehber": {
+   "voice_id": "mF7tIc9VLrznhGooGjaT",
+   "tempo": 1.12
+  },
+  "sunucu": {
+   "voice_id": "Q2IX97JeHBY3vNGzgM5s",
+   "tempo": 1.12
+  },
+  "kiz": {
+   "voice_id": "8LQS4H6IYf1unP46qbKD",
+   "yari": 1,
+   "tempo": 1.12
+  },
+  "jules": {
+   "voice_id": "oPC5I9GKjMReiaM29gjY",
+   "yari": 5
+  },
+  "oscar": {
+   "voice_id": "8LQS4H6IYf1unP46qbKD",
+   "yari": 5
+  },
+  "canavar": {
+   "voice_id": "xROJDAAwVXltxzeQxuFL",
+   "yari": -7,
+   "tempo": 0.92
+  }
+ },
+ "etiketler": {
+  "u4": "whispers",
+  "m4": "whispers",
+  "k12": "whispers",
+  "n18": "whispers",
+  "v2": "excited",
+  "o13": "shouting",
+  "s4": "shouting",
+  "s8": "shouting",
+  "s12": "shouting",
+  "g5": "laughs",
+  "f4": "shouting",
+  "z6": "shouting",
+  "j19": "excited",
+  "e13": "whispers"
+ },
+ "vurgu": {
+  "Hepsini.": "sari",
+  "Evet.": "sari",
+  "dilleri": "sari",
+  "40.000": "sari",
+  "10'a": "sari",
+  "penaltı.": "sari",
+  "1": "sari",
+  "jeton": "sari",
+  "20": "sari",
+  "pembe": "sari",
+  "müşteri": "sari",
+  "kırmızı": "turuncu",
+  "Nikita": "turuncu",
+  "kukreme": "turuncu",
+  "kükreme": "turuncu",
+  "hadi!": "turuncu",
+  "direğe!": "turuncu",
+  "Kertenkele": "turuncu",
+  "Japonca": "turkuaz",
+  "Almanca": "turkuaz",
+  "Portekizce": "turkuaz",
+  "İngilizce": "turkuaz",
+  "İtalyanca": "turkuaz",
+  "Rusça": "turkuaz",
+  "Arapça": "turkuaz",
+  "İspanyolca": "turkuaz",
+  "Hintçe": "turkuaz",
+  "Korece": "turkuaz",
+  "Mandarin": "turkuaz",
+  "Svahili": "turkuaz",
+  "Türkçe": "turkuaz",
+  "Çincesiyle": "turkuaz",
+  "Japoncayla": "turkuaz",
+  "işaret": "turkuaz",
+  "Anna": "pembe",
+  "Anna,": "pembe",
+  "Cumartesi": "pembe",
+  "ikimiz?": "pembe",
+  "hamile": "pembe",
+  "kusursuz.": "yesil",
+  "dinozor": "yesil",
+  "sıfır": "yesil",
+  "Dinozordan": "yesil"
+ }
+}
