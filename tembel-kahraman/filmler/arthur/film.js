@@ -19,7 +19,7 @@ export default async function () {
   const son = (L, t) => { let r = L[0]; for (const q of L) if (t >= q[0]) r = q; return r; };
   const GIZLI = [[Q.n3.b + .08, Q.l1.a - .05], [Q.q10.a - .05, Q.r1.a]];
   const hud = t => { if (GIZLI.some(([a, b]) => t >= a && t < b) || t < Q.k2.a - .05) return null; const s = son(SAAT, t), e = t >= ERK[0] && t < ERK[1], n = e ? [ERK[0], 5] : son(SAY, t), g = GIZLI.map(q => q[1]).filter(b => b <= t).at(-1) ?? Q.k2.a - .05; return { clock: s[1], n: n[1], label: e ? 'DAKİKA ERKEN' : 'DAKİKA GEÇ', col: e ? 'g' : 'o', pop: imp(t, n[0], 5), shake: imp(t, n[0], 7) * .6, in: cl((t - g) / .3) }; };
-  const ETIKET = [[Q.n1.a + .3, Q.n1.b + .1, 'KUZEY ATLANTİK'], [wd('l1', 'southampton') - .3, Q.l1.b + .1, 'SOUTHAMPTON, İNGİLTERE'], [Q.l3.a + .3, Q.l3.b, 'AMCA · SAATÇİ, NEW YORK'], [Q.d4.a + .1, Q.d4.b + .1, '4 GÜN SONRA'], [wd('z1', 'rms') - .1, Q.z1.b + .1, 'RMS CARPATHIA'], [wd('y1', 'new') - .3, Q.y1.b + .1, 'NEW YORK · 3 GÜN SONRA']];
+  const ETIKET = [[Q.n1.a + .3, Q.n1.b + .1, 'KUZEY ATLANTİK'], [wd('l1', 'southampton') - .3, Q.l1.b + .1, 'SOUTHAMPTON, İNGİLTERE'], [Q.l3.a + .3, Q.l3.b, 'AMCA · SAATÇİ, NEW YORK'], [Q.d4.a + .1, Q.d4.b + .1, 'DÖRT GÜN BOYUNCA'], [wd('z1', 'rms') - .1, Q.z1.b + .1, 'RMS CARPATHIA'], [wd('y1', 'new') - .3, Q.y1.b + .1, 'NEW YORK · 3 GÜN SONRA']];
   const etiket = t => { const e = ETIKET.find(([a, b]) => t >= a && t < b); return e ? { s: e[2], in: cl((t - e[0]) / .25) * cl((e[1] - t) / .15) } : null; };
   const BA = Q.n3.b + .14, BZ = Q.l1.a - .10, baslik = t => t >= BA && t < BZ ? { ust: 'ARTHUR', alt: t > BA + .32 ? '5 DAKİKA GEÇ' : null, in: cl((t - BA) / .22), y: .44 } : null;
   X.basla({ hud, etiket, baslik, flas: [], iris: { x: .5, y: .5, sure: .7 } });

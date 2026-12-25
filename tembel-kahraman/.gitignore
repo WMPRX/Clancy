@@ -3,3 +3,4 @@ out/
 __pycache__/
 filmler/*/ses/
 *.mp4
+filmler/arthur_t/

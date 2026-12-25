@@ -41,7 +41,7 @@ def sweepf(x, f, q=2.0):  # zamanla değişen bant geçiren (durum değişkenli,
         c = float(f[min(i, len(f) - 1)]); w = 2 * PI * min(c, SR * .45) / SR; al = np.sin(w) / (2 * q); s = np.array([[al, 0, -al, 1 + al, -2 * np.cos(w), 1 - al]]); s /= s[0, 3]; y[i:i + B], z = sg.sosfilt(s, x[i:i + B], zi=z)
     return y
 class Bus:
-    def __init__(s): s.x = np.zeros((N + SR * 3, 2)); s.send = np.zeros((N + SR * 3, 2))
+    def __init__(s): s.x = np.zeros((N + SR * 3, 2), np.float32); s.send = np.zeros((N + SR * 3, 2), np.float32)
     def add(s, t, y, g=0.0, pan=0.0, rev=.15):
         i = int(round(t * SR))
         if i < 0: y = y[-i:]; i = 0
@@ -205,7 +205,10 @@ def peakq(x, f, g, q=1.0): A = 10 ** (g / 40); w = 2 * PI * f / SR; al = np.sin(
 def comp(x, th, ra, a=.004, r=.09): e = 20 * np.log10(env(x, a, r) + 1e-6); return x * db(-np.maximum(0, e - th) * (1 - 1 / ra))
 act = lambda x: np.abs(sg.fftconvolve(x ** 2, np.ones(2400) / 2400, 'same')) > 1e-4
 def rmsdb(x, m): return 10 * np.log10(np.mean(x[m] ** 2) + 1e-12)
-def os4(x): return np.max(np.abs(sg.resample_poly(x, 4, 1, axis=0)), axis=1)[:len(x) * 4].reshape(-1, 4).max(1)
+def os4(x):  # 4 kat örneklemede tepe; uzun filmde bellek şişmesin diye 20 sn'lik parçalarla
+    B, D_ = SR * 20, 64; o = np.empty(len(x), np.float32)
+    for i in range(0, len(x), B): a = max(0, i - D_); z = min(len(x), i + B + D_); q = np.max(np.abs(sg.resample_poly(x[a:z], 4, 1, axis=0)), axis=1)[:(z - a) * 4].reshape(-1, 4).max(1); n = min(B, len(x) - i); o[i:i + n] = q[i - a:i - a + n]
+    return o
 def limit(x, ceil):
     p = os4(x); g = np.minimum(1, ceil / (p + 1e-9)); L = int(.004 * SR); g = minimum_filter1d(g, 2 * L + 1); w = np.hanning(2 * L + 1); w /= w.sum(); g = np.convolve(np.pad(g, L, 'edge'), w, 'valid')
     r = np.copy(g); k = np.exp(-1 / (SR * .06)); H = 24; m = r[:len(r) // H * H].reshape(-1, H).min(1); o = m.copy()
@@ -234,11 +237,11 @@ def bitir(soz_guc=(), muzik_db=1.5, efekt_db=0.5, ortam_db=0.0, lufs_hedef=None,
             x = comp(x, -20, 2.6); x *= db(-17.0 - rmsdb(x, act(x))); pan = 0
         for a, b, g in soz_guc: x = x * db(np.interp(t, [a - .04, a, b, b + .06], [0, g, g, 0]))
         v += x; vst += np.stack([x * (1 + pan), x * (1 - pan)], 1)
-    ir = mkir(); mm, ss_, aa = mus.out(ir)[:N], sfx.out(ir)[:N], amb.out(ir)[:N]; gate = np.ones(N)
+    ir = mkir().astype(np.float32); mm, ss_, aa = mus.out(ir)[:N], sfx.out(ir)[:N], amb.out(ir)[:N]; gate = np.ones(N)
     for a, b_ in stops: gate *= np.interp(t, [a - .02, a + .02, max(b_, a + .021), max(b_, a + .021) + .004], [1, .03, .03, 1])
     du = np.clip(env(v, .02, .16) / db(-20), 0, 1); mm *= (gate * (1 - .46 * du))[:, None] * db(-5.0 + muzik_db); ss_ = ss_ * db(-3.0 + efekt_db) * (1 - .42 * du)[:, None]; aa = aa * db(ortam_db)
     mix = vst + mm + ss_ + aa; k = int(.012 * SR); mix[-k:] *= np.linspace(1, 0, k)[:, None]; hedef = lufs_hedef if lufs_hedef is not None else AYAR.get('lufs', -14.0); g = 0.0
-    for _ in range(5): out = limit(mix * db(g), db(tavan)); g += hedef - lufs(out)
+    for _ in range(4): out = limit(mix * db(g), db(tavan)); g += hedef - lufs(out)
     out = limit(mix * db(g), db(tavan)); yaz = lambda f, x: wavfile.write(os.path.join(FILM, 'ses', f), SR, (np.clip(x, -1, 1) * 32767).astype(np.int16)); yaz('mix.wav', out); yaz('muzik_efekt.wav', limit((mm + ss_ + aa) * db(g), .8))
     va = act(v); print('LUFS %.2f | tepe %.2f dBTP | kazanç %.1f dB' % (lufs(out), 20 * np.log10(os4(out).max()), g)); y = lambda x, m: rmsdb(x * db(g), m) if m.any() else float('nan'); a_, b_ = y(v, va), y(mm.mean(1), va)
     print('konuşma RMS %.1f | altında müzik %.1f (fark %.1f, hedef 9-13) efekt %.1f | boşlukta müzik %.1f efekt %.1f' % (a_, b_, a_ - b_, y(ss_.mean(1), va), y(mm.mean(1), ~va), y(ss_.mean(1), ~va)))
