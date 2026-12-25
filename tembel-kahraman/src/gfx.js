@@ -55,7 +55,7 @@ uniform sampler2DShadow uShadow; uniform mat4 uShadowM; uniform float uShPx; uni
 uniform sampler2D uMap; uniform vec4 uDecal;
 #endif
 #ifdef SU
-uniform float uSuK;
+uniform float uSuK; uniform vec4 uGir;
 #endif
 float shadow(vec3 wp, vec3 n){
   vec3 c=(uShadowM*vec4(wp+n*.035,1.)).xyz*.5+.5; if(c.x<0.||c.y<0.||c.x>1.||c.y>1.||c.z>1.) return 1.; c.z-=.0010; float e=uShPx;
@@ -78,7 +78,8 @@ void main(){
   float pn=b0*.9+b1*.27; base*=1.+uPaint*(pn-.60+(b2-.5)*.34)*(1.-ad*.8);
   #ifdef SU
    { // deniz: hareketli açık renk çizgiler
-     vec3 q=vec3(vWp.x*.16+uTime*.035,uTime*.05,vWp.z*.34); float a=texture(uNoise,q).r, b=texture(uNoise,q.zyx*1.7+vec3(.3,uTime*.03,.1)).r; float w=abs(a-b); float f=smoothstep(.085,.0,w)*uSuK*smoothstep(60.,8.,dist); base+=f*vec3(.10,.16,.20); }
+     vec3 q=vec3(vWp.x*.16+uTime*.035,uTime*.05,vWp.z*.34); float a=texture(uNoise,q).r, b=texture(uNoise,q.zyx*1.7+vec3(.3,uTime*.03,.1)).r; float w=abs(a-b); float f=smoothstep(.085,.0,w)*uSuK*smoothstep(60.,8.,dist); base+=f*vec3(.10,.16,.20);
+     if(uGir.w>.01){ vec2 d=vWp.xz-uGir.xy; float r=length(d), k=min(1.,uGir.w*.6), e=exp(-r*r/(uGir.z*uGir.z)), an=atan(d.y,d.x), sp=sin(an*4.+log(r+.2)*9.+uTime*7.+(b2-.5)*2.), s2=sin(an*7.+log(r+.2)*13.+uTime*9.+(b1-.5)*4.); base*=1.-.72*k*e*e; float ln=smoothstep(.62,.80,sp)+.6*smoothstep(.80,.92,s2); base+=ln*smoothstep(.03,.22,e)*k*vec3(.30,.40,.46); } }
   #endif
   float ndl=dot(n,uKeyDir); float sh=shadow(vWp,n); float lit=smoothstep(-.03,.05,ndl+(pn-.58)*.10)*sh;
   vec3 L=uAmb*(.86+.2*n.y)*uShade+uKey*lit*(.86+.14*smoothstep(0.,1.,ndl));
@@ -97,7 +98,7 @@ export function toon(o={}){
   const mm=o.map?(o.mode??1):0, def={MAPMODE:mm}; if(o.gloss) def.GLOSS=1; if(o.su) def.SU=1;
   return new THREE.ShaderMaterial({ glslVersion:THREE.GLSL3, vertexShader:VS.replace(/varying/g,'out'), fragmentShader:FS.replace(/varying/g,'in'), side:o.side??THREE.FrontSide, vertexColors:!!o.vc, defines:def,
     uniforms:{ ...G, uIdBase:{value:idc++}, uIdMode:{value:o.idm??0}, uColor:{value:hex(o.color??'#ffffff')}, uShade:{value:o.lift?V3(...o.lift):o.shade?hex(o.shade):V3(1,1,1)}, uFogM:{value:o.sis??1}, uEmi:{value:hex(o.emi??'#000000')}, uEmiK:{value:o.emiK??(o.emi?1:0)},
-      uPaint:{value:o.paint??.22}, uPaintS:{value:o.ps??5}, uRimM:{value:o.rim??1}, uCrease:{value:o.crease===false?0:1}, uGloss:{value:o.gloss??0}, uFlat:{value:o.flat??0}, uSuK:{value:o.su??0},
+      uPaint:{value:o.paint??.22}, uPaintS:{value:o.ps??5}, uRimM:{value:o.rim??1}, uCrease:{value:o.crease===false?0:1}, uGloss:{value:o.gloss??0}, uFlat:{value:o.flat??0}, uSuK:{value:o.su??0}, uGir:{value:new THREE.Vector4(0,0,1,0)},
       uMap:{value:o.map??dummy}, uDecal:{value:new THREE.Vector4(...(o.decal??[0,0,1,1]))}, uUvT:{value:new THREE.Vector4(...(o.uvt??[1,1,0,0]))} } });
 }
 // FX: konturdan sonra çizilen ışık/duman/parlama kartları

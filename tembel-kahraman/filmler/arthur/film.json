@@ -35,5 +35,19 @@
       "y6": 1
     }
   },
-  "vurgu": {}
+  "vurgu": {
+    "5 DAKİKA": "sari",
+    "BEŞ DAKİKA": "sari",
+    "5 DAKİKAYLA": "sari",
+    "GEÇ": "turuncu",
+    "ERKEN": "yesil",
+    "MUCİZE": "sari",
+    "02:15": "sari",
+    "23:30": "sari",
+    "23:40": "sari",
+    "23:35'TE": "sari",
+    "ARTHUR YAPTI": "sari",
+    "ÖDÜLÜNÜ": "yesil",
+    "MEŞE": "sari"
+  }
 }
