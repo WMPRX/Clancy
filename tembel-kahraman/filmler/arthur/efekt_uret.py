@@ -38,6 +38,21 @@ L = {  # ad: (süre, tarif, bağlılık)
  'ugultu': (6, 'muffled distant crowd commotion heard through a thick wooden door, low rumbling, no distinct words, no music', .5),
  'halat': (4, 'thick rope creaking under heavy strain with a swinging wooden boat, close up', .6),
  'kalabalik': (6, 'crowd walking and murmuring on a wooden deck, light footsteps, calm evacuation, no distinct words, no music', .5),
+ # ikinci tur: Astra'nın dinleme notlarına göre
+ 'gece2': (10, 'vast open ocean at night heard from the high deck of a ship, wide distant wash of waves and low steady wind, no close water, no bubbling, no gurgling, seamless ambience, no music', .6),
+ 'cay2': (1.2, 'hot tea spilling out of a cup and splashing onto trousers, one wet splat followed by a few drips, very close microphone, loud and clear', .7),
+ 'celik': (5, 'long high pitched screech of steel plates scraping against hard ice, rough grinding metal squeal, sustained, loud, no music', .7),
+ 'ciglik': (6, 'large crowd of people screaming in terror far away, several distinct distant screams of men and women, outdoor night, no music', .7),
+ 'omuz': (1, 'single heavy body slam, a shoulder ramming into a thick solid wooden door, deep dull thump', .7),
+ 'tekme': (1, 'single hard boot kick against a heavy wooden door, sharp crack and deep thud', .7),
+ 'gerilme': (1.5, 'heavy wooden door creaking and straining under a slow push, wood flexing, close up', .7),
+ 'kagit': (1.8, 'leather briefcase dropping on a wooden pier and popping open, papers and tickets scattering and fluttering', .7),
+ 'tiktik': (1.6, 'two soft slow knuckle knocks on a thick steel door, light metallic resonance, corridor', .7),
+ 'surgu': (1.6, 'heavy iron bolt sliding and locking into place, short solid metal clank', .7),
+ 'basamak': (3, 'one person running quickly up a wooden staircase, fast hard shoe steps, close up, no voice', .7),
+ 'taban': (3, 'man in hard leather shoes running fast toward the microphone on a wooden pier, footsteps getting closer and louder, cane tapping', .7),
+ 'yirtilma': (5, 'gigantic steel plates tearing apart, violent screaming metal rip followed by one enormous boom, no music', .7),
+ 'suya': (5, 'many people and heavy objects falling into the sea one after another, multiple overlapping water splashes, no voices, no music', .7),
  'tabak': (1.5, 'fancy restaurant plates and cutlery clinking softly, short', .6),
 }
 def uret(a):
