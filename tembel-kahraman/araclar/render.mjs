@@ -1,5 +1,6 @@
 // Kullanım (proje kökünde):
 //   node araclar/render.mjs <film> kare "0.5,1.2,3" [--out x.jpg] [--sutun 4] [--en 480] [--n 10]   seçili anlar
+//   node araclar/render.mjs <film> sira                                       sıra denetimi: ileri ve geri sırayla gelinen aynı an aynı sahneyi veriyor mu (çizmeden)
 //   node araclar/render.mjs <film> planlar                                    her çekimin başı, ortası, sonu + çekim listesi
 //   node araclar/render.mjs <film> serit 4.2 5.0 [--adet 16]                   bir hareketi kare kare incele
 //   node araclar/render.mjs <film> taslak [t0 t1] [--fps 30] [--n 3]           hızlı video (varsa sesle)
@@ -7,7 +8,7 @@
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import crypto from 'node:crypto';
 import { spawn, spawnSync } from 'node:child_process'; import { once } from 'node:events';
 const root = path.resolve(import.meta.dirname, '..'), arg = process.argv.slice(2), opt = {}, poz = []; for (let i = 0; i < arg.length; i++) arg[i].startsWith('--') ? opt[arg[i].slice(2)] = arg[++i] : poz.push(arg[i]);
-const [film, mod, ...a] = poz, dur = m => { console.error('HATA: ' + m); process.exit(1); }; const MODLAR = ['kare', 'planlar', 'serit', 'taslak', 'final'];
+const [film, mod, ...a] = poz, dur = m => { console.error('HATA: ' + m); process.exit(1); }; const MODLAR = ['kare', 'planlar', 'serit', 'taslak', 'final', 'sira'];
 if (!film || !MODLAR.includes(mod)) dur('kullanım: node araclar/render.mjs <film> ' + MODLAR.join('|') + ' ...'); const fd = path.join(root, 'filmler', film); if (!fs.existsSync(path.join(fd, 'film.json'))) dur(`filmler/${film}/film.json yok`); if (!fs.existsSync(path.join(fd, 'words.json'))) dur(`önce seslendir: python araclar/tts.py ${film}`);
 const A = JSON.parse(fs.readFileSync(path.join(fd, 'film.json'), 'utf8')), W = A.en ?? 1920, H = A.boy ?? 1080, FPS = +(opt.fps ?? (mod === 'taslak' ? 30 : A.fps ?? 60)), DUR = A.sure; if (W % 4 || H % 4) dur('en ve boy 4 ile bölünmeli');
 const od = path.join(root, 'out', film); fs.mkdirSync(od, { recursive: true }); const out = f => path.resolve(opt.out ?? path.join(od, f)), ses = path.join(fd, 'ses', 'mix.wav');
@@ -56,6 +57,12 @@ if (mod === 'final') {
   const w = await isci(0), sh = await w.p.evaluate('window.SHOTS');
   if (mod === 'kare') await tablo(w, a[0].split(',').map(Number), out('kare.jpg'), +(opt.sutun ?? 4), +(opt.en ?? 480), +(opt.n ?? 10));
   if (mod === 'serit') { const m = +(opt.adet ?? 16), [t0, t1] = a.map(Number); await tablo(w, Array.from({ length: m }, (_, i) => t0 + (t1 - t0) * i / (m - 1)), out('serit.jpg'), +(opt.sutun ?? 4), +(opt.en ?? 480), +(opt.n ?? 4)); }
+  if (mod === 'sira') {
+    const v = await isci(1), ts = sh.flatMap((s, i) => [.0, .35, .9].map(u => [i, s.a + .004 + (s.b - s.a - .02) * u])), al = (q, l) => q.p.evaluate(l => l.map(([i, t]) => [i, t, window.sahneIzi(t)]), l); let kotu = 0;
+    const [x, y] = await Promise.all([al(w, ts), al(v, [...ts].reverse())]); y.reverse();
+    x.forEach(([i, t, p], j) => { const q = y[j][2], say = l => l.reduce((m, k) => m.set(k, (m.get(k) ?? 0) + 1), new Map()), P = say(p), R = say(q), f1 = p.filter(k => (R.get(k) ?? 0) < P.get(k)), f2 = q.filter(k => (P.get(k) ?? 0) < R.get(k)); if (f1.length || f2.length) { kotu++; console.log(`FARK ${sh[i].ad} @${t.toFixed(2)}: ileri ${p.length} parça, geri ${q.length}; yalnız ileride ${f1.length}, yalnız geride ${f2.length}`); if (opt.ayrinti) console.log('   ', f1.slice(0, +opt.ayrinti), f2.slice(0, +opt.ayrinti)); } });
+    console.log(`${ts.length} anın ${kotu} tanesi sıraya bağlı`); await v.b.close();
+  }
   if (mod === 'planlar') { sh.forEach((s, i) => console.log(`${String(i + 1).padStart(2)}  ${s.a.toFixed(2)}-${s.b.toFixed(2)}  ${(s.b - s.a).toFixed(2)} sn  ${s.ad}`)); const d = sh.map(s => s.b - s.a).sort((x, y) => x - y); console.log(`${sh.length} çekim, medyan ${d[d.length >> 1].toFixed(2)} sn`); fs.writeFileSync(path.join(od, 'planlar.json'), JSON.stringify({ planlar: sh, altyazi: await w.p.evaluate('window.CAPS') })); await tablo(w, sh.flatMap(s => { const q = Math.min(.05, (s.b - s.a) / 4); return [s.a + q, (s.a + s.b) / 2, s.b - q]; }), out('planlar.jpg'), +(opt.sutun ?? 6), +(opt.en ?? 400), +(opt.n ?? 5)); }
   if (mod === 'taslak') { const t0 = +(a[0] ?? 0), t1 = Math.min(DUR, +(a[1] ?? DUR)), n = +(opt.n ?? 3), N = Math.round((t1 - t0) * FPS), f = out('taslak.mp4'), g = f + '.sessiz.mp4', e = w.enc('-r', String(FPS), '-i', '-', ...X(18, 'fast'), g); for (let i = 0; i < N; i++) { await w.shot(t0 + i / FPS, n); if (i % 90 === 89) console.log(`${i + 1}/${N}  ${((Date.now() - T0) / (i + 1)).toFixed(0)} ms/kare`); } await e.bitir(); if (fs.existsSync(ses)) { kosan('-i', g, '-ss', String(t0), '-t', String(t1 - t0), '-i', ses, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', f); fs.unlinkSync(g); } else fs.renameSync(g, f); console.log('bitti', f); }
   await w.b.close();

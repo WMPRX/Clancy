@@ -99,7 +99,7 @@ export function yolcular(sc, n = 60, tohum = 0, ayrinti = .42) {
       agiz: { geo: mesh(ell(0, 0, 0, .042, .017, .014), [-.06, -.03, -.03, .06, .03, .03], 20), mat: toon({ color: '#5d1526', paint: .05 }), rol: 'agiz', p: [0, .085, .176] },
       biyik: { geo: mesh(mirX(cap([.008, .118, .195], [.075, .108, .178], .020, .009)), [-.11, .08, .15, .11, .15, .23], 26), mat: W({ paint: .3 }), renk: H, rol: 'kafa', goster: s => s.tip !== 2 && s.tip !== 4 && (s.i ?? 0) % 3 === 1 },
       kolL: { geo: kol, mat: W(), renk: P, rol: 'kolL', p: [-.205, .79, 0], e: [0, 0, -.16] }, kolR: { geo: kol, mat: W(), renk: P, rol: 'kolR', p: [.205, .79, 0], e: [0, 0, .16] }, elL: { geo: el, ...sk, rol: 'kolL', p: [-.205, .79, 0], e: [0, 0, -.16] }, elR: { geo: el, ...sk, rol: 'kolR', p: [.205, .79, 0], e: [0, 0, .16] },
-      bacakL: { geo: bacak, mat: toon({ color: '#3a3a50', paint: .2 }), rol: 'bacakL', p: [-.095, .42, 0], goster: erk }, bacakR: { geo: bacak, mat: toon({ color: '#3a3a50', paint: .2 }), rol: 'bacakR', p: [.095, .42, 0], goster: erk }, ayakL: { geo: ayak, mat: toon({ color: '#2b2030', paint: .15 }), rol: 'bacakL', p: [-.095, .42, 0] }, ayakR: { geo: ayak, mat: toon({ color: '#2b2030', paint: .15 }), rol: 'bacakR', p: [.095, .42, 0] },
+      bacakL: { geo: bacak, mat: toon({ color: '#3a3a50', paint: .2 }), rol: 'bacakL', p: [-.095, .42, 0], goster: erk }, bacakR: { geo: bacak, mat: toon({ color: '#3a3a50', paint: .2 }), rol: 'bacakR', p: [.095, .42, 0], goster: erk }, ayakL: { geo: ayak, mat: toon({ color: '#2b2030', paint: .15 }), rol: 'bacakL', p: [-.095, .42, 0], goster: erk }, ayakR: { geo: ayak, mat: toon({ color: '#2b2030', paint: .15 }), rol: 'bacakR', p: [.095, .42, 0], goster: erk },
     } });
   });
 }

@@ -15,7 +15,7 @@ function drawFace(x, f, K) {
   for (const s of [-1, 1]) {
     const cx = 500 + s * 158, cy = 440, R = 122, lid = cl(f.lid + (s < 0 ? f.lidL ?? 0 : f.lidR ?? 0), 0, 1), low = f.low ?? 0;
     x.save(); x.beginPath(); x.arc(cx, cy, R, 0, 7); x.fillStyle = '#fdfbf4'; x.fill(); x.clip();
-    const ly = cy - R + 2 * R * lid, pr = f.pup ?? 30, px = cx + f.look[0] * (R - pr - 12) - s * 10, py = lerp(cy, Math.max(cy, ly + pr * .55), .8) + f.look[1] * (R - pr - 10);
+    const ly = cy - R + 2 * R * lid, pr = f.pup ?? 30, px = cx + f.look[0] * (R - pr - 12) - s * 10, py = Math.max(lerp(cy, Math.max(cy, ly + pr * .55), .8) + f.look[1] * (R - pr - 10), cy - R + 2 * R * Math.min(lid, .6) + pr * .12);  // yukarı bakarken gözbebeği yarı kapalı kapağın altında kaybolmasın
     x.fillStyle = 'rgba(120,110,160,.28)'; x.fillRect(cx - R, ly, 2 * R, 16 + 10 * lid);
     if (lid < .96) { x.fillStyle = INK; x.beginPath(); x.arc(px, py, pr, 0, 7); x.fill(); x.fillStyle = '#fff'; x.beginPath(); x.arc(px + pr * .35, py - pr * .35, pr * .32, 0, 7); x.fill(); }
     if (lid > .01) { x.fillStyle = K.kapak; x.fillRect(cx - R - 4, cy - R - 4, 2 * R + 8, ly - (cy - R) + 4); x.fillStyle = 'rgba(205,110,96,.35)'; x.fillRect(cx - R - 4, ly - 22, 2 * R + 8, 22); x.strokeStyle = INK; x.lineWidth = lw + 3; x.beginPath(); const t = (f.tilt ?? 0) * s * 18; x.moveTo(cx - R, ly - t); x.quadraticCurveTo(cx, ly + (lid > .9 ? 16 : 5), cx + R, ly + t); x.stroke(); }

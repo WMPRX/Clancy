@@ -5,7 +5,7 @@ export default function (X) {
 
   // k1 — soğuk açılış: gece, okyanus, arkada dikilen kıç; Arthur meşe parçasının üstünde saatine bakıyor.
   add(0, [0, .4, 0, 4], (t, lt) => {
-    ac(null, { mood: 'geced', isik: [L_(-1.6, 2.4, 2.6, 6, '#ffd2a0', .75), L_(2.5, 1.6, -1.5, 5, '#7f9cff', .8)] }); dis(t, { deniz: { boy: .55 } }); const s = sal(), y = .13 + dalga(0, 0, t, .55); s.visible = true; s.position.set(0, y, 0); s.rotation.set(.03 * S(t * 1.1), .25, .035 * S(t * .9 + 1));
+    ac(null, { mood: 'geced', isik: [L_(-1.6, 2.4, 2.6, 6, '#ffd2a0', .75), L_(2.5, 1.6, -1.5, 5, '#7f9cff', .8)] }); dis(t, { deniz: { boy: .55 } }); const s = sal(), y = .13 + dalga(0, 0, t, .55); s.visible = true; s.position.set(0, y, 0); s.rotation.set(.03 * S(t * 1.1), .25, .035 * S(t * .9 + 1), 'XYZ');
     ti().isikli(false).kur({ p: [10, -1 - lt * .5, -52], s: 1.7, yaw: .15, t: 0, ayrik: { bas: null, kic: { egim: 1.42, pivot: -6.2, p: [0, -1, 0] } } });
     const A = k('arthur'); A.giy('yelek1', 'onluk'); yz(A, { ...FACE.bored, look: [0, .55] }, t, 1); otur(A, t, { yuk: .10, pos: [0, y, .05], yaw: .1, hand: [{ p: [-.09, .56, .42], g: 'fist' }, { p: [.10, .54, .42], g: 'fist' }], feet: [{ p: [-.16, .02, .40] }, { p: [.16, .02, .40] }], head: [.12, .05 * S(t * .7), .03] }); saatElde(A, t, 2, 20, { p: [.01, .64, .46], s: 1.5 });
     return view(kf(lt, [0, [2.3, 1.55, 7.8]], [3.3, [.75, 1.15, 3.7], 'out']), kf(lt, [0, [1.6, 3.6, -8]], [2.4, [.1, 1.02, -.4], 'io'], [3.4, [.05, .98, -.2]]), kf(lt, [0, 46], [3, 34]), { t, roll: .02 * S(t * .9) });
@@ -13,7 +13,7 @@ export default function (X) {
 
   // k2 — doğumhane: iki doktor ve ebe duvar saatine bakıyor, ayakları tempo tutuyor.
   add(T('k2'), [0, 0, -1.6, 4], (t, lt) => {
-    const s = ac('dogum'); s.araba.visible = false; s.kapi1.userData.ac(0); s.kapi2.userData.ac(0); s.saat.userData.kur(8, 5, t * 1); const d = k('doktor'), p = k('patron'), e = k('ebe');
+    const s = ac('dogum'); s.araba.visible = false; s.kapi1.userData.ac(0); s.kapi2.userData.ac(0); s.saat.userData.kur(8, 5, t * 1); const d = k('doktor'), e = k('ebe');
     [d, e].forEach((q, i) => { const m = Math.max(0, S(t * 11 + i)); yz(q, { ...FACE.suphe, look: [i ? -.5 : .6, -.55] }, t, i + 2); dur(q, t, { pos: [i ? 1.75 : -.05, 0, -1.7], yaw: i ? -.35 : .25, hand: BEL, head: [-.18, i ? -.45 : .45, 0], feet: [{ p: [-.13, 0, .04] }, { p: [.13, 0, .06], pitch: -.32 * m }] }); });
     return view([.85 - lt * .10, 1.45, 2.35 - lt * .15], [.80, 1.42, -2.2], 38, { t });
   }, { ad: 'k2 doğumhane' });
@@ -51,7 +51,7 @@ export default function (X) {
   }, { ad: 'k5a görüşme' });
   const K5 = wd('k5', 'geç') - .14;
   add(K5, [.5, .8, -1, 1.6], (t, lt) => {
-    const s = ac('ofis'), v = .13; s.damga.visible = lt > v; const p = k('patron'), y = kf(lt, [0, .55], [v, .005, 'in'], [.32, .005], [.75, .42, 'out']); p.face(FACE.kizgin); dur(p, t, { pos: [.55, .02, -1.78], hand: [{ p: [-.36, .86, .56], g: 'fist' }, { p: [-.02, .86 + y + .16, .84 - .22], g: 'fist' }] }); s.muhur.position.set(-.05, .787 + y, .14); s.muhur.rotation.set(0, .12, .1 * y); smoke; X.halka(t, K5 + v, [.5, .80, -.86], .16, .46, 14, .12);
+    const s = ac('ofis'), v = .13; s.saat.userData.kur(9, 5, t); s.damga.visible = lt > v; const p = k('patron'), y = kf(lt, [0, .55], [v, .005, 'in'], [.32, .005], [.75, .42, 'out']); p.face(FACE.kizgin); dur(p, t, { pos: [.55, .02, -1.78], hand: [{ p: [-.36, .86, .56], g: 'fist' }, { p: [-.02, .86 + y + .16, .84 - .22], g: 'fist' }] }); s.muhur.position.set(-.05, .787 + y, .14); s.muhur.rotation.set(0, .12, .1 * y); smoke; X.halka(t, K5 + v, [.5, .80, -.86], .16, .46, 14, .12);
     return view([.42, 1.62, -.12], [.50, .80, -.93], 34, { t, sh: shake(t, K5 + v, .03, 9) });
   }, { ad: 'k5b damga' });
 
@@ -115,7 +115,7 @@ export default function (X) {
 
   // n3 — kamara yan yatmış, her şey kayıyor; Arthur çayını içiyor.
   add(T('n3'), [0, 0, -1.4, 4.4], (t, lt) => {
-    const eg = .20 + .03 * lt, s = ac('kamara'); s.kapi.userData.ac(.02); s.avize.rotation.z = eg + .06 * S(t * 2.3); const A = k('arthur'), y = kf(lt, [0, 0], [1.2, 0], [1.7, 1], [2.6, 1], [3.1, 0]); yz(A, { ...mixFace(FACE.bored, { ...FACE.closed, mouth: { w: 26, c: 0, s: 0, o: .12 } }, y) }, t, 1); otur(A, t, { yuk: .40, pos: [-.55, 0, -.95], yaw: .15, roll: -.10, head: [-.10 * y, 0, .10], hand: [{ p: [-.12, .84, .38], g: 'fist' }, { p: mixv([.10, .92, .42], [.04, 1.06, .33], y), g: 'fist' }] }); const sn = tek('kosn', () => { const g = group(D); M(rb(.7, .40, .6, .10), toon({ color: '#b3324a', paint: .25, ps: 5 }), [0, .20, 0], g); for (const x of [-.3, .3]) for (const z of [-.24, .24]) M(new THREE.CylinderGeometry(.03, .02, .1, 8), toon({ color: '#e2a93a' }), [x, .0, z], g); X.temizle.push(() => { g.visible = false; }); return g; }); sn.visible = true; sn.position.set(-.55, .03, -1.05);
+    const eg = .20 + .03 * lt, s = ac('kamara'); s.lum.userData.cam.material.uniforms.uColor.value.set('#28407a'); s.kapi.userData.ac(.02); s.avize.rotation.z = eg + .06 * S(t * 2.3); const A = k('arthur'), y = kf(lt, [0, 0], [1.2, 0], [1.7, 1], [2.6, 1], [3.1, 0]); yz(A, { ...mixFace(FACE.bored, { ...FACE.closed, mouth: { w: 26, c: 0, s: 0, o: .12 } }, y) }, t, 1); otur(A, t, { yuk: .40, pos: [-.55, 0, -.95], yaw: .15, roll: -.10, head: [-.10 * y, 0, .10], hand: [{ p: [-.12, .84, .38], g: 'fist' }, { p: mixv([.10, .92, .42], [.04, 1.06, .33], y), g: 'fist' }] }); const sn = tek('kosn', () => { const g = group(D); M(rb(.7, .40, .6, .10), toon({ color: '#b3324a', paint: .25, ps: 5 }), [0, .20, 0], g); for (const x of [-.3, .3]) for (const z of [-.24, .24]) M(new THREE.CylinderGeometry(.03, .02, .1, 8), toon({ color: '#e2a93a' }), [x, .0, z], g); X.temizle.push(() => { g.visible = false; }); return g; }); sn.visible = true; sn.position.set(-.55, .03, -1.05);
     const f = ver('fincan', A, mixv([.02, .92, .46], [-.01, 1.02, .40], y), [-.5 * y, 0, .1], 1.2); f.userData.tabak.visible = false;
     koy('valiz', D, [-1.6 + 1.1 * Math.pow(lt, 1.6), 0, -.1], [0, .2, 0], 1); const kx = .62 + .26 * Math.pow(lt, 1.35), kd = Math.max(0, kx - 1.24); koy('kupa', D, [kx, Math.max(.02, .75 - kd * kd * 22), -1.6], [0, 0, 0], 1.2); koy('defter', D, [-2.4 + .9 * Math.pow(lt, 1.5), .02, .25], [-PI / 2, 0, lt], 1.1); koy('ekmek', D, [-3.4 + 1.2 * Math.pow(Math.max(0, lt - .6), 1.6), .04, .1], [0, lt * 1.2, 0], .9);
     return view([-.05, 1.30, 2.75 - lt * .08], [-.05, 1.02, -1.3], 40, { t, roll: eg });

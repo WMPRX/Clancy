@@ -2,8 +2,8 @@
 export default function (X) {
   const { Y, add, D, k, L, ES, kalab, uzak, dz, gk, ti, bd, sapka, plaka, balon, T, Q, wd, ac, dis, yz, ver, koy, kala, saatElde, tek, THREE, S, C, PI, E, mixv, kf, imp, spring, blink, lidB, shake, cl, lerp, ss, rnd, group, rb, M, canvasTex, toon, V3, G, yazi, dur, yuru, otur, konus, FACE, mixFace, dalga, setLights, L_, ISIK, view, mood, dust, steam, boom, debris, halka, soft, star, lamp, smoke, puffs, chips } = X;
   const YUM = p => ({ p, g: 'fist' }), A_ = () => k('arthur');
-  const kamSaat = s => X.tek('kamSaat', () => X.duvarSaati(s.g, [1.02, 2.42, -3.37], .22, { kasa: '#d9a43a' }));
-  const kam = (t, h, dk, o = {}) => { const s = ac('kamara', o); kamSaat(s).userData.kur(h, dk, t); return s; };
+  const kamSaat = s => { const q = X.tek('kamSaat', () => { const d = X.duvarSaati(s.g, [1.02, 2.42, -3.37], .22, { kasa: '#d9a43a' }); X.temizle.push(() => { d.visible = false; }); return d; }); q.visible = true; return q; };
+  const kam = (t, h, dk, o = {}) => { const s = ac('kamara', o); kamSaat(s).userData.kur(h, dk, t); s.lum.userData.cam.material.uniforms.uColor.value.set('#28407a'); return s; };
   const FN = [1.10, .75, -1.50]; // masanın kenarındaki fincan
   const masaF = (dy = 0, p = FN) => { const f = koy('fincan', D, [p[0], p[1] + dy, p[2]], [0, -.5, 0], 1.3); f.userData.tabak.visible = true; f.userData.fincan.rotation.set(0, 0, 0); f.userData.fincan.position.set(0, 0, 0); f.userData.cay.visible = true; return f; };
 
