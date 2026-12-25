@@ -1,0 +1,20 @@
+{
+  "ad": "Penguen Market",
+  "dil": "tr",
+  "sure": 22,
+  "en": 1920,
+  "boy": 1080,
+  "fps": 60,
+  "lufs": -14,
+  "sesMotoru": "edge",
+  "roller": {
+    "anlatici": { "ses": "tr-TR-AhmetNeural", "hiz": "+16%", "perde": "-14Hz" },
+    "panik": { "ses": "tr-TR-AhmetNeural", "hiz": "+34%", "perde": "+48Hz", "telsiz": true }
+  },
+  "tozRengi": "#dfeaf6",
+  "kirintiRengi": "#cfe8ff",
+  "vurgu": {
+    "ÜŞENGEÇ": "yesil", "EN ÜŞENGEÇ": "yesil", "YÜZ PENGUEN": "sari", "PENGUEN": "turuncu", "PENGUENLER": "turuncu",
+    "SIFIR": "yesil", "BUZLUĞU": "turuncu", "KOLASI": "sari", "KAÇTILAR!": "turuncu", "KOŞ!": "turuncu", "SPOR": "pembe", "TABELA": "sari", "SIRAYI": "pembe", "ILIK": "turkuaz"
+  }
+}

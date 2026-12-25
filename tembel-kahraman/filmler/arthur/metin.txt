@@ -1,0 +1,152 @@
+# SESLENDİRME METNİ. Her satır: kimlik | sonraki duraklama (sn) | [okuma etiketi] metin ... Boş satır = yeni kayıt bloğu (her blok tek nefeste seslendirilir).
+k1 | .30 | [calm] [matter-of-fact] Arthur hayatında hiçbir şeye vaktinde yetişemedi.
+k2 | .55 | [deadpan] Doğumuna bile 5 dakika geç kaldı.
+k3 | .40 | Doktorlar "tamam, bugün başka iş yok" deyip önlüklerini çıkarıyordu ki Arthur dünyaya geldi.
+k4 | .35 | İlk okul servisini 5 dakikayla kaçırdı.
+k5 | .35 | İlk iş görüşmesine de 5 dakika geç gitti.
+k6 | .95 | İlk buluşmasına vardığında ise kız arkadaşı [dryly] garsonla evlenmeye karar vermişti bile.
+
+e1 | .30 | [calm] Tembel biri sayılmazdı aslında.
+e2 | .40 | Evden çıkacağı sırada ayakkabısının bağcığı kopardı, ayağına kedi dolanırdı, olmadı düğmesi fırlardı.
+e3 | .80 | [thoughtful] Evrenin onunla ne derdi vardı bilinmez ama hesap hep aynı çıkardı: [deadpan] artı 5 dakika.
+
+n1 | .35 | [calm] Sonra 1912'nin o meşhur Nisan gecesi geldi.
+n2 | .55 | [serious] 2.200'den fazla insan hayatının en korkunç gecesini yaşarken, bu berbat zamanlama Arthur'u dünyanın en şanslı adamı yapacaktı.
+n3 | 1.60 | [deadpan] Gerçi Arthur, geminin battığını da en az 5 dakika geç fark edecekti.
+
+l1 | .35 | [calm] [matter-of-fact] 10 Nisan 1912 sabahı, İngiltere'nin Southampton limanındayız.
+l2 | .30 | Arthur'un cebinde 3. sınıf bir bilet var.
+l3 | .45 | Tek hayali New York'a gidip saatçi amcasının dükkânında çalışmak.
+l4 | .90 | [dryly] Evet, saatle arası bu kadar kötü olan adam saatçide çalışacak.
+
+l5 | .30 | [calm] Gemiye son biniş saat 11:30'da.
+l6 | .35 | [deadpan] Arthur limana saat 11:35'te varıyor.
+l7 | .35 | Kapı kapanmak üzere.
+l8 | .35 | Başkası olsa bavulunu bırakıp koşar.
+l9 | .45 | Arthur koşamıyor, çünkü sol ayakkabısının bağcığı düğüm olmuş.
+l10 | .30 | Oturmuş onu çözerken yanından silindir şapkalı, bastonlu, zengin ve çok sinirli bir beyefendi koşarak geçiyor.
+l11 | .45 | [angry] "Çekil yoldan!" [calm] diye bağırıp Arthur'un omzuna çarpıyor.
+
+s1 | .30 | [calm] Tam o anda rüzgâr adamın şapkasını denize uçuruyor.
+s2 | .35 | [slightly amused] Adam küfrede küfrede şapkasının peşinden geri dönüyor.
+s3 | .35 | [matter-of-fact] Bu arada yere düşen iki biniş kartı ile evrak çantası birbirine karışmış.
+s4 | .30 | Görevli bağırıyor: [shouting] "Son yolcu! Hemen güverteye!"
+s5 | .40 | [calm] Arthur yerden eline gelen ilk kartı kapıp gemiye atlıyor.
+s6 | .45 | Güverteye nefes nefese çıkınca karta bir bakıyor.
+s7 | .50 | Onun yeri geminin en altında, pervane gürültüsünün dibinde bir ranzaydı.
+s8 | .85 | [deadpan] Kartta ise 2. sınıf, üst güverte kamarası yazıyor.
+
+d1 | .35 | [calm] Arthur dürüst adamdı, kartı geri vermek için arkasını döndü.
+d2 | .65 | [deadpan] Ama gemi hareket etmişti.
+d3 | .60 | [slightly amused] İç geçirdi, omuz silkti ve hayatında ilk kez 5 dakika geç kalmanın ödülünü almaya, lüks kamarasına gitti.
+d4 | .30 | [calm] Dört gün rüya gibi geçti.
+d5 | .35 | Yemekler harikaydı, yatak yumuşacıktı.
+d6 | .95 | Çaylar bile tam vaktinde geliyordu, [dryly] Arthur 5 dakika geç içip soğutuyordu, o ayrı.
+
+c1 | .40 | [calm] 14 Nisan gecesi, saat 23:30.
+c2 | .35 | Arthur biraz hava almak için güverteye çıkmaya karar verdi.
+c3 | .40 | Kapıdan çıkarken masanın kenarında duran porselen çay fincanını gördü.
+c4 | .55 | [softly] "Şunu dökmeden bir yudum daha alayım," [calm] dedi.
+c5 | .60 | Gemi hafifçe titredi.
+c6 | .75 | [deadpan] Sıcak çay olduğu gibi pantolonuna döküldü.
+c7 | .45 | [thoughtful] O çay dökülmese Arthur saat 23:35'te ön güvertede olacak, buzdağını ilk görenlerin arasına girecekti.
+c8 | .55 | [calm] Oysa saat 23:40 civarında hâlâ kamarasındaydı ve havluyla pantolonunu kurutmaya çalışıyordu.
+c9 | 1.30 | [serious] Dışarıdan o meşhur metal gıcırtısı işte o sırada geldi.
+
+b1 | .35 | [serious] Alt güvertede su geçirmez bölmeler gürültüyle kilitlenmeye başladı.
+b2 | .40 | İnsanlar panikle koridorlara fırladı.
+b3 | .45 | [matter-of-fact] Arthur 5 dakika önce çıkıp alt kattan kestirme yapsaydı, o ağır demir kapıların arkasında kalabilirdi.
+b4 | .45 | Pantolonunu kurutup kapısını açtığında ise kapıların hepsi yüzüne kapanmıştı.
+b5 | 1.20 | [calm] Kaşlarını çattı, kapıya yavaşça vurdu ve kendi kendine mırıldandı: [under his breath] [deadpan] "Herhalde kaptan gemiyi biraz sert park etti."
+
+f1 | .40 | [serious] Durumun ciddiyeti gece yarısını biraz geçe anlaşıldı.
+f2 | .35 | Görevliler [shouting] "Can yeleklerinizi takın ve güverteye çıkın!" [calm] diye bağırıyordu.
+f3 | .45 | Arthur hayatında ilk kez gerçekten panikledi.
+f4 | .35 | Merdivenleri ikişer ikişer çıkıp bir filikanın önüne geldi.
+f5 | .35 | Sıraya bakan görevli "Önce kadınlar ve çocuklar!" dedi.
+f6 | .35 | Hemen ardından yandaki filikada birkaç yer açıldı.
+f7 | .55 | Arthur öne atılacaktı ki elini cebine attı.
+f8 | .75 | [deadpan] Cebi boştu.
+
+f9 | .35 | [calm] Babasından kalan, amcasının ona verdiği eski cep saati kamaradaydı.
+f10 | .50 | [dryly] Islak pantolonun yanında.
+f11 | .30 | [worried] "Olamaz," [calm] dedi Arthur.
+f12 | .90 | [worried] "O saat olmadan gidemem. Zaten sürekli geç kalıyorum, bari vaktin kaç olduğunu bileyim!"
+
+g1 | .40 | [calm] Beş dakika sonra elinde saatle, nefes nefese geri döndü.
+g2 | .55 | [deadpan] Filika indirilmişti.
+g3 | .35 | [calm] Arthur olduğu yere çöktü.
+g4 | .70 | [sad] "Bitti," [calm] dedi. [sad] "Bu sefer gerçekten geç kaldım."
+g5 | .75 | [calm] Sonra aşağıya baktı.
+g6 | .35 | [serious] Az önce bineceği filika inerken dengesini kaybetmiş, bir tarafından halata asılı kalmıştı.
+g7 | .40 | Yolcular çığlık çığlığa öbür tarafa geçmeye çalışıyordu.
+g8 | .55 | [matter-of-fact] Saati almaya dönmeseydi o da şimdi buz gibi okyanusun üstünde, devrildi devrilecek bir tahta parçasının içinde olacaktı.
+g9 | .60 | Yanından bir gemi subayı koşarak geçti: [shouting] "Beyefendi! Boş boş durmayın, kıç tarafındaki son filikalara!"
+
+m1 | .35 | [calm] Kıç tarafına giden koridor tıklım tıklımdı.
+m2 | .45 | Arthur "şuradan kestirmeden geçeyim" deyip yandaki kapıyı itti ve kendini 2. sınıf mutfağında buldu.
+m3 | .40 | İçeride kimse kalmamıştı.
+m4 | .60 | [thoughtful] Tezgâhın üstünde kocaman, hâlâ ılık bir somun ekmek ve bir parça kaşar peyniri duruyordu.
+m5 | .50 | [deadpan] Arthur'un midesi guruldadı.
+m6 | .55 | [softly] "Bir dakikalık iş," [calm] dedi kendi kendine. [softly] "İki dilim keserim, hemen çıkarım."
+m7 | .50 | [matter-of-fact] Batan bir gemide sandviç yapmak belki de tarihin en kötü fikriydi.
+m8 | .95 | [deadpan] Arthur yaptı.
+
+t1 | .30 | [calm] Tam ikinci dilimi keserken gemi biraz daha yana yattı ve raftaki koca bakır tencere yerinden kurtuldu.
+t2 | .30 | [serious] Arthur'un kafasına doğru uçuyordu.
+t3 | .50 | Tam çarpacaktı ki [deadpan] Arthur yere düşen peçetesini almak için eğildi.
+t4 | .65 | [matter-of-fact] Tencere üç santim üstünden geçip duvardaki çatlak lumbuz camına saplandı ve içeri dolmaya başlayan soğuk suyu tıpa gibi kesti.
+t5 | .45 | [calm] Arthur doğruldu, tencereye baktı, omuz silkti.
+t6 | .95 | [deadpan] Sandviçinden bir ısırık aldı.
+
+t7 | .35 | [calm] Çıkarken duvarda asılı iki kalın mantar can yeleği ile su geçirmez, yağlı bir aşçı önlüğü gördü.
+t8 | .35 | Herkes en başta ince, standart yelekleri kapıp kaçmıştı.
+t9 | .95 | [dryly] Arthur yelek takmaya bile 5 dakika geç kaldığı için gemideki en kalın malzeme ona kaldı.
+
+q1 | .35 | [serious] Saat 02:15.
+q2 | .45 | Titanic'in son dakikaları.
+q3 | .45 | [calm] Gemi o kadar eğilmişti ki koridorlar yokuş olmuştu, merdiven boşluklarına ancak tırmanılarak çıkılıyordu.
+q4 | .35 | Arthur sonunda kıç güverteye açılan ağır ahşap kapıya vardı.
+q5 | .45 | Kolu çevirdi.
+q6 | .60 | [deadpan] Kapı kıpırdamadı.
+q7 | .40 | [calm] İtti, omuz attı, tekmeledi.
+q8 | .40 | Olmadı, sıkışmıştı.
+q9 | .55 | [dryly] Beş dakika boyunca ter içinde kapıyla güreşti.
+
+q10 | .60 | [serious] Dışarıdan binlerce insanın çığlığı, ardından dev bir metal kırılma sesi geldi.
+q11 | .45 | [quietly] Geminin ön tarafı kopup sulara gömülmüştü.
+q12 | .95 | Yüzlerce insan karanlık suya döküldü, dev girdap herkesi aşağı çekiyordu.
+
+r1 | .50 | [calm] Arthur kapıyı ancak kırabildi ve kendini dışarı attı.
+r2 | .50 | [thoughtful] Etraf tuhaf bir şekilde sakindi, çünkü asıl kıyamet 5 dakika önce kopmuştu.
+r3 | .45 | [serious] Gemi son kez dikilmiş, ağır ağır batıyordu.
+r4 | .40 | [calm] Arthur ne yapacağını şaşırdı.
+r5 | .35 | Hemen arkasında, kopmuş bir masadan kalan, kapı büyüklüğünde kalın bir meşe parçası vardı.
+r6 | .60 | [slightly amused] Ona tutundu ve kızakla kayar gibi suya indi.
+
+r7 | .50 | [dryly] Batan koca geminin o ölümcül çekim gücü de Arthur'u bekleyememiş, sönüp gitmişti.
+r8 | .55 | [deadpan] Arthur ıslandı ama batmadı.
+r9 | .55 | [calm] Meşe masanın üstünde, karanlıkta süzülmeye başladı.
+r10 | .40 | İki can yeleği ile o kalın, yağlı önlük onu gece boyunca sıcak tuttu.
+r11 | 1.10 | [softly] Tahtanın üstünde büzüşmüş, durmadan saatine bakıyordu.
+
+z1 | .40 | [calm] Sabah olunca kurtarma gemisi RMS Carpathia bölgeye ulaştı.
+z2 | .35 | Filikalar tek tek toplandı, sayımlar yapıldı.
+z3 | .45 | Kurtarma neredeyse bitmişti.
+z4 | .40 | [dryly] Ama hafif bir rüzgâr Arthur'un meşe masasını bir sis kümesinin arkasına itmişti.
+z5 | .55 | [calm] Kurtarma botlarından biri tam geri dönüyordu ki sisin içinden bir ses geldi:
+z6 | 1.10 | [politely] [calling out] "Affedersiniz! Çok bekletmedim umarım, biraz trafik vardı!"
+
+v1 | .45 | [calm] [warmly] Arthur'u gemiye çıkardılar, kalın bir battaniyeye sardılar, eline dumanı tüten bir kahve verdiler.
+v2 | .40 | Carpathia'nın kaptanı şaşkın şaşkın yanına gelip omzuna dokundu:
+v3 | .70 | [deep voice] [amazed] "Evlat... bu bir mucize. Neredeyse donuyordun. Seni tam zamanında bulduk."
+v4 | .45 | [calm] Arthur kahvesinden bir yudum aldı.
+v5 | .45 | Eski cep saatine baktı ve gülümsedi:
+v6 | 1.60 | [softly] [slightly amused] "Ben zamanında gelmedim kaptan... Siz 5 dakika erken geldiniz."
+
+y1 | .35 | [calm] Üç gün sonra Carpathia New York limanına yanaştı.
+y2 | .40 | [warmly] Yolcular gözyaşları içinde ailelerine kavuştu.
+y3 | .45 | Arthur'un amcası da dükkânı kapatıp gelmişti, heyecanla yeğenini bekliyordu.
+y4 | .45 | [calm] Gemi boşaldı, herkes indi.
+y5 | .85 | [deadpan] Arthur yine ortada yoktu.
+y6 | 0 | [dryly] Pasaportunu kamarada unutmuştu.

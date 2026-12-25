@@ -1,0 +1,39 @@
+{
+  "ad": "Arthur: 5 Dakika Geç",
+  "dil": "tr",
+  "sure": 544.3,
+  "en": 1920,
+  "boy": 1080,
+  "fps": 60,
+  "lufs": -14,
+  "roller": {
+    "anlatici": {}
+  },
+  "anlatim": {
+    "voice_id": "mF7tIc9VLrznhGooGjaT",
+    "model_id": "eleven_v4",
+    "dil": "tr",
+    "giris": 0.12,
+    "bitis": 5,
+    "hiz": 1.06,
+    "oku": {
+      "RMS": "Re Me Se",
+      "Carpathia": "Karpatya",
+      "Carpathia'nın": "Karpatya'nın"
+    },
+    "secim": {
+      "b1": 1,
+      "b2": 1,
+      "m5": 1,
+      "t3": 1,
+      "t4": 1,
+      "v1": 1,
+      "v6": 1,
+      "q12": 1,
+      "v4": 2,
+      "y1": 1,
+      "y6": 1
+    }
+  },
+  "vurgu": {}
+}
