@@ -214,4 +214,4 @@ _yama('duzeltme_m5.flac', 320.665, 320.5, 322.95)
 # Satır sonunda sesi düşen kelimeler, üstlerine gelen efektin altında kalmasın
 GUC = [(202.43, 2.0), (238.18, 2.0), (268.72, 2.0), (273.47, 2.8), (304.46, 2.0), (352.37, 5.0), (410.64, 2.8)]
 def _son(t): return next(w['b'] for w in D['words'] if abs(w['a'] - t) < .02)
-bitir(efekt_db=2.5, soz_guc=[(t, max(_son(t), t + .10), g) for t, g in GUC])
+bitir(efekt_db=2.5, kelime_fark=4.0, soz_guc=[(t, max(_son(t), t + .10), g) for t, g in GUC])

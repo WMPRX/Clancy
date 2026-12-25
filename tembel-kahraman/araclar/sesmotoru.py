@@ -217,7 +217,7 @@ def limit(x, ceil):
 def lufs(x):
     y = x.copy(); f0, G_, Q_ = 1681.974, 3.99984, .7071752; K = np.tan(PI * f0 / SR); Vh = 10 ** (G_ / 20); Vb = Vh ** .4996667; a0 = 1 + K / Q_ + K * K; y = sg.lfilter([(Vh + Vb * K / Q_ + K * K) / a0, 2 * (K * K - Vh) / a0, (Vh - Vb * K / Q_ + K * K) / a0], [1, 2 * (K * K - 1) / a0, (1 - K / Q_ + K * K) / a0], y, axis=0); f0, Q_ = 38.13547, .5003270; K = np.tan(PI * f0 / SR); a0 = 1 + K / Q_ + K * K; y = sg.lfilter([1, -2, 1], [1, 2 * (K * K - 1) / a0, (1 - K / Q_ + K * K) / a0], y, axis=0)
     H = int(.1 * SR); e = (y ** 2).sum(1)[:len(y) // H * H].reshape(-1, H).mean(1); b = np.convolve(e, np.ones(4) / 4, 'valid'); l = -.691 + 10 * np.log10(b + 1e-12); g = b[l > -70]; r = -.691 + 10 * np.log10(g.mean()) - 10; return -.691 + 10 * np.log10(b[(l > -70) & (l > r)].mean())
-def bitir(soz_guc=(), muzik_db=1.5, efekt_db=0.5, ortam_db=0.0, lufs_hedef=None, tavan=-1.6):
+def bitir(soz_guc=(), muzik_db=1.5, efekt_db=0.5, ortam_db=0.0, lufs_hedef=None, tavan=-1.6, kelime_fark=0.0):
     """Miksi yapar, ses/mix.wav ve ses/muzik_efekt.wav yazar. soz_guc: [(t0, t1, dB)] boğulan son kelimeyi yükseltmek için."""
     def rd(p): x = wavfile.read(p)[1].astype(float); return np.pad(x, (0, max(0, N - len(x))))[:N]
     global mus, sfx, amb; t = np.arange(N) / SR; v = np.zeros(N); vst = np.zeros((N, 2))
@@ -240,6 +240,12 @@ def bitir(soz_guc=(), muzik_db=1.5, efekt_db=0.5, ortam_db=0.0, lufs_hedef=None,
     ir = mkir().astype(np.float32); mm, ss_, aa = mus.out(ir)[:N], sfx.out(ir)[:N], amb.out(ir)[:N]; gate = np.ones(N)
     for a, b_ in stops: gate *= np.interp(t, [a - .02, a + .02, max(b_, a + .021), max(b_, a + .021) + .004], [1, .03, .03, 1])
     du = np.clip(env(v, .02, .16) / db(-20), 0, 1); mm *= (gate * (1 - .46 * du))[:, None] * db(-5.0 + muzik_db); ss_ = ss_ * db(-3.0 + efekt_db) * (1 - .42 * du)[:, None]; aa = aa * db(ortam_db)
+    if kelime_fark:  # hiçbir kelime boğulmasın: altı konuşmadan en az kelime_fark dB aşağıda değilse arka plan yalnız o kelime boyunca kısılır (en çok 10 dB)
+        kis = np.zeros(N, np.float32); alt = mm.mean(1) + ss_.mean(1) + aa.mean(1); e = lambda x: 10 * np.log10(np.mean(x ** 2) + 1e-12); say = 0
+        for w in D['words']:
+            i, j = int(w['a'] * SR), int(max(w['b'], w['a'] + .10) * SR); ek_ = kelime_fark - (e(v[i:j]) - e(alt[i:j]))
+            if ek_ > 0: n_ = int(.06 * SR); q = np.interp(np.arange(max(0, i - n_), min(N, j + n_)), [i - n_, i, j, j + n_], [0, -min(10, ek_), -min(10, ek_), 0]); kis[max(0, i - n_):min(N, j + n_)] = np.minimum(kis[max(0, i - n_):min(N, j + n_)], q); say += 1
+        c_ = db(kis)[:, None]; mm *= c_; ss_ *= c_; aa = aa * c_; print(f'kelime altı kısma: {say} kelime, en çok {-kis.min():.1f} dB')
     mix = vst + mm + ss_ + aa; k = int(.012 * SR); mix[-k:] *= np.linspace(1, 0, k)[:, None]; hedef = lufs_hedef if lufs_hedef is not None else AYAR.get('lufs', -14.0); g = 0.0
     for _ in range(4): out = limit(mix * db(g), db(tavan)); g += hedef - lufs(out)
     out = limit(mix * db(g), db(tavan)); yaz = lambda f, x: wavfile.write(os.path.join(FILM, 'ses', f), SR, (np.clip(x, -1, 1) * 32767).astype(np.int16)); yaz('mix.wav', out); yaz('muzik_efekt.wav', limit((mm + ss_ + aa) * db(g), .8))
