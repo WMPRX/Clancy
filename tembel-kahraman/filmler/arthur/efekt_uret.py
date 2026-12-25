@@ -53,6 +53,15 @@ L = {  # ad: (süre, tarif, bağlılık)
  'taban': (3, 'man in hard leather shoes running fast toward the microphone on a wooden pier, footsteps getting closer and louder, cane tapping', .7),
  'yirtilma': (5, 'gigantic steel plates tearing apart, violent screaming metal rip followed by one enormous boom, no music', .7),
  'suya': (5, 'many people and heavy objects falling into the sea one after another, multiple overlapping water splashes, no voices, no music', .7),
+ 'yudum': (1.2, 'person taking one gentle sip of hot tea from a porcelain cup then a small swallow, natural foley, close up', .6),
+ 'cay3': (1.6, 'mug of liquid pouring out over a lap, wide wet splash on cloth followed by dripping onto a carpet, natural foley, close up', .6),
+ 'tiktik2': (1.4, 'natural foley recording, knuckles knocking twice gently on a solid metal door', .6),
+ 'kumas': (1.4, 'hand searching inside a trouser pocket, soft fabric rustle and pat, natural foley, close up', .6),
+ 'sap': (1.2, 'small light object dropping into the sea, one soft plop with a little splash, natural foley', .6),
+ 'bagcik': (.7, 'thick cord snapping, one short dry snap, natural foley, close up', .7),
+ 'dugme': (1.5, 'small button popping off a coat with a snap, then bouncing and rolling on a wooden floor, natural foley', .6),
+ 'kapi_ac': (1.6, 'door latch clicking and a heavy wooden door swinging open quickly, natural foley', .6),
+ 'cep_tik': (3, 'antique mechanical pocket watch ticking steadily, very close microphone, dry', .7),
  'tabak': (1.5, 'fancy restaurant plates and cutlery clinking softly, short', .6),
 }
 def uret(a):
