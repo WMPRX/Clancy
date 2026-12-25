@@ -62,6 +62,7 @@ L = {  # ad: (süre, tarif, bağlılık)
  'dugme': (1.5, 'small button popping off a coat with a snap, then bouncing and rolling on a wooden floor, natural foley', .6),
  'kapi_ac': (1.6, 'door latch clicking and a heavy wooden door swinging open quickly, natural foley', .6),
  'cep_tik': (3, 'antique mechanical pocket watch ticking steadily, very close microphone, dry', .7),
+ 'homur': (2.5, 'angry old gentleman grumbling and muttering furiously under his breath, unintelligible gibberish, no real words, natural voice', .6),
  'tabak': (1.5, 'fancy restaurant plates and cutlery clinking softly, short', .6),
 }
 def uret(a):
