@@ -205,4 +205,7 @@ S(P('y1') + .5, E('duduk', 3.4), -9, -.2, .45); O(P('y1'), PE('y1'), 'deniz_gund
 O(P('y3'), PE('y4'), 'liman', -25, fb=1.2); m_tembel(P('y3') + .08, PE('y3') - .05, bpm=112, ton=2); h = W('y3', 'heyecanla'); [ad(h + i * .393, -16) for i in range(5)]; adim(P('y4') + .1, PE('y4'), .30, -18, .2, .6); m_sinsi(P('y4') + .1, PE('y4') - .05, bpm=116); S(P('y4') + 1.3, raw('chain_grind', .5, 1.0, rel=.2), -20, .2, .2)
 O(P('y5'), PE('y6'), 'deniz_gunduz', -27); S(P('y5') + .2, E('ruzgar', 2.2, .8), -20, 0, .2); m_vah(Q['y5']['b'] + .10); u = W('y6', 'unut'); parilti(u + .55, -14); m_bekleyis(P('y6') + .1, u)
 KA, KB = P('kapanış'), SH[-1]['a']; m_tembel(KA + .05, DUR - .55, bpm=100); O(KA, DUR, 'deniz_gunduz', -27); S(KA + .72, E('duduk', 2.8, .95), -8, .2, .4); S(KA + .78, squeak(520, 860, .16), -16, 0, .1); S(KB + .45, raw('wood_click_mp', .06, 1.9), -11, 0, .1); S(DUR - .60, breath(.4, 1400, 600, False), -15, 0, .05) if 0 else None; m_son(DUR - .42)
-bitir()
+# Satır sonunda sesi düşen kelimeler, üstlerine gelen efektin altında kalmasın
+GUC = [(202.43, 2.0), (238.18, 2.0), (268.72, 2.0), (273.47, 2.8), (304.46, 2.0), (352.37, 4.2), (410.64, 2.8)]
+def _son(t): return next(w['b'] for w in D['words'] if abs(w['a'] - t) < .02)
+bitir(soz_guc=[(t, max(_son(t), t + .10), g) for t, g in GUC])
