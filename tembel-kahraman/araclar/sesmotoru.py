@@ -217,8 +217,8 @@ def limit(x, ceil):
 def lufs(x):
     y = x.copy(); f0, G_, Q_ = 1681.974, 3.99984, .7071752; K = np.tan(PI * f0 / SR); Vh = 10 ** (G_ / 20); Vb = Vh ** .4996667; a0 = 1 + K / Q_ + K * K; y = sg.lfilter([(Vh + Vb * K / Q_ + K * K) / a0, 2 * (K * K - Vh) / a0, (Vh - Vb * K / Q_ + K * K) / a0], [1, 2 * (K * K - 1) / a0, (1 - K / Q_ + K * K) / a0], y, axis=0); f0, Q_ = 38.13547, .5003270; K = np.tan(PI * f0 / SR); a0 = 1 + K / Q_ + K * K; y = sg.lfilter([1, -2, 1], [1, 2 * (K * K - 1) / a0, (1 - K / Q_ + K * K) / a0], y, axis=0)
     H = int(.1 * SR); e = (y ** 2).sum(1)[:len(y) // H * H].reshape(-1, H).mean(1); b = np.convolve(e, np.ones(4) / 4, 'valid'); l = -.691 + 10 * np.log10(b + 1e-12); g = b[l > -70]; r = -.691 + 10 * np.log10(g.mean()) - 10; return -.691 + 10 * np.log10(b[(l > -70) & (l > r)].mean())
-def bitir(soz_guc=(), muzik_db=1.5, efekt_db=0.5, ortam_db=0.0, lufs_hedef=None, tavan=-1.6, kelime_fark=0.0):
-    """Miksi yapar, ses/mix.wav ve ses/muzik_efekt.wav yazar. soz_guc: [(t0, t1, dB)] boğulan son kelimeyi yükseltmek için."""
+def bitir(soz_guc=(), muzik_db=1.5, efekt_db=0.5, ortam_db=0.0, lufs_hedef=None, tavan=-1.6, kelime_fark=0.0, yanki=1.0):
+    """Miksi yapar, ses/mix.wav ve ses/muzik_efekt.wav yazar. soz_guc: [(t0, t1, dB)] boğulan son kelimeyi yükseltmek için. yanki: müzik/efekt salon yankısının miktarı (0 kuru, 1 tam)."""
     def rd(p): x = wavfile.read(p)[1].astype(float); return np.pad(x, (0, max(0, N - len(x))))[:N]
     global mus, sfx, amb; t = np.arange(N) / SR; v = np.zeros(N); vst = np.zeros((N, 2))
     for ad, r in AYAR['roller'].items():
@@ -237,7 +237,7 @@ def bitir(soz_guc=(), muzik_db=1.5, efekt_db=0.5, ortam_db=0.0, lufs_hedef=None,
             x = comp(x, -20, 2.6); x *= db(-17.0 - rmsdb(x, act(x))); pan = 0
         for a, b, g in soz_guc: x = x * db(np.interp(t, [a - .04, a, b, b + .06], [0, g, g, 0]))
         v += x; vst += np.stack([x * (1 + pan), x * (1 - pan)], 1)
-    ir = mkir().astype(np.float32); mm, ss_, aa = mus.out(ir)[:N], sfx.out(ir)[:N], amb.out(ir)[:N]; gate = np.ones(N)
+    ir = mkir().astype(np.float32) * np.float32(yanki); mm, ss_, aa = mus.out(ir)[:N], sfx.out(ir)[:N], amb.out(ir)[:N]; gate = np.ones(N)
     for a, b_ in stops: gate *= np.interp(t, [a - .02, a + .02, max(b_, a + .021), max(b_, a + .021) + .004], [1, .03, .03, 1])
     du = np.clip(env(v, .02, .16) / db(-20), 0, 1); mm *= (gate * (1 - .46 * du))[:, None] * db(-5.0 + muzik_db); ss_ = ss_ * db(-3.0 + efekt_db) * (1 - .42 * du)[:, None]; aa = aa * db(ortam_db)
     if kelime_fark:  # hiçbir kelime boğulmasın: altı konuşmadan en az kelime_fark dB aşağıda değilse arka plan yalnız o kelime boyunca kısılır (en çok 10 dB)

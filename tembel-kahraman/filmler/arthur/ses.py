@@ -210,8 +210,8 @@ def _yama(ad, t, a, b):
     from scipy.io import wavfile as wf; p = os.path.join(BU, 'ses', 'vo_anlatici.wav'); sr, v = wf.read(p); v = v.copy(); tip = v.dtype
     x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(BU, ad), '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32)
     v[int(a * sr):int(b * sr)] = 0; i = int(t * sr); v[i:i + len(x)] = x if tip.kind == 'f' else (x * 32767).astype(tip); wf.write(p, sr, v)
-_yama('duzeltme_m5.flac', 320.665, 320.5, 322.95)
+_yama('duzeltme_m5.flac', 320.658, 320.5, 322.95)
 # Satır sonunda sesi düşen kelimeler, üstlerine gelen efektin altında kalmasın
 GUC = [(202.43, 2.0), (238.18, 2.0), (268.72, 2.0), (273.47, 2.8), (304.46, 2.0), (352.37, 5.0), (410.64, 2.8)]
 def _son(t): return next(w['b'] for w in D['words'] if abs(w['a'] - t) < .02)
-bitir(efekt_db=2.5, kelime_fark=4.0, soz_guc=[(t, max(_son(t), t + .10), g) for t, g in GUC])
+bitir(efekt_db=2.5, kelime_fark=4.0, yanki=float(os.environ.get('YANKI', .4)), soz_guc=[(t, max(_son(t), t + .10), g) for t, g in GUC])

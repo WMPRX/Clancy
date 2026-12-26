@@ -5,6 +5,7 @@
 import base64, concurrent.futures as cf, hashlib, json, os, re, subprocess, sys, urllib.error, urllib.request
 import numpy as np
 from scipy.io import wavfile
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from hizlandir import hizlandir; from kurut import kurut
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); F = os.path.join(KOK, 'filmler', sys.argv[1]); A = os.path.join(F, 'ses'); B = os.path.join(A, 'blok'); os.makedirs(B, exist_ok=True); SR = 48000
 AY = json.load(open(os.path.join(F, 'film.json'), encoding='utf8')); AN = AY['anlatim']; OKU = AN.get('oku', {}); TEK = AN.get('tekrar', {}); onay = '--onay' in sys.argv
 yalniz = next((set(map(int, a[9:].split(','))) for a in sys.argv if a.startswith('--yalniz=')), None)
@@ -34,7 +35,7 @@ def cek(n, t, k=0):
     open(p + '.mp3', 'wb').write(base64.b64decode(y['audio_base64'])); json.dump({'t': t, 'al': y.get('alignment'), 'nal': y.get('normalized_alignment')}, open(p + '.json', 'w', encoding='utf8'), ensure_ascii=False); return p
 def coz(p, hiz=1.0): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', p, *(['-af', SUZ.format(hiz)] if hiz != 1 else []), '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout, np.float32).copy()
 SUZ = 'rubberband=tempo={}:pitchq=quality:transients=smooth' if 'rubberband' in subprocess.run(['ffmpeg', '-hide_banner', '-filters'], capture_output=True, text=True).stdout else 'atempo={}'
-HIZ = float(AN.get('hiz', 1)); SEC = AN.get('secim', {})
+HIZ = float(AN.get('hiz', 1)); SEC = AN.get('secim', {}); KURU = float(os.environ.get('KURU', AN.get('kuru', 0)))  # kuru: 0-1, kayıttaki oda yankısını azaltma miktarı
 def hizala(p, t):  # ElevenLabs forced-alignment: kelimelerin gerçek başlangıç/bitişi (v4'ün kendi damgaları kayabiliyor)
     if os.path.exists(p + '.fa.json'): return json.load(open(p + '.fa.json', encoding='utf8'))
     m = re.sub(r'\s+', ' ', re.sub(r'\[[^\]]*\]', '', t)).strip(); sn = 'sinir7f3a9b'; g = b''
@@ -47,7 +48,8 @@ IS = [(n, k) for n, k in IS if yalniz is None or n in yalniz]
 yeni = [(n, k) for n, k in IS if not os.path.exists(yol(n, KU[n][0], k) + '.json')]
 if yeni and not onay: raise SystemExit(f'ElevenLabs kredisi harcanacak: {len(yeni)} blok, {sum(len(KU[n][0]) for n, _ in yeni)} karakter. Onay varsa --onay ekle.')
 def blok(q):  # -> satır başına (ses, kelimeler)
-    n, k = q; t, K = KU[n]; p = cek(n, t, k); fa = hizala(p, t); x = coz(p + '.mp3', HIZ); x *= .11 / np.sqrt((x[np.abs(x) > .01] ** 2).mean()); say = [len(t[q[2]:q[3]].split()) for q in K]
+    n, k = q; t, K = KU[n]; p = cek(n, t, k); fa = hizala(p, t); x = coz(p + '.mp3', HIZ); x *= .11 / np.sqrt((x[np.abs(x) > .01] ** 2).mean());  # x yalnız ÖLÇÜ içindir (kesim yerleri); duyulan ses net'tir
+    net = hizlandir(kurut(coz(p + '.mp3'), KURU), HIZ); net = np.pad(net, (0, max(0, len(x) - len(net))))[:len(x)]; net *= .11 / np.sqrt((net[np.abs(net) > .01] ** 2).mean()); say = [len(t[q[2]:q[3]].split()) for q in K]
     if sum(say) != len(fa): print(f'UYARI blok {n}/{k}: hizalama {len(fa)} kelime, metin {sum(say)}')
     ka = []; j = 0
     for q, c in zip(K, say): w = fa[j:j + c]; j += c; ka.append((q[0], q[1], w[0][1] / HIZ, w[-1][2] / HIZ))
@@ -67,7 +69,7 @@ def blok(q):  # -> satır başına (ses, kelimeler)
     while q_ < len(e) - 1 and e[q_] > .004 and q_ * FR / SR < son_ + .5: q_ += 1
     kes.append((q_ * FR / SR, len(x) / SR)); R = []
     for i in range(L):
-        i0 = max(int(kes[i][0] * SR), int((kes[i][1] - .035) * SR)); i1 = min(int(kes[i + 1][1] * SR), int((kes[i + 1][0] + .05) * SR)); y = x[i0:i1].copy(); fa_ = min(300, len(y) // 4); y[:fa_] *= np.linspace(0, 1, fa_) ** 2; fb = min(1400, len(y) // 4); y[-fb:] *= np.linspace(1, 0, fb)
+        i0 = max(int(kes[i][0] * SR), int((kes[i][1] - .035) * SR)); i1 = min(int(kes[i + 1][1] * SR), int((kes[i + 1][0] + .05) * SR)); y = x[i0:i1].copy(); yz = net[i0:i1].copy(); fa_ = min(300, len(y) // 4); y[:fa_] *= np.linspace(0, 1, fa_) ** 2; fb = min(1400, len(y) // 4); y[-fb:] *= np.linspace(1, 0, fb); yz[:fa_] *= np.linspace(0, 1, fa_) ** 2; yz[-fb:] *= np.linspace(1, 0, fb)
         sus = np.sqrt(np.convolve(y ** 2, np.ones(480) / 480, 'same')) < .004; keep = np.ones(len(y), bool); j = 0; EN = int(AN.get('icBosluk', .34) * SR)
         while j < len(y):
             if sus[j]:
@@ -76,7 +78,7 @@ def blok(q):  # -> satır başına (ses, kelimeler)
                 if q - j > EN and q < len(y) - 2400: keep[j + EN // 2:j + EN // 2 + (q - j - EN)] = False
                 j = q
             else: j += 1
-        cm = np.cumsum(keep) / SR; mp = lambda v: float(cm[int(np.clip(v * SR - i0, 0, len(cm) - 1))]); R.append((y[keep], [(q[1], mp(q[2]), mp(q[3])) for q in ka if q[0] == i]))
+        cm = np.cumsum(keep) / SR; mp = lambda v: float(cm[int(np.clip(v * SR - i0, 0, len(cm) - 1))]); R.append((yz[keep], [(q[1], mp(q[2]), mp(q[3])) for q in ka if q[0] == i]))
     return R
 with cf.ThreadPoolExecutor(4) as ex: RR = dict(zip(IS, ex.map(blok, IS)))
 t0 = float(AN.get('giris', .1)); W = []; S = []; par = []; li = 0
